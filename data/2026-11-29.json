@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T09:46:48+08:00",
+  "updatedAt": "2026-11-29T10:43:13+08:00",
   "items": [
     {
       "id": "7441c59b5063247a",
@@ -149,6 +149,42 @@
       }
     },
     {
+      "id": "31cb4c32a8bbcc21",
+      "title": "Anthropic上市历险记 ——一场AI资产的公开定价实验",
+      "url": "https://tmtpost.com/8221701.html",
+      "summary": "这是第一家把账本摊在公开市场面前的前沿模型公司。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T09:49:03+08:00",
+      "fetchedAt": "2026-11-29T10:42:57+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "上市"
+      ],
+      "confidence": 0.25,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic上市：AI资产首次公开定价实验",
+        "takeaway": "Anthropic成为首家公开上市的前沿模型公司，其估值将接受公开市场检验。",
+        "bullets": [
+          "Anthropic上市，成为首家公开账本的前沿AI模型公司。",
+          "公开市场将首次为前沿AI资产定价，影响行业估值逻辑。",
+          "投资者可审视其财务数据，判断AI公司真实价值。"
+        ],
+        "detail": "Anthropic作为前沿AI模型公司，首次将财务账本公开在资本市场面前。这场上市被视为一场AI资产的公开定价实验，市场将如何评估这类公司成为关注焦点。",
+        "generatedAt": "2026-11-29T10:43:10+08:00"
+      }
+    },
+    {
       "id": "73c9e30f9f95fc7c",
       "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
       "url": "https://infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
@@ -180,6 +216,110 @@
         ],
         "detail": "微软为 AI 编码智能体配备了“权威命令行”，让智能体可以直接执行命令。但报道指出，即使在本地运行，这些操作也可能改动云端环境，存在权限越界风险。",
         "generatedAt": "2026-11-29T09:46:48+08:00"
+      }
+    },
+    {
+      "id": "b05d7104a890be6e",
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "url": "https://infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T18:00:00+08:00",
+      "fetchedAt": "2026-11-29T10:42:57+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "实验"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datadog 把生产环境实验引入 AI 智能体可观测性",
+        "takeaway": "Datadog 将生产环境实验能力接入 AI 智能体可观测性，让智能体在真实流量下被评估。",
+        "bullets": [
+          "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+          "面向在真实生产流量下评估 AI 智能体表现",
+          "属于可观测性产品能力扩展，具体细节待原文披露"
+        ],
+        "detail": "Datadog 宣布把生产环境实验能力引入 AI 智能体可观测性。按标题理解，团队可在真实生产流量下对 AI 智能体的表现做实验与评估，而不只依赖离线测试。原文摘要未给出更多实现细节。",
+        "generatedAt": "2026-11-29T10:43:11+08:00"
+      }
+    },
+    {
+      "id": "6cc354ab3728f932",
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "url": "https://infoq.cn/article/0vENa5PmrC00iIImGgI6",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T18:00:00+08:00",
+      "fetchedAt": "2026-11-29T10:42:57+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AICon北京：生产级SRE Agent的构建与实践",
+        "takeaway": "InfoQ中国预告AICon北京将分享如何构建并落地生产级SRE Agent，值得关注运维智能化。",
+        "bullets": [
+          "AICon北京设专场，主题为生产级SRE Agent的构建与实践",
+          "面向SRE与运维工程，聚焦Agent在生产环境的落地",
+          "摘要仅给出原文入口，具体案例与方案需查看原文"
+        ],
+        "detail": "InfoQ中国发布AICon北京相关议题，主题是如何构建并在生产环境实践SRE Agent。摘要只提供原文入口，未展开技术细节；对运维和AIOps方向感兴趣的读者可关注该分享。",
+        "generatedAt": "2026-11-29T10:43:11+08:00"
+      }
+    },
+    {
+      "id": "867bcd95f983ba10",
+      "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+      "url": "https://infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T18:00:00+08:00",
+      "fetchedAt": "2026-11-29T10:42:57+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Dropbox 给 Cookie 审计器再加一层审计：200 多个页面全覆盖",
+        "takeaway": "Dropbox 为 Cookie 审计工具增加二次审计机制，确保 200 多个页面不遗漏，值得关注合规与工程实践。",
+        "bullets": [
+          "Dropbox 为 Cookie 审计器再配一个审计器，形成双重检查",
+          "覆盖 200 多个页面，要求一个都不能漏",
+          "目标是提升 Cookie 合规审计的完整性与可靠性"
+        ],
+        "detail": "Dropbox 在原有 Cookie 审计工具之上又加了一层审计机制，用来检查审计本身是否漏掉页面。由于站点有 200 多个页面需要覆盖，这种做法旨在降低遗漏风险，提升合规检查的可靠性。",
+        "generatedAt": "2026-11-29T10:43:13+08:00"
       }
     },
     {
