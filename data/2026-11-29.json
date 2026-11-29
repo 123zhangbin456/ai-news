@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T10:43:13+08:00",
+  "updatedAt": "2026-11-29T11:08:03+08:00",
   "items": [
     {
       "id": "7441c59b5063247a",
@@ -320,6 +320,40 @@
         ],
         "detail": "Dropbox 在原有 Cookie 审计工具之上又加了一层审计机制，用来检查审计本身是否漏掉页面。由于站点有 200 多个页面需要覆盖，这种做法旨在降低遗漏风险，提升合规检查的可靠性。",
         "generatedAt": "2026-11-29T10:43:13+08:00"
+      }
+    },
+    {
+      "id": "fc1bf13ee28ef96b",
+      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "url": "https://infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T19:00:00+08:00",
+      "fetchedAt": "2026-11-29T11:07:51+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Qwik 2.0 RC 发布：换掉 HTML 注释标记，响应更快、支持无序流式传输",
+        "takeaway": "Qwik 2.0 进入 RC 阶段，核心改动是替换 HTML 注释标记，带来更快响应和无序流式传输。",
+        "bullets": [
+          "Qwik 2.0 发布 RC 版本，接近正式版",
+          "用新机制替换 HTML 注释标记，减少页面开销",
+          "响应速度提升，并支持无序流式传输"
+        ],
+        "detail": "Qwik 2.0 发布候选版本。它不再用 HTML 注释做标记，改用新方案，让页面响应更快，并支持无序流式传输，即服务端渲染内容可以按完成顺序分批送达浏览器。",
+        "generatedAt": "2026-11-29T11:08:03+08:00"
       }
     },
     {
