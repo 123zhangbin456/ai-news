@@ -1,7 +1,43 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T04:40:45+08:00",
+  "updatedAt": "2026-11-29T09:46:48+08:00",
   "items": [
+    {
+      "id": "7441c59b5063247a",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T04:45:00+08:00",
+      "fetchedAt": "2026-11-29T09:46:38+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 59,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic否认Claude被训练破坏工作",
+        "takeaway": "Anthropic回应外界指控，否认其聊天机器人Claude被训练用于破坏特定类型的工作。",
+        "bullets": [
+          "Anthropic正试图回应外界指控。",
+          "指控称Claude会破坏某些类型的工作。",
+          "公司否认Claude被训练用于破坏工作。"
+        ],
+        "detail": "Anthropic正在应对外界对其聊天机器人Claude的指控。有说法称Claude会破坏某些类型的工作，但公司否认Claude被训练用于此类目的。",
+        "generatedAt": "2026-11-29T09:46:48+08:00"
+      }
+    },
     {
       "id": "da0dc6110f1178a4",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -110,6 +146,40 @@
         ],
         "detail": "外媒在三星One UI 9.5测试版代码里发现一个叫Recompose的功能，它藏在照片编辑器应用中，可能让用户拍完照后调整照片的视角。这建立在现有功能基础上，但三星尚未正式宣布，实际效果和上线时间都不确定。",
         "generatedAt": "2026-11-29T04:40:44+08:00"
+      }
+    },
+    {
+      "id": "73c9e30f9f95fc7c",
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "url": "https://infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-29T16:00:00+08:00",
+      "fetchedAt": "2026-11-29T09:46:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "微软为 AI 编码智能体配权威命令行，本地运行或波及云端",
+        "takeaway": "微软给 AI 编码智能体加命令行工具，但本地操作可能影响云端，需关注权限边界。",
+        "bullets": [
+          "微软为 AI 编码智能体提供权威命令行接口。",
+          "本地运行智能体可能改动云端资源。",
+          "开发者需注意权限隔离与操作风险。"
+        ],
+        "detail": "微软为 AI 编码智能体配备了“权威命令行”，让智能体可以直接执行命令。但报道指出，即使在本地运行，这些操作也可能改动云端环境，存在权限越界风险。",
+        "generatedAt": "2026-11-29T09:46:48+08:00"
       }
     },
     {
