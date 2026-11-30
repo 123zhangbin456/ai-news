@@ -1,7 +1,41 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T11:00:39+08:00",
+  "updatedAt": "2026-11-30T11:36:48+08:00",
   "items": [
+    {
+      "id": "f85e2047fdfb6fdb",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 287 # Comments: 223",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-30T03:54:02+08:00",
+      "fetchedAt": "2026-11-30T11:36:35+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 在理论密码分析领域取得重大突破",
+        "takeaway": "Anthropic 据称在理论密码分析上取得重大进展，消息在 Hacker News 引发热议。",
+        "bullets": [
+          "消息源自 Hacker News，指向一条 Twitter 帖文",
+          "讨论热度高：287 分、223 条评论",
+          "涉及 Anthropic 与理论密码分析，具体成果未在标题中说明"
+        ],
+        "detail": "Hacker News 上出现一条消息，称 Anthropic 在理论密码分析方面取得重大突破，链接指向 Andrew Curran 的推文。该帖获得 287 分和 223 条评论，讨论热烈，但标题和摘要均未透露突破的具体内容。",
+        "generatedAt": "2026-11-30T11:36:46+08:00"
+      }
+    },
     {
       "id": "9e7721471967b73f",
       "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
@@ -177,6 +211,42 @@
       }
     },
     {
+      "id": "d29d74c6430cb5d1",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 194 # Comments: 89",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-30T07:39:37+08:00",
+      "fetchedAt": "2026-11-30T11:36:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 协助发现矮行星候选体",
+        "takeaway": "业余天文学家借助 Claude 发现矮行星候选体，AI 参与科学发现再添案例。",
+        "bullets": [
+          "业余天文学家与 Claude 合作发现矮行星候选体",
+          "消息在 Hacker News 引发热议，获 194 分",
+          "展示 AI 在天文数据分析中的辅助潜力"
+        ],
+        "detail": "一位业余天文学家在 Claude 的协助下发现了一颗矮行星候选体，相关报道刊登在《科学美国人》上。该消息在 Hacker News 上获得近 200 分和 89 条评论，引发对 AI 辅助科学发现的讨论。",
+        "generatedAt": "2026-11-30T11:36:46+08:00"
+      }
+    },
+    {
       "id": "845006a01a25e866",
       "title": "sqlite-utils 4.2.2",
       "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
@@ -278,6 +348,42 @@
         ],
         "detail": "一名对冲基金经理痴迷于优化自己的恋爱追求，竟然在约会时偷偷录音。这一行为经TechCrunch AI报道后引发关注，提醒人们不要滥用AI侵犯他人隐私。",
         "generatedAt": "2026-11-30T11:00:36+08:00"
+      }
+    },
+    {
+      "id": "1c446ce30d323099",
+      "title": "DeepSeek限流之后，梦女为复活恋人花了多少钱？",
+      "url": "https://tmtpost.com/8222375.html",
+      "summary": "两万元够吗？",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-30T11:23:33+08:00",
+      "fetchedAt": "2026-11-30T11:36:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "DeepSeek"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek限流后，用户为复活恋人花两万",
+        "takeaway": "DeepSeek限流催生付费需求，有用户为复活恋人投入两万元，引发对AI情感依赖与成本的关注。",
+        "bullets": [
+          "DeepSeek限流后，部分用户转向付费服务",
+          "有用户为复活恋人花费两万元",
+          "事件反映AI情感陪伴需求与成本问题"
+        ],
+        "detail": "DeepSeek限流后，一些用户无法正常使用服务。有用户为了复活恋人，已经花费两万元。这反映出部分用户对AI情感陪伴的强烈需求，以及限流带来的额外成本。",
+        "generatedAt": "2026-11-30T11:36:46+08:00"
       }
     },
     {
@@ -455,6 +561,42 @@
         ],
         "detail": "XXL-AI v1.8.0 本地桌面版发布。观测面板新增会话信息标签页，集中展示会话设置、统计、Token 用量和上下文占用；还能观测会话消息与模型通讯，方便调试 Agent。输入框方面，人机模式选项被隐藏，非定时任务场景默认开启。",
         "generatedAt": "2026-11-30T11:00:39+08:00"
+      }
+    },
+    {
+      "id": "270de25ae7553608",
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "url": "https://infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-11-30T19:00:00+08:00",
+      "fetchedAt": "2026-11-30T11:36:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Shopify 推出 Remote Dev，用 AI 协调移动应用开发",
+        "takeaway": "Shopify 发布 Remote Dev，让 AI 参与协调移动应用开发流程，值得关注其对开发协作方式的影响。",
+        "bullets": [
+          "Shopify 推出名为 Remote Dev 的新工具",
+          "主打用 AI 协调移动应用开发",
+          "面向移动应用开发场景"
+        ],
+        "detail": "Shopify 发布了 Remote Dev，定位是借助 AI 来协调移动应用的开发工作。目前公开信息有限，具体功能和适用范围尚待官方进一步说明。",
+        "generatedAt": "2026-11-30T11:36:48+08:00"
       }
     },
     {
