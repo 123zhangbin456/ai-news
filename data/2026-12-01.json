@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T19:31:08+08:00",
+  "updatedAt": "2026-12-01T20:24:58+08:00",
   "items": [
     {
       "id": "69af8e321b485733",
@@ -1147,6 +1147,44 @@
       }
     },
     {
+      "id": "d4a8818b4891dddf",
+      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+      "url": "https://solidot.org/story?sid=86040",
+      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 …",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T17:58:26+08:00",
+      "fetchedAt": "2026-12-01T20:24:50+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "新模型",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 模型发现格基后量子算法弱点",
+        "takeaway": "AI 模型首次在 NIST 标准后量子算法中找到缺陷，虽无现实威胁但动摇长期信心。",
+        "bullets": [
+          "Anthropic 内部模型在 ML-KEM 和 ML-DSA 中发现缺陷",
+          "这两种算法是 NIST 批准的后量子标准，基于格问题",
+          "Anthropic 称对现有系统无实际威胁，但影响长期信任",
+          "Claude 最新模型参与发现，展示 AI 在密码分析中的潜力"
+        ],
+        "detail": "Anthropic 表示其内部 AI 模型在基于格的后量子算法 ML-KEM 和 ML-DSA 中发现了弱点。这两种算法是 NIST 批准的后量子标准，其安全性依赖格上最短向量问题的难度。Anthropic 强调这些缺陷对现有安全系统不构成实际威胁，但可能动摇人们对格基算法长期安全性的信心。",
+        "generatedAt": "2026-12-01T20:24:56+08:00"
+      }
+    },
+    {
       "id": "868f61994719a469",
       "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
       "url": "https://infoq.cn/article/a47C2qYLOfirbUfwthuW",
@@ -1251,6 +1289,44 @@
         ],
         "detail": "2026年11月26日，极新AIGC创新大会在杭州良渚芯云影视基地举行，汇聚技术、产业与跨界参与者。会上极新与烯牛数据联合发布《2026 AIGC行业创新榜TOP10》等四大榜单，以“放量”定义增长，梳理行业标杆。",
         "generatedAt": "2026-12-01T19:02:10+08:00"
+      }
+    },
+    {
+      "id": "92f66a02aa37e11f",
+      "title": "地平线HSD的三年：一群人的绝地突围，和苏箐的证明之战",
+      "url": "https://leiphone.com/category/transportation/smEWOSnOltaYHI4V.html",
+      "summary": "编者按： 中国智能驾驶的十年创新史，绕不开两个名字：地平线和Momenta。 2015年，余凯带着百度IDL那批做深度学习的人出来，决定去做芯片；2016年9月，曹旭东、夏炎从商汤出来，决定去做算法。两拨人事出一源——都是2012年AlexNet之后，中国最早一批把深度学习当真的人。十年过去，这两家公司成了这个行业里绕不开的两个坐标：地平线把征程系列做成了中国智驾的算力底座，是继Mobileye、英伟达之后全球第三家规模化供应智驾芯片的厂家；Momenta从算法起家，把城区N…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T17:58:00+08:00",
+      "fetchedAt": "2026-12-01T20:24:50+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片",
+        "算力",
+        "英伟达"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "地平线HSD三年突围：苏箐的证明之战",
+        "takeaway": "地平线用三年把HSD做成智驾方案，苏箐借此证明自己，也证明地平线不只是芯片公司。",
+        "bullets": [
+          "地平线从征程芯片扩展到HSD智驾方案，三年完成突围。",
+          "苏箐主导HSD，这场战役被视为其个人证明之战。",
+          "地平线已是全球第三家规模化供应智驾芯片的厂家。"
+        ],
+        "detail": "文章回顾地平线十年：2015年余凯带队从百度出来做芯片，征程系列成为国内智驾算力底座。近三年，地平线推进HSD方案，苏箐在其中承担关键角色，这场突围既关乎公司转型，也是苏箐的证明之战。",
+        "generatedAt": "2026-12-01T20:24:56+08:00"
       }
     },
     {
@@ -1630,6 +1706,79 @@
         ],
         "detail": "小米自动驾驶团队在最新技术报告DriveFoundry中，围绕自动驾驶大模型的六个问题展开讨论。其中强调车上做决定和车下改模型可以沿着同一条记录往回查，形成可追溯的闭环。量子位对此进行了深入解读。",
         "generatedAt": "2026-12-01T19:02:09+08:00"
+      }
+    },
+    {
+      "id": "9846783286ae2589",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T19:48:41+08:00",
+      "fetchedAt": "2026-12-01T20:24:50+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "review"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Valve 取消 2027 年 Steam Next Fest，称游戏内容激增难应对",
+        "takeaway": "Valve 因游戏和内容数量暴增取消一场试玩活动，AI 生成内容泛滥正冲击平台审核。",
+        "bullets": [
+          "Valve 取消原定 2027 年 2 月的 Steam Next Fest 活动",
+          "官方称游戏及相关内容数量大幅增加，需时间改进构建审核",
+          "事件背景是 AI 生成的低质内容大量涌入 Steam 平台"
+        ],
+        "detail": "Valve 宣布取消原定于 2027 年 2 月举办的 Steam Next Fest 试玩活动。官方表示，游戏及相关内容数量大幅增长，平台需要时间改进构建审核流程。此举发生在 AI 生成的低质内容大量涌入 Steam 的背景下。",
+        "generatedAt": "2026-12-01T20:24:57+08:00"
+      }
+    },
+    {
+      "id": "f9c7bc1db09b58d3",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI a…",
+      "source": {
+        "id": "mit-techreview",
+        "name": "MIT Tech Review",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T20:00:00+08:00",
+      "fetchedAt": "2026-12-01T20:24:50+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "enterprise",
+        "deploy"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 成企业网络最大负载源，智能体再添压力",
+        "takeaway": "企业网络正因 AI 部署承压，智能体 AI 进一步加剧负载，网络现代化迫在眉睫。",
+        "bullets": [
+          "企业网络面临严重压力，AI 成为网络需求最大来源",
+          "智能体 AI 执行任务进一步增加网络负载",
+          "企业需推进网络现代化以应对 AI 带来的挑战"
+        ],
+        "detail": "企业网络正承受巨大压力。随着公司加速部署人工智能，AI 迅速成为网络需求的最大来源。如今，智能体 AI 执行任务又进一步加重了网络负载。",
+        "generatedAt": "2026-12-01T20:24:57+08:00"
       }
     },
     {
@@ -2410,6 +2559,43 @@
       }
     },
     {
+      "id": "b01e3cb2a43dea17",
+      "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
+      "url": "https://leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+      "summary": "在当下的具身行业中，家庭陪伴、工厂搬运、物流分拣，是创业者切入最多的场景，有没有可能还有一些不为人知的场景，潜藏着巨大需求？ 检验检测或许是一个。这个行业的人力结构，决定了它对自动化有着刚性需求：实验室里最耗人的环节，不是仪器分析，而是分析之前的样品前处理——过滤、消解、稀释、定容。这些过程重复、琐碎、容易出错。过去几年，检验检测行业并非没有尝试过自动化。许多客户最初希望把实验室改造成工厂流水线，后来发现行不通：第三方检测一天要测二三十种样品，多的上百种，属于“重人力”“可替…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T17:46:00+08:00",
+      "fetchedAt": "2026-12-01T20:24:50+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "实验"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "前地平线、爱芯元智高管龚惠民创业，瞄准检验检测物理AI",
+        "takeaway": "龚惠民成立观界启策，切入检验检测自动化，避开家庭陪伴等热门具身场景。",
+        "bullets": [
+          "龚惠民曾任职地平线、爱芯元智，现入局物理AI创业。",
+          "新公司观界启策聚焦检验检测场景的自动化需求。",
+          "该行业样品前处理重复琐碎，人力依赖强，自动化刚需明确。",
+          "此前实验室流水线式改造效果不佳，需更适配的方案。"
+        ],
+        "detail": "检验检测行业最耗人的是样品前处理，如过滤、消解、稀释、定容，重复易错。过去客户想照搬工厂流水线做自动化，但第三方检测样品多、种类杂，传统方案行不通。龚惠民的新公司试图用物理AI解决这一痛点。",
+        "generatedAt": "2026-12-01T20:24:58+08:00"
+      }
+    },
+    {
       "id": "d2139d06df79db51",
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
@@ -2862,6 +3048,29 @@
       "topic": "ai",
       "publishedAt": "2026-12-01T16:51:47+08:00",
       "fetchedAt": "2026-12-01T19:01:47+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "583aa3263b4093f2",
+      "title": "AI“掏空”消费电子",
+      "url": "https://tmtpost.com/8223875.html",
+      "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T19:40:10+08:00",
+      "fetchedAt": "2026-12-01T20:24:50+08:00",
       "category": "其他",
       "keywords": [],
       "confidence": 0,
