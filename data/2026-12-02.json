@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T19:00:42+08:00",
+  "updatedAt": "2026-12-02T19:29:34+08:00",
   "items": [
     {
       "id": "9b3953c4af5fc7d3",
@@ -783,6 +783,43 @@
       }
     },
     {
+      "id": "61444d911f5b1f96",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 407 # Comments: 175",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T24:27:59+08:00",
+      "fetchedAt": "2026-12-02T19:29:24+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 提示缓存仅 5 分钟，GPT 达 30 分钟：暂停的代价",
+        "takeaway": "两家模型的提示缓存时长差异明显，影响开发者成本与交互节奏。",
+        "bullets": [
+          "Claude 提示缓存有效期 5 分钟，GPT 为 30 分钟。",
+          "缓存时长影响多轮对话和长任务中的重复计费。",
+          "开发者需根据使用场景选择模型以控制成本。"
+        ],
+        "detail": "文章对比了 Claude 和 GPT 的提示缓存机制：Claude 缓存仅保留 5 分钟，而 GPT 长达 30 分钟。这意味着在对话暂停或任务间隔较长时，Claude 用户可能需重新发送提示并支付更多费用，而 GPT 用户则能更久地复用缓存。",
+        "generatedAt": "2026-12-02T19:29:33+08:00"
+      }
+    },
+    {
       "id": "448a56e6f1fe44b1",
       "title": "ty 1.0",
       "url": "https://simonwillison.net/2026/Dec/1/ty",
@@ -1132,6 +1169,42 @@
       "score": 38,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "a78584fe248684f0",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "url": "https://wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T19:00:00+08:00",
+      "fetchedAt": "2026-12-02T19:29:24+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "privacy"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "本地AI或可破解现代AI的隐私与安全困局",
+        "takeaway": "Wired探讨本地运行AI模型，以摆脱企业控制、规避黑客与隐私风险。",
+        "bullets": [
+          "本地AI指在个人设备上运行模型，数据不传云端。",
+          "可避免黑客攻击、隐私泄露和企业监控。",
+          "但需用户自行承担算力与维护成本。"
+        ],
+        "detail": "现代AI问题频发，黑客攻击和隐私泄露令人担忧。Wired提出，将模型放在本地运行，可摆脱企业控制，数据不出设备，从而规避这些风险。",
+        "generatedAt": "2026-12-02T19:29:33+08:00"
+      }
     },
     {
       "id": "0591a1d8fdfae2c8",
@@ -1578,6 +1651,42 @@
       "score": 35,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "ccccdb5f7786648d",
+      "title": "高分拒，低分录？AAAI 2027放榜，录用率跌至13%",
+      "url": "https://leiphone.com/category/private/UboslrC1S5X6Hrfq.html",
+      "summary": "有人均分4.8录用，有人均分6.8被拒。作者丨张岂萍编辑丨张驰这两天，AAAI 2027 主会公布最终录用结果。第三方统计平台 OpenAccept 显示，本届主赛道共收到 42,024篇完整论文投稿，最终录用5,545篇，录用率为13.19% 。这一数据仅统计主赛道，不包括 AI for Social Impact 和 AI Alignment 两个特别赛道。雷峰网发现，相较于去年： 投稿量增长约 77.5% 。录取论文数量只增长约 33.1% 。录取率下降了约 4.4 个…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T17:25:00+08:00",
+      "fetchedAt": "2026-12-02T19:29:24+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AAAI 2027放榜：录用率跌至13%，高分反被拒",
+        "takeaway": "投稿量暴涨77.5%而录用仅增33%，评审公平性因高分被拒引发质疑。",
+        "bullets": [
+          "主赛道投稿42,024篇，录用5,545篇，录用率13.19%",
+          "投稿量同比增约77.5%，录用数仅增约33.1%",
+          "出现均分4.8录用、6.8被拒的反常现象"
+        ],
+        "detail": "AAAI 2027主会公布录用结果，第三方平台OpenAccept统计主赛道录用率仅13.19%。相比去年，投稿量增长约77.5%，录用论文只增约33.1%，录用率下降约4.4个百分点。有作者均分4.8被录、6.8却被拒，评审标准引发讨论。",
+        "generatedAt": "2026-12-02T19:29:33+08:00"
+      }
     },
     {
       "id": "2df87f7c33baa741",
