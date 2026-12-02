@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T20:24:58+08:00",
+  "updatedAt": "2026-12-02T19:00:38+08:00",
   "items": [
     {
       "id": "69af8e321b485733",
@@ -1185,6 +1185,42 @@
       }
     },
     {
+      "id": "8ce253a3f85cd04a",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T23:56:55+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "introducing"
+      ],
+      "confidence": 0.75,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DR Tulu 2 发布：在多样模拟环境中训练的开源深度研究智能体",
+        "takeaway": "Hugging Face 推出开源深度研究智能体 DR Tulu 2，其训练方式强调多样模拟环境，值得关注开源研究智能体的进展。",
+        "bullets": [
+          "DR Tulu 2 是开源深度研究智能体，由 Hugging Face 发布。",
+          "其训练在多种模拟环境中完成，以提升研究能力。",
+          "面向深度研究任务，具体能力与评测未在标题中说明。"
+        ],
+        "detail": "Hugging Face 发布了 DR Tulu 2，这是一个开源的深度研究智能体。根据标题信息，它是在多种模拟环境中训练出来的，但摘要未提供更多技术细节或性能数据。",
+        "generatedAt": "2026-12-02T19:00:33+08:00"
+      }
+    },
+    {
       "id": "868f61994719a469",
       "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
       "url": "https://infoq.cn/article/a47C2qYLOfirbUfwthuW",
@@ -1904,6 +1940,33 @@
       }
     },
     {
+      "id": "3492d6e522cba34b",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a pac…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T22:55:32+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "GPUs",
+        "NVIDIA",
+        "compute"
+      ],
+      "confidence": 0.5,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "408cb429bd6764be",
       "title": "The College Board says SAT test taker data was breached with help from AI",
       "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
@@ -2008,6 +2071,59 @@
       "keywords": [],
       "confidence": 0,
       "score": 37,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "88f88b2961c612d8",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T23:10:22+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "chips",
+        "NVIDIA"
+      ],
+      "confidence": 0.87,
+      "score": 36,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "24249f769a7cf262",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question hi…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T23:21:28+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "CEO",
+        "says"
+      ],
+      "confidence": 0.25,
+      "score": 36,
       "related": [],
       "pushed": false
     },
@@ -2747,6 +2863,149 @@
       "pushed": false
     },
     {
+      "id": "9481c9bad7bc5229",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T23:50:26+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "042396d3a254b18e",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T22:00:00+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "raises"
+      ],
+      "confidence": 0.6,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "68f08b273e033eea",
+      "title": "Building the next cognitive network",
+      "url": "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. B…",
+      "source": {
+        "id": "mit-techreview",
+        "name": "MIT Tech Review",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T23:00:00+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "37528cf87bf20fa9",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look …",
+      "source": {
+        "id": "mit-techreview",
+        "name": "MIT Tech Review",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T21:00:00+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "enterprise",
+        "tools"
+      ],
+      "confidence": 1,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3b1651211d27000e",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "url": "https://qbitai.com/2026/12/514312.html",
+      "summary": "“造车不是主要瓶颈了”",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T23:03:19+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a375bebc6388de98",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "url": "https://qbitai.com/2026/12/514272.html",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T21:33:08+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "1808f2ad571ea8f1",
       "title": "机器人出口限令，哪些公司会受到影响？",
       "url": "https://tmtpost.com/8223844.html",
@@ -3173,6 +3432,31 @@
       "pushed": false
     },
     {
+      "id": "67ff59e61eb09847",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://wired.com/story/youtube-year-end-recaps-generative-ai",
+      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T22:00:00+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "datasets"
+      ],
+      "confidence": 1,
+      "score": 27,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "6bf14b1f955144e1",
       "title": "一个代理打通多种数据源：Snowflake DCP 跨环境数据库连接实战 ｜ 技术实践",
       "url": "https://infoq.cn/article/lMhG6tQmOuc62XJVqEaZ",
@@ -3192,6 +3476,54 @@
       "keywords": [],
       "confidence": 0,
       "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1ece534181ca3606",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette",
+      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T08:04:32+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 0.33,
+      "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d78266ec6dbbc9e2",
+      "title": "既做智能体又造机器人，树根科技在下一盘什么棋？",
+      "url": "https://leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html",
+      "summary": "图注：树根科技平衡重无人叉车亮相上海宝马展好家伙，这么猛了吗？ 走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花四溅，几台机械臂正忙着焊接大型金属构件。这可是个技术活儿。以往，老师傅得穿着厚重的防护装备，紧盯熔池，凭借多年积累的经验不断调整手上的动作。如今，机器人也练出了这套本事，能像老师傅一样「边看、边判断、边调整」。上岗近一年，已经实打实地干了不少活儿——累计焊接 7.2 万米，探伤合格率超 99%，要知道人工合格率才85%左右。图注：智能焊接机器人所在的产线车…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T18:30:00+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 25,
       "related": [],
       "pushed": false
     },
@@ -3683,6 +4015,29 @@
       "confidence": 1,
       "score": 24,
       "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "79a217e3235cb075",
+      "title": "牛津的 2026 年年度单词是 slopaganda",
+      "url": "https://solidot.org/story?sid=86041",
+      "summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-01T20:49:07+08:00",
+      "fetchedAt": "2026-12-02T19:00:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 21,
       "related": [],
       "pushed": false
     }
