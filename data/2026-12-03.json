@@ -1,7 +1,81 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-02T19:00:38+08:00",
+  "updatedAt": "2026-12-03T01:05:27+08:00",
   "items": [
+    {
+      "id": "7c89af78b5969ddf",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T24:55:23+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "NVIDIA"
+      ],
+      "confidence": 0.6,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "黄仁勋闭门听证会承认芯片流入中国，并称万斯施压董事会",
+        "takeaway": "英伟达CEO黄仁勋在12小时闭门听证中承认芯片转售中国，并称JD Vance施压董事会恢复其职位，事件敏感且影响重大。",
+        "bullets": [
+          "黄仁勋承认英伟达芯片被转售至中国",
+          "他作证称JD Vance曾施压董事会让其复职",
+          "听证会持续12小时，细节未公开",
+          "事件或影响英伟达合规与政治关系"
+        ],
+        "detail": "英伟达CEO黄仁勋在长达12小时的闭门听证中承认公司芯片被转售到中国，并作证称JD Vance曾向英伟达董事会施压要求恢复他的职位。听证会内容敏感，具体细节尚未公开。",
+        "generatedAt": "2026-12-03T01:05:21+08:00"
+      }
+    },
+    {
+      "id": "40a462a0349b468c",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "url": "https://infoq.cn/article/4vFAyqkyFFlgTZossQqF",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:27:38+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "生数科技 Motubrain 2.0 全家桶开源，连训练经验一并公开",
+        "takeaway": "生数科技把模型、真机数据和训练经验整套开源，机器人研发者可少走弯路。",
+        "bullets": [
+          "生数科技开源 Motubrain 2.0 全家桶",
+          "除模型和真机数据外，还公开训练经验",
+          "面向机器人研发，降低复现与训练门槛"
+        ],
+        "detail": "生数科技将 Motubrain 2.0 整套资源开源，包括模型、真实机器人数据和训练经验。对做机器人模型的团队来说，这相当于把可复用的数据和调训方法一起放出，便于复现和二次开发。",
+        "generatedAt": "2026-12-03T01:05:20+08:00"
+      }
+    },
     {
       "id": "8acda4a35599344a",
       "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
@@ -49,6 +123,146 @@
       "score": 35,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "33f7c9fe6263cc43",
+      "title": "Lots of Popular Deepfake Nude Apps Are Still Available in Europe Despite Ban",
+      "url": "https://wired.com/story/deepfake-nude-ban-in-europe-not-working",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T24:53:30+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "ban"
+      ],
+      "confidence": 0.5,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "欧盟禁令生效，热门AI脱衣应用仍可获取",
+        "takeaway": "欧盟虽已禁止AI脱衣应用，但许多流行应用仍可访问，凸显执法难题。",
+        "bullets": [
+          "欧盟新规禁止AI脱衣应用，但执行不力。",
+          "热门深度伪造裸体应用在欧洲仍可下载使用。",
+          "监管与平台治理面临挑战，用户隐私风险持续。"
+        ],
+        "detail": "尽管欧盟出台了新禁令，但利用AI去除人物衣物的应用在欧盟境内仍然很容易获取。这表明禁令执行面临挑战，相关应用并未被有效下架。",
+        "generatedAt": "2026-12-03T01:05:26+08:00"
+      }
+    },
+    {
+      "id": "4808598287cbb93b",
+      "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "url": "https://infoq.cn/article/lNHez5vSzc08P5Nu9NwL",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T07:03:20+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "PICO Space Pro 体验：MR 设备的好时代来了",
+        "takeaway": "InfoQ 中国发文称 PICO Space Pro 让作者相信 MR 设备终于迎来好时代，值得关注。",
+        "bullets": [
+          "InfoQ 中国发布 PICO Space Pro 体验文章",
+          "作者认为 MR 设备终于等到了一个好时代",
+          "文章聚焦 PICO Space Pro 的实际体验"
+        ],
+        "detail": "InfoQ 中国发布了一篇关于 PICO Space Pro 的文章，作者在体验后表示，这款设备让他相信 MR 设备终于等到了一个好时代。文章围绕 PICO Space Pro 展开，分享了作者对 MR 设备发展的看法。",
+        "generatedAt": "2026-12-03T01:05:26+08:00"
+      }
+    },
+    {
+      "id": "36434ac097603513",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "url": "https://infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:47:37+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Quick BI 数据分析智能体的可靠工程实践",
+        "takeaway": "InfoQ 分享 Quick BI 数据分析智能体的工程实践，关注其可靠性设计。",
+        "bullets": [
+          "InfoQ 中国发布 Quick BI 数据分析智能体可靠工程实践内容",
+          "主题聚焦智能体在数据分析场景的工程可靠性",
+          "面向对 BI 与 AI 结合感兴趣的开发者"
+        ],
+        "detail": "InfoQ 中国刊文介绍 Quick BI 数据分析智能体的可靠工程实践。内容围绕该智能体在数据分析场景中的工程实现与可靠性保障展开，具体细节需查看原文。",
+        "generatedAt": "2026-12-03T01:05:27+08:00"
+      }
+    },
+    {
+      "id": "1249c1caa7ee9aa9",
+      "title": "云计算的客户，正在从人变成 Agent",
+      "url": "https://infoq.cn/article/mvJSvvFuH4gGI9h3AZCh",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:39:57+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "客户"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "云计算的客户正从人变成 Agent",
+        "takeaway": "InfoQ 指出云计算客户主体正从人转向 AI Agent，值得关注其带来的服务模式变化。",
+        "bullets": [
+          "InfoQ 中国提出云计算客户正从人变成 Agent",
+          "这一转变涉及云服务的使用主体和交互方式",
+          "可能影响云厂商的产品设计与服务模式"
+        ],
+        "detail": "InfoQ 中国发文指出，云计算的客户正在从人类用户转变为 AI Agent。这意味着云服务的使用主体和交互方式可能发生变化，云厂商需要适应这一趋势。",
+        "generatedAt": "2026-12-03T01:05:27+08:00"
+      }
     }
   ],
   "topic": "ai"

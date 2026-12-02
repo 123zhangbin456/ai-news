@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T19:29:34+08:00",
+  "updatedAt": "2026-12-03T01:05:27+08:00",
   "items": [
     {
       "id": "9b3953c4af5fc7d3",
@@ -80,6 +80,78 @@
       "pushedAt": "2026-12-02T19:00:42+08:00"
     },
     {
+      "id": "8c5d30bc595d65a8",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T22:00:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 67,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AWS 首次将 Anthropic Claude 引入本地部署",
+        "takeaway": "Claude 成为 AWS AI Factories 托管基础设施的选项，首次进入客户数据中心。",
+        "bullets": [
+          "Claude 可通过 AWS 全托管 AI Factories 在本地运行",
+          "这是 Anthropic 模型首次支持客户自有数据中心部署",
+          "面向对数据驻留和合规有要求的企业客户"
+        ],
+        "detail": "AWS 将 Anthropic 的 Claude 模型纳入其全托管 AI Factories 基础设施选项，这意味着客户首次可以在自己的数据中心内运行 Claude。此举主要服务那些需要数据留在本地、满足合规要求的企业。",
+        "generatedAt": "2026-12-03T01:05:15+08:00"
+      }
+    },
+    {
+      "id": "bf55831474d78237",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T22:35:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "app"
+      ],
+      "confidence": 1,
+      "score": 59,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 向 ChatGPT Plus 推出 Dots 智能体",
+        "takeaway": "OpenAI 为 ChatGPT Plus 用户上线 Dots 智能体，并更新移动端设计，新增 Dots 标签页。",
+        "bullets": [
+          "Dots 智能体面向 ChatGPT Plus 订阅用户推出",
+          "ChatGPT 移动应用新增 Dots 标签页",
+          "移动端界面设计同步更新"
+        ],
+        "detail": "OpenAI 正在向 ChatGPT Plus 用户推出名为 Dots 的智能体功能。同时，ChatGPT 移动应用的设计也得到更新，增加了一个专门用于 Dots 的标签页。",
+        "generatedAt": "2026-12-03T01:05:15+08:00"
+      }
+    },
+    {
       "id": "d09c004f6c43b544",
       "title": "Verre 0.5.1 发布：14MB 原生 Rust 的 AI 编程 CLI 统一客户端",
       "url": "https://oschina.net/news/503963",
@@ -117,6 +189,42 @@
         ],
         "detail": "Verre 0.5.1 正式发布，名字取自法语“玻璃”。它用 Rust 和系统原生 WebView 构建，主程序约 14MB，不依赖 Electron 与 Node。它能把本机已安装登录的 Claude Code、Codex、Cursor、Gemini CLI 等 22 款以上 AI 编程 CLI 统一到一个客户端里使",
         "generatedAt": "2026-12-02T19:00:23+08:00"
+      }
+    },
+    {
+      "id": "0308e876406781ff",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T22:30:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "available"
+      ],
+      "confidence": 1,
+      "score": 58,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 将 Dots AI 代理下放至 20 美元 Plus 套餐",
+        "takeaway": "OpenAI 把 Dots AI 代理从 100 美元 Pro 档下放到 20 美元 Plus 档，月费门槛直降 80 美元。",
+        "bullets": [
+          "Dots AI 代理今日起向 ChatGPT Plus 用户开放",
+          "此前仅限月费 100 美元起的 Pro 套餐使用",
+          "Plus 用户每月 20 美元即可用上该功能"
+        ],
+        "detail": "OpenAI 宣布，Dots AI 代理从今天起可在每月 20 美元的 ChatGPT Plus 套餐中使用。Dots 最初于 9 月推出，当时只面向每月 100 美元起的 Pro 套餐用户。",
+        "generatedAt": "2026-12-03T01:05:15+08:00"
       }
     },
     {
@@ -228,6 +336,43 @@
       }
     },
     {
+      "id": "fb98088bba8c4bac",
+      "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
+      "url": "https://leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+      "summary": "2025 年 2 月，沈俊潇飞抵旧金山。下了飞机就开始见投资人，短短两周，他拿到多家一线美元基金的意向，最终却出人意料地婉拒了大基金，选了专注种子轮的机构，迅速敲定 800 万美元融资，正式成立了 Memories.ai。这种反常与果断，几乎贯穿了他近几年的每一次关键抉择。 2022 年初，经剑桥导师——欧洲 HCI+AR 交互领军者 Per Ola Kristensson 引荐，尚未毕业但已提前修完课程和论文的沈俊潇，一边挂着 PhD、一边全职加入 Meta Reality…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T17:44:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "多模态",
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Memories.ai沈俊潇：AI视频理解迎Claude时刻",
+        "takeaway": "Memories.ai创始人沈俊潇认为AI视频理解正迎来关键突破，机器人数据是杀手级场景。",
+        "bullets": [
+          "沈俊潇2025年2月赴旧金山两周内获多家一线美元基金意向，最终选种子轮机构完成800万美元融资。",
+          "他判断AI视频理解将迎来类似Claude的突破时刻，机器人数据是核心落地场景。",
+          "沈俊潇曾挂PhD全职加入Meta Reality，此前由剑桥导师引荐。"
+        ],
+        "detail": "2025年2月，沈俊潇在旧金山两周内拿到多家一线美元基金意向，却婉拒大基金，选择专注种子轮的机构，迅速敲定800万美元融资并成立Memories.ai。他认为AI视频理解正迎来“Claude时刻”，机器人数据是杀手级场景。此前他挂PhD全职加入Meta Reality，由剑桥导师引荐。",
+        "generatedAt": "2026-12-03T01:05:17+08:00"
+      }
+    },
+    {
       "id": "54892e833f2526c3",
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
@@ -335,6 +480,115 @@
         ],
         "detail": "InfoQ中国报道，DeepMind负责后训练的掌门人揭秘Gemini如何打翻身仗：靠约10万人参与的真实实战数据来喂养和调优模型。效果连一贯的黑粉都改口称“Gemini真香”，说明后训练和真人反馈对模型实际体验影响很大。",
         "generatedAt": "2026-12-02T19:00:27+08:00"
+      }
+    },
+    {
+      "id": "472e764eb88a464d",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T08:00:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "assistant",
+        "available"
+      ],
+      "confidence": 1,
+      "score": 52,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "ChatGPT Plus 全球上线 Dots 主动助手",
+        "takeaway": "OpenAI 将 Dots 推向全球 Plus 用户，助手从被动应答转向主动处理日常任务。",
+        "bullets": [
+          "Dots 现面向全球 ChatGPT Plus 用户开放",
+          "可跨应用工作，主动处理日常事务",
+          "覆盖家庭与工作场景，提升自动化程度"
+        ],
+        "detail": "OpenAI 宣布 Dots 功能已向全球 ChatGPT Plus 订阅用户开放。这是一个主动型助手，能跨应用处理日常任务，在家庭和工作场景中提供帮助。",
+        "generatedAt": "2026-12-03T01:05:17+08:00"
+      }
+    },
+    {
+      "id": "622a06fa28d80911",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T23:59:23+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "introducing"
+      ],
+      "confidence": 1,
+      "score": 52,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "MolmoWeb 2 发布：用强化学习推进开源视觉网页智能体",
+        "takeaway": "Hugging Face 推出 MolmoWeb 2，以强化学习提升开源视觉网页智能体能力，值得关注开源网页自动化进展。",
+        "bullets": [
+          "Hugging Face 发布 MolmoWeb 2，聚焦视觉网页智能体。",
+          "采用强化学习方法推进开源视觉网页智能体。",
+          "面向网页操作场景，具体能力与基准未在标题中说明。"
+        ],
+        "detail": "Hugging Face 发布了 MolmoWeb 2，定位是推进开源视觉网页智能体。它强调用强化学习来提升这类智能体的能力，但标题未透露具体功能、性能数据或开放范围。",
+        "generatedAt": "2026-12-03T01:05:17+08:00"
+      }
+    },
+    {
+      "id": "01182928d9f981a8",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T21:00:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "research"
+      ],
+      "confidence": 1,
+      "score": 52,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "红杉、Index、Bessemer 押注 Ora 7500 万美元，让网页为 AI 智能体做好准备",
+        "takeaway": "Ora 成立仅六个月估值达 4.35 亿美元，获顶级风投支持，并与谷歌、Anthropic、OpenAI 合作研究 AI 智能体。",
+        "bullets": [
+          "Ora 完成 7500 万美元融资，投资方包括红杉、Index 和 Bessemer。",
+          "公司成立仅六个月，估值已达 4.35 亿美元。",
+          "Ora 正与谷歌、Anthropic 和 OpenAI 合作开展 AI 智能体研究。"
+        ],
+        "detail": "Ora 是一家成立仅六个月的初创公司，最新融资 7500 万美元，估值达 4.35 亿美元。投资方包括红杉、Index 和 Bessemer。该公司正与谷歌、Anthropic 和 OpenAI 合作，研究如何让网页更好地支持 AI 智能体。",
+        "generatedAt": "2026-12-03T01:05:18+08:00"
       }
     },
     {
@@ -564,6 +818,42 @@
       }
     },
     {
+      "id": "e60c93c5682bec37",
+      "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
+      "url": "https://leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
+      "summary": "2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合： 他们都出自同一个地方 —— 阿里。盖坤 ，可灵 AI 公司董事兼 CEO，原快手高级副总裁，阿里妈妈 P10 出身； 周畅 ，字节 Seed 多模态方向核心负责人，原阿里达摩院通义千问技术负责人； 张迪 ，阿里集团VP，HappyHorse 视频生成项目负责人，原阿里妈妈技术专家。有人…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T17:46:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "多模态"
+      ],
+      "confidence": 0.5,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "阿里系三将掌舵AI视频：可灵、Seedance、HappyHorse同台竞技",
+        "takeaway": "2026年AI视频赛道火热，三家头部产品负责人均出自阿里，形成同源竞争格局。",
+        "bullets": [
+          "快手可灵CEO盖坤、字节Seedance负责人周畅、阿里HappyHorse负责人张迪均曾任职阿里。",
+          "盖坤出身阿里妈妈P10，周畅曾任达摩院通义千问技术负责人，张迪为原阿里妈妈技术专家。",
+          "三家产品在AI视频赛道排名靠前，竞争激烈，背后人才同源引发关注。"
+        ],
+        "detail": "2026年AI视频赛道竞争白热化，快手可灵、字节Seedance、阿里HappyHorse位列前茅。有趣的是，这三款产品的操盘手盖坤、周畅、张迪都曾在阿里任职，如今各为其主同台打擂。",
+        "generatedAt": "2026-12-03T01:05:19+08:00"
+      }
+    },
+    {
       "id": "38c6f5b03138e989",
       "title": "Muse Charm launches this week, and it’s going on sale today",
       "url": "https://theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
@@ -598,6 +888,44 @@
         ],
         "detail": "Meta 公布了 Muse Charm 这款 AI 小设备，售价 299 美元，现在就能通过向 Muse AI 代理下单购买。据彭博社报道，它将于周四在 Meta 门店上架。这是一款带屏幕的小型设备。",
         "generatedAt": "2026-12-02T19:00:32+08:00"
+      }
+    },
+    {
+      "id": "aeb65eca143a0ac2",
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "url": "https://leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+      "summary": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。作者丨齐铖湧编辑丨岑峰半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门供上层推理模型调度技能。图：CoRL 2026 官方博客头图 “大模型编排＋技能库调用”，已经是巨头们的共同动…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T18:23:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "开放",
+        "推理模型"
+      ],
+      "confidence": 0.5,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "千诀 PoliAct 登顶 LADDER-Lite，长程任务最高分 75.7%",
+        "takeaway": "清华系具身大脑公司千诀的 PoliAct 在长程任务榜单 LADDER-Lite 拿下最高公开成绩，跑通具身智能第三条路。",
+        "bullets": [
+          "千诀 PoliAct 在 LADDER-Lite 长程任务榜单取得 75.7% 最高公开成绩。",
+          "该成果被视为 robot use agent 方向的新进展，跑通具身第三条路。",
+          "CoRL 现场 Agentic Robotics 被单列展示，巨头正推进大模型编排加技能库调用。"
+        ],
+        "detail": "千诀科技（清华系具身大脑公司）的 PoliAct 在长程任务榜单 LADDER-Lite 上取得 75.7% 的最高公开成绩。雷锋网称这是 robot use agent 的又一力作，跑通了具身智能的第三条路。背景是 CoRL 上 Agentic Robotics 被单独展示，伯克利与英伟达的 GaP、英伟达 GR00",
+        "generatedAt": "2026-12-03T01:05:20+08:00"
       }
     },
     {
@@ -744,6 +1072,44 @@
         ],
         "detail": "微软发布了 .NET 11，主要更新包括 C# 15 支持联合类型，提供原生 AOT 的 CLI 宿主以改善启动和部署，以及在 MAUI 中默认使用 CoreCLR 运行时。这些变化旨在提高开发效率和应用程序性能。",
         "generatedAt": "2026-12-02T19:00:35+08:00"
+      }
+    },
+    {
+      "id": "ad4a2532d7bdceb5",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T20:27:57+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "feature",
+        "features",
+        "updates"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Google 搜索新增“收藏”功能，让常用网站更易出现",
+        "takeaway": "Google 改进搜索、Discover 和 AI 模式，让用户偏好的网站更常出现，并给发布者提供 AI 搜索曝光数据。",
+        "bullets": [
+          "推出统一的“收藏”功能，集中管理常用网站",
+          "搜索、Discover 和 AI 模式将优先展示用户收藏的站点",
+          "发布者可查看自己在 AI 搜索功能中的出现频率"
+        ],
+        "detail": "Google 正在更新搜索产品，让用户收藏的网站更频繁地出现在搜索结果、Discover 和 AI 模式中。同时，发布者能了解自己在 AI 搜索里的曝光情况。其中一项变化是统一的“收藏”功能，方便用户集中查看和管理偏好网站。",
+        "generatedAt": "2026-12-03T01:05:22+08:00"
       }
     },
     {
@@ -1071,6 +1437,112 @@
       "pushed": false
     },
     {
+      "id": "1892b127ca8ef8d1",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T23:06:47+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "EVA-Bench 扩展多语言：英文分数掩盖了什么",
+        "takeaway": "EVA-Bench 新增多语言评测，揭示仅看英文成绩会漏掉非英语场景的真实表现。",
+        "bullets": [
+          "EVA-Bench 从英文评测扩展到多语言评测",
+          "英文高分不代表其他语言同样可靠",
+          "多语言评测能暴露跨语言性能差异",
+          "对多语言 AI 应用的选型与评估有参考价值"
+        ],
+        "detail": "EVA-Bench 原本主要用英文衡量模型表现，现在加入了多语言版本。它想说明的是：只看英文分数，可能看不出模型在其他语言上的短板或差异，多语言评测才能更全面反映实际可用性。",
+        "generatedAt": "2026-12-03T01:05:22+08:00"
+      }
+    },
+    {
+      "id": "3850b202bdb88064",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T21:01:50+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "enterprise"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Jio联手埃森哲投资4.8亿美元，进军美国企业AI市场",
+        "takeaway": "印度信实旗下Jio与埃森哲成立合资公司，借自身业务打磨AI产品，再通过埃森哲全球客户网络销售。",
+        "bullets": [
+          "Jio与埃森哲成立4.8亿美元合资公司，瞄准美国企业AI市场",
+          "利用信实自身业务开发并测试AI产品",
+          "借助埃森哲全球客户基础进行销售",
+          "印度电信巨头首次大规模进军美国企业AI领域"
+        ],
+        "detail": "印度信实集团旗下Jio与埃森哲共同出资4.8亿美元成立合资企业，目标直指美国企业AI市场。该合资公司将利用信实自身的业务场景来开发和测试AI产品，并依托埃森哲的全球客户网络进行销售。",
+        "generatedAt": "2026-12-03T01:05:24+08:00"
+      }
+    },
+    {
+      "id": "13dd22e63416b2cc",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T21:00:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Motional在拉斯维加斯推出完全无人驾驶出租车服务",
+        "takeaway": "现代汽车旗下Motional通过Uber在拉斯维加斯上线全无人Robotaxi，自动驾驶商业化再进一步。",
+        "bullets": [
+          "Motional由现代汽车集团控股，在拉斯维加斯启动全无人出租车服务。",
+          "服务通过Uber平台提供，用户可呼叫无人驾驶车辆。",
+          "这是自动驾驶出租车商业化的重要进展，或推动行业竞争。"
+        ],
+        "detail": "现代汽车集团控股的自动驾驶公司Motional在拉斯维加斯正式推出完全无人驾驶的出租车服务，用户可通过Uber平台呼叫。这标志着自动驾驶技术向商业化运营迈出关键一步。",
+        "generatedAt": "2026-12-03T01:05:24+08:00"
+      }
+    },
+    {
       "id": "9243b7c2dcaa250a",
       "title": "SpaceX is planning to launch $19 billion of chips into space every year",
       "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
@@ -1121,6 +1593,40 @@
       "score": 39,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "3763e6e29a36b5b5",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "url": "https://theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned sin…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T20:00:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "国会为何盯上黄仁勋？硅谷造神策略引争议",
+        "takeaway": "The Verge 评论质疑硅谷将公司价值系于黄仁勋一人的策略，并预测国会可能因此对他展开质询。",
+        "bullets": [
+          "硅谷推崇黄仁勋的“伟人理论”，被指战略上不明智。",
+          "评论认为国会可能出于政治动机对黄仁勋进行质询。",
+          "事件反映英伟达与黄仁勋个人影响力与政治风险交织。"
+        ],
+        "detail": "The Verge 评论认为，硅谷将公司价值寄托于黄仁勋个人的“伟人理论”在战略上相当愚蠢，但这至少能提供娱乐。文章暗示国会可能因此对黄仁勋展开质询，并回顾了近期相关动态。",
+        "generatedAt": "2026-12-03T01:05:24+08:00"
+      }
     },
     {
       "id": "32f300015a9033fe",
@@ -1255,6 +1761,43 @@
       "score": 37,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "9134a8c89d68113e",
+      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+      "url": "https://solidot.org/story?sid=86055",
+      "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量生成的低质量页面。",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T21:08:29+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "正式版"
+      ],
+      "confidence": 1,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Steam取消新品节后，itch.io宣布自办新品节",
+        "takeaway": "itch.io 接棒 Steam 空档，允许 AI 但严控低质内容，独立游戏多了一个曝光窗口。",
+        "bullets": [
+          "Steam 取消明年 2 月新品节，itch.io 随即宣布自办同名活动。",
+          "itch.io 允许生成式 AI，但提供玩家过滤机制，筛选比 Steam 更完善。",
+          "活动要求游戏未发布或为重大更新，且必须可游玩，禁止 AI 批量低质页面。"
+        ],
+        "detail": "Steam 取消明年 2 月新品节后，独立游戏平台 itch.io 宣布在 2 月底举办自己的新品节。它允许开发者使用生成式 AI，但玩家可过滤此类内容，筛选机制比 Steam 更完善。参加游戏须未发布或为重大更新，活动开始时必须可玩，并严禁 AI 批量生成的低质量页面。",
+        "generatedAt": "2026-12-03T01:05:26+08:00"
+      }
     },
     {
       "id": "10f701649ddc87f1",
@@ -1789,6 +2332,32 @@
       "pushed": false
     },
     {
+      "id": "7b2cd441e835f18c",
+      "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153",
+      "url": "https://leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+      "summary": "模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。作者丨张岂萍编辑丨张驰 AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。问题在于，现有的生成方法各有短板。文生图模型生成的通常是一张完整的图片，文字、背景和装饰元素融合在一起， 缺少可以单独修改的结构。而传统布局生成方法虽然保留了文字和图片的位置、大小等信息，却又难以呈现渐变、阴影、滤镜等复杂视觉效果。获评 ACM MM 2026 最…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T17:37:00+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文",
+        "paper"
+      ],
+      "confidence": 0.81,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "f077fcfd903e4f0d",
       "title": "AI四周年，人类在焦虑什么？",
       "url": "https://tmtpost.com/8226200.html",
@@ -1902,6 +2471,102 @@
       ],
       "confidence": 1,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a90be8de760929d5",
+      "title": "教师在帮助学生解难题上优于 AI",
+      "url": "https://solidot.org/story?sid=86056",
+      "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T22:58:23+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5124a3a671b1ade4",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 115 # Comments: 96",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T22:48:05+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "policy"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "13a779a92103e3e6",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 349 # Comments: 480",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T22:34:39+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "488644cd2609e754",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 253 # Comments: 220",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-02T19:52:13+08:00",
+      "fetchedAt": "2026-12-03T01:05:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
       "related": [],
       "pushed": false
     },
