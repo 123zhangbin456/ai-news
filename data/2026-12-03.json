@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T23:27:05+08:00",
+  "updatedAt": "2026-12-04T05:14:45+08:00",
   "items": [
     {
       "id": "ff0b544740bdd8c5",
@@ -579,6 +579,43 @@
       }
     },
     {
+      "id": "3b89e611a996b5f1",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T23:48:02+08:00",
+      "fetchedAt": "2026-12-04T05:14:32+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "NVIDIA"
+      ],
+      "confidence": 0.86,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "沃伦炮轰黄仁勋：对华芯片销售与特朗普关系成焦点",
+        "takeaway": "美国参议员沃伦指责英伟达CEO黄仁勋对华售芯及与特朗普政府关系，引发国家安全与政治争议。",
+        "bullets": [
+          "沃伦指控黄仁勋在对华芯片销售上存在欺骗行为。",
+          "争议还涉及黄仁勋与特朗普政府的关联。",
+          "沃伦将此定性为国家安全与政治腐败丑闻。"
+        ],
+        "detail": "美国参议员伊丽莎白·沃伦公开批评英伟达CEO黄仁勋，围绕对华芯片销售、涉嫌欺骗以及他与特朗普政府的关系。沃伦将这一争议称为国家安全和政治腐败丑闻，使英伟达的对华业务面临更多政治审视。",
+        "generatedAt": "2026-12-04T05:14:39+08:00"
+      }
+    },
+    {
       "id": "381aebe8e8a84ccf",
       "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
       "url": "https://ifanr.com/1697716",
@@ -790,6 +827,42 @@
         ],
         "detail": "12 月 2 日，PICO 在北京发布分体式 MR 设备 Space Pro。它用双芯分体架构做到 264 克轻量佩戴，同时释放旗舰算力，并落地全链路 AI 能力，覆盖多种场景。PICO 称这是从底层架构重构 MR 产品，让虚实融合体验进入日常工作生活。",
         "generatedAt": "2026-12-03T21:07:30+08:00"
+      }
+    },
+    {
+      "id": "ec02305e0a9f653f",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T20:00:00+08:00",
+      "fetchedAt": "2026-12-04T05:14:32+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "alignment"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 详解对齐测量：静态评估、监控与对抗审计",
+        "takeaway": "OpenAI 公开其对齐测量方法，涵盖静态评估、训练部署监控和对抗审计，并说明各方法能揭示什么、局限在哪。",
+        "bullets": [
+          "静态评估：在固定测试集上衡量模型行为，可重复但可能脱离实际场景。",
+          "训练与部署监控：实时观察模型表现，能发现动态风险但覆盖有限。",
+          "对抗审计：主动寻找漏洞，揭示潜在失败模式但依赖审计者能力。"
+        ],
+        "detail": "OpenAI 介绍其对齐测量采用三种方式：静态评估、训练和部署期间的监控、以及对抗审计。文章解释了每种方法能揭示哪些问题，以及各自的不足之处。",
+        "generatedAt": "2026-12-04T05:14:40+08:00"
       }
     },
     {
@@ -1114,6 +1187,42 @@
       }
     },
     {
+      "id": "66a22631f3539625",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T16:00:00+08:00",
+      "fetchedAt": "2026-12-04T05:14:32+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "explains"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Pillsbury律所用AI盘活集体法律知识",
+        "takeaway": "律所首席AI官谈AI如何帮律师调用过往成果，同时保留法律判断权。",
+        "bullets": [
+          "Pillsbury律所正重新思考如何让律师获取所内集体法律知识。",
+          "首席AI官Oz Benamram表示AI可辅助律师借鉴过往工作成果。",
+          "强调法律判断仍由律师掌握，AI不替代专业决策。"
+        ],
+        "detail": "Pillsbury律所首席AI官Oz Benamram介绍，AI能帮助律师更方便地利用律所积累的过往工作成果，但最终的法律判断依然由律师自己做出。这体现了律所在引入AI时对专业掌控的重视。",
+        "generatedAt": "2026-12-04T05:14:42+08:00"
+      }
+    },
+    {
       "id": "94e1925493f4c6d4",
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
@@ -1256,6 +1365,40 @@
       "score": 39,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "c794660dc50f3523",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T23:55:32+08:00",
+      "fetchedAt": "2026-12-04T05:14:32+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Molmo 3：为开源视觉语言模型引入3D理解与定位能力",
+        "takeaway": "Molmo 3 在开源视觉语言模型中新增3D理解与定位，让AI不仅能识别物体，还能感知空间位置。",
+        "bullets": [
+          "Molmo 3 是 Hugging Face 上的开源视觉语言模型。",
+          "新增 3D 理解与 grounding 能力，可定位物体空间位置。",
+          "面向研究社区开放，推动多模态空间智能发展。"
+        ],
+        "detail": "Molmo 3 是一个开源视觉语言模型，在原有能力基础上加入了 3D 理解和 grounding（定位）。这意味着模型不仅能识别图像中的物体，还能理解它们在三维空间中的位置关系，并给出具体定位。该模型已在 Hugging Face 发布，供研究者和开发者使用。",
+        "generatedAt": "2026-12-04T05:14:44+08:00"
+      }
     },
     {
       "id": "89c5d2b005a4a44c",
@@ -1451,6 +1594,42 @@
       "score": 37,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "5a4c2b6e8ef82ac8",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer",
+      "summary": "Article URL: https://ruxytrace.com/research/thought-transfer/ Comments URL: https://news.ycombinator.com/item?id=50745210 Points: 182 # Comments: 102",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T21:20:42+08:00",
+      "fetchedAt": "2026-12-04T05:14:32+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Qwen"
+      ],
+      "confidence": 0.75,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "把人类想法“传”进 Qwen：一项新研究引热议",
+        "takeaway": "有研究尝试将人类思维直接迁移到 Qwen 模型，Hacker News 上引发 182 分、102 条讨论。",
+        "bullets": [
+          "研究主题是把人类想法迁移进 Qwen 模型",
+          "发布在 Hacker News，获 182 分、102 条评论",
+          "具体方法未在标题摘要中说明，需看原文"
+        ],
+        "detail": "Hacker News 上出现一篇题为《Transferring Human Thoughts into Qwen》的研究文章，讨论把人类想法迁移到 Qwen 模型。帖子获得 182 分和 102 条评论，关注度较高，但摘要未透露具体技术路线和实验细节。",
+        "generatedAt": "2026-12-04T05:14:45+08:00"
+      }
     },
     {
       "id": "8acda4a35599344a",
@@ -2030,6 +2209,42 @@
         ],
         "detail": "Gentlr承诺借助AI替身实现“零破裂”分手，听起来像反乌托邦服务，但它其实是一家假创业公司，目的是推广一部恐怖片。不过，它设想的AI介入亲密关系的未来，在现实中已初现端倪。",
         "generatedAt": "2026-12-03T23:27:04+08:00"
+      }
+    },
+    {
+      "id": "386f9e1a00807ab0",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 330 # Comments: 109",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T23:52:34+08:00",
+      "fetchedAt": "2026-12-04T05:14:32+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "multimodal"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "MiniMax 发布开源多模态 MoE 模型 M4",
+        "takeaway": "MiniMax 推出开放权重、原生多模态的混合专家模型 M4，登上 Hacker News 热榜。",
+        "bullets": [
+          "MiniMax 发布 M4，开放权重，可自由下载使用",
+          "采用 MoE 架构，原生支持多模态输入",
+          "Hacker News 获 330 分、109 条评论，关注度高"
+        ],
+        "detail": "MiniMax 在 GitHub 上发布了 M4 模型，这是一款开放权重的混合专家（MoE）架构模型，原生支持多模态。该消息在 Hacker News 上引发讨论，获得 330 分和 109 条评论，显示开发者社区对开源多模态模型的关注。",
+        "generatedAt": "2026-12-04T05:14:45+08:00"
       }
     },
     {
