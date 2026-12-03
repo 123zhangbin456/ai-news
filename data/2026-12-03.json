@@ -1,7 +1,407 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T02:00:27+08:00",
+  "updatedAt": "2026-12-03T21:07:33+08:00",
   "items": [
+    {
+      "id": "8108ba6c35adcec3",
+      "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
+      "url": "https://oschina.net/news/504024/openai-models-stay-grok-build-after-spacex",
+      "summary": "OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。 OpenAI 那条帖子写得很客气：“对开发者来说是好消息，OpenAI 和 SpaceX 的团队努力达成了一项新协议，把包括 Astra 在内的 OpenAI 模型带到 @Build（原 Cursor）。我们一起取得了重要的技术进展，使我们能够把这些模型继续留在一...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T14:55:25+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "接入"
+      ],
+      "confidence": 0.17,
+      "score": 58,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 与 SpaceX 达成协议，GPT 模型继续留在 Grok Build",
+        "takeaway": "双方谈成新协议，OpenAI 模型不会从 Grok Build 撤出，开发者可继续使用。",
+        "bullets": [
+          "OpenAI 官宣与 SpaceX 达成新协议",
+          "包括 Astra 在内的 OpenAI 模型继续留在 Grok Build",
+          "Grok Build 即原 Cursor，开发者使用不受影响"
+        ],
+        "detail": "OpenAI 宣布与 SpaceX 达成新协议，把包括 Astra 在内的 OpenAI 模型继续接入 Grok Build（原 Cursor）。OpenAI 称双方取得重要技术进展，因此这些模型能留在该平台，对开发者是好消息。",
+        "generatedAt": "2026-12-03T21:07:22+08:00"
+      }
+    },
+    {
+      "id": "125673c215082a20",
+      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "url": "https://infoq.cn/article/4HGKwHHAyGsSEBNufvqk",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T23:33:59+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI限速大戏：Anthropic与OpenAI遭用户吐槽",
+        "takeaway": "Anthropic和OpenAI的限速措施引发用户不满，大家并不买账。",
+        "bullets": [
+          "Anthropic和OpenAI对AI服务进行限速，引发用户抱怨。",
+          "用户对限速措施不买账，甚至希望谷歌碾压它们。",
+          "限速可能影响用户体验和竞争格局。"
+        ],
+        "detail": "Anthropic和OpenAI近期对AI服务实施限速，引发用户不满。用户吐槽不断，甚至有人表示希望谷歌在竞争中碾压它们。这一事件反映了AI服务供需矛盾及用户对体验的重视。",
+        "generatedAt": "2026-12-03T21:07:23+08:00"
+      }
+    },
+    {
+      "id": "0858f519b1f00160",
+      "title": "Verre 0.5.3 发布，新增额度总览与会话选项记忆",
+      "url": "https://oschina.net/news/504004",
+      "summary": "开源轻量级 AI 编程命令行统一客户端 Verre 已发布 0.5.3 版本。Verre（法语“玻璃”）基于 Rust 与系统原生 WebView（Tauri 2）构建，主程序约 14 MB，无需 Electron 或 Node 运行时。它能在同一个窗口中使用本机已安装并登录的 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、DeepSeek Harness、CodeBuddy、Q...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T06:54:25+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Claude",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "confidence": 0.58,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Verre 0.5.3 发布：新增额度总览与会话选项记忆",
+        "takeaway": "轻量级 AI 编程命令行统一客户端 Verre 更新，加入额度总览和会话选项记忆，提升多工具切换体验。",
+        "bullets": [
+          "Verre 0.5.3 新增额度总览功能，方便查看各 AI 工具用量。",
+          "新增会话选项记忆，减少重复配置操作。",
+          "基于 Rust 与 Tauri 2 构建，主程序约 14 MB，无需 Electron。",
+          "支持在同一窗口使用 Claude Code、Codex、Cursor 等多种 CLI。"
+        ],
+        "detail": "Verre 是一个开源轻量级 AI 编程命令行统一客户端，用 Rust 和系统原生 WebView 构建，体积小且不依赖 Electron 或 Node。0.5.3 版本新增额度总览和会话选项记忆，让用户在一个窗口里管理多个已登录的 AI 编程工具时更省事。",
+        "generatedAt": "2026-12-03T21:07:23+08:00"
+      }
+    },
+    {
+      "id": "a2bbe83533141005",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T10:10:36+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "Cursor",
+      "keywords": [
+        "Cursor"
+      ],
+      "confidence": 0.9,
+      "score": 54,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 与 SpaceX 达成新协议，撤销对 Cursor 的断供",
+        "takeaway": "OpenAI 原本要切断 Cursor 的访问，现因与 SpaceX 的新协议而改变决定。",
+        "bullets": [
+          "OpenAI 曾计划切断 Cursor 对其模型的访问。",
+          "双方达成新协议后，OpenAI 撤销了这一决定。",
+          "两家公司领导层过往关系曲折，但合作得以延续。"
+        ],
+        "detail": "OpenAI 原本决定停止向 Cursor 提供模型访问，但在与 SpaceX 达成新协议后改变了主意。尽管两家公司负责人之间关系长期波折，OpenAI 最终没有放弃 Cursor。",
+        "generatedAt": "2026-12-03T21:07:24+08:00"
+      }
+    },
+    {
+      "id": "dd97e74bd4d68c60",
+      "title": "亚马逊云科技发布了一款完全由代理构建的免费 AWS 本地模拟器",
+      "url": "https://infoq.cn/article/ymQ2WvvpstFWS5h0aaWg",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T19:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 52,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "亚马逊云科技推出完全由代理构建的免费 AWS 本地模拟器",
+        "takeaway": "AWS 发布免费本地模拟器，且整个项目由 AI 代理构建，值得关注其开发方式。",
+        "bullets": [
+          "亚马逊云科技发布免费 AWS 本地模拟器",
+          "该模拟器完全由代理（AI Agent）构建",
+          "可用于本地模拟 AWS 服务，降低开发测试成本"
+        ],
+        "detail": "亚马逊云科技发布了一款免费的 AWS 本地模拟器，最大特点是整个项目完全由代理构建。它让开发者在本地就能模拟 AWS 服务，方便开发和测试，也展示了代理参与软件构建的新方式。",
+        "generatedAt": "2026-12-03T21:07:24+08:00"
+      }
+    },
+    {
+      "id": "0595d605e38800c7",
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "url": "https://qbitai.com/2026/12/514561.html",
+      "summary": "投后总估值有望超240亿元",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T15:43:33+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "融资",
+        "估值",
+        "亿元"
+      ],
+      "confidence": 1,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OceanBase获超40亿融资，创纪录估值超240亿",
+        "takeaway": "OceanBase完成超40亿元融资，投后估值超240亿元，创行业纪录，将攻坚企业AI数据难题。",
+        "bullets": [
+          "融资额超40亿元，投后估值超240亿元。",
+          "资金将用于突破企业AI的“数据关”。",
+          "该融资创下同类纪录，引发行业关注。"
+        ],
+        "detail": "OceanBase宣布完成超40亿元融资，投后总估值有望超过240亿元，创下纪录。本轮融资将用于攻克企业AI中最难的“数据关”，即解决数据层面的核心挑战。",
+        "generatedAt": "2026-12-03T21:07:24+08:00"
+      }
+    },
+    {
+      "id": "dff1e9af8cd91161",
+      "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+      "url": "https://qbitai.com/2026/12/514618.html",
+      "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T15:58:57+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "亦庄OPC超级派收官，iCAN2026全国总决赛人气登顶",
+        "takeaway": "北京亦庄OPC超级派暨iCAN2026全国总决赛落幕，活动人气居全国榜首。",
+        "bullets": [
+          "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
+          "活动登顶全国人气榜第一",
+          "现场呈现六大高光时刻"
+        ],
+        "detail": "北京亦庄举办的OPC超级派暨iCAN2026全国总决赛已结束，活动人气排名全国第一。现场有六个亮点时刻，具体内容未在摘要中展开。",
+        "generatedAt": "2026-12-03T21:07:25+08:00"
+      }
+    },
+    {
+      "id": "d13e50cd4fbf3830",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "url": "https://qbitai.com/2026/12/514531.html",
+      "summary": "跻身300B量级第一梯队",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T12:59:37+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "上海创智学院学生团队从零训练千亿级开源基模",
+        "takeaway": "学生团队自研出300B量级开源基础模型，跻身第一梯队，值得关注。",
+        "bullets": [
+          "上海创智学院学生团队从零训练出千亿级开源基模",
+          "模型规模达300B量级，进入第一梯队",
+          "成果属开源工具，或降低大模型研发门槛"
+        ],
+        "detail": "上海创智学院的一群学生从零开始训练出千亿级开源基础模型，规模达到300B量级，并跻身该量级第一梯队。这意味着学生团队也能完成大模型训练，为开源社区提供新选择。",
+        "generatedAt": "2026-12-03T21:07:25+08:00"
+      }
+    },
+    {
+      "id": "b49a7ba1dfcc30bd",
+      "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+      "url": "https://ifanr.com/1698121",
+      "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T16:05:08+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "升级"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI、Anthropic 联手八大巨头呼吁升级密码体系",
+        "takeaway": "AI 安全风险迫近，OpenAI 与 Anthropic 等八大机构罕见联合发声，推动密码体系升级。",
+        "bullets": [
+          "OpenAI、Anthropic 等八大机构联合呼吁升级密码体系",
+          "类比 HTTP 转 HTTPS 的十余年历程，强调时间紧迫",
+          "事件涉及 AI 安全，可能推动行业密码标准变革"
+        ],
+        "detail": "OpenAI 和 Anthropic 等八大机构罕见联手，紧急呼吁升级密码体系。文章以 HTTP 转向 HTTPS 花费十余年为例，暗示当前留给人类升级密码体系的时间已经不多。",
+        "generatedAt": "2026-12-03T21:07:27+08:00"
+      }
+    },
+    {
+      "id": "ff3b97bdd1f2fd2f",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to devel…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:01:43+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 0,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌发布 Gemini 4 Live 语音模型，响应快三倍",
+        "takeaway": "谷歌推出新一代语音 AI 模型，响应速度提升三倍，并新增主动视频功能，语音交互体验再升级。",
+        "bullets": [
+          "Gemini 4 Live 响应速度比上一代快三倍",
+          "新增“主动视频”选项，面向开发者推出",
+          "语音 AI 交互更流畅，或推动实时应用发展"
+        ],
+        "detail": "谷歌发布 Gemini 4 Live 语音模型，声称响应速度达到上一代的三倍。此次更新还向开发者提供“主动视频”功能，让语音 AI 能更主动地参与视频交互场景。",
+        "generatedAt": "2026-12-03T21:07:27+08:00"
+      }
+    },
+    {
+      "id": "758424ebd2562799",
+      "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+      "url": "https://oschina.net/news/504039/amazon-ergo",
+      "summary": "亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚马逊前沿模型研究团队（FMR）开发，定位很明确——\"为真实工作而生的智能体推理模型\"，专攻企业智能体和软件开发场景。...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T17:27:54+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "权重",
+        "开放权重"
+      ],
+      "confidence": 0.19,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "亚马逊发布1.1万亿参数开放权重模型Amazon Ergo",
+        "takeaway": "亚马逊推出首个开放权重模型，主打低价与高速，瞄准企业智能体和软件开发。",
+        "bullets": [
+          "1.1万亿参数，专为长时程任务设计",
+          "定价每百万token输入1美元、输出3美元",
+          "输出速度超每秒400个token",
+          "由亚马逊前沿模型研究团队开发"
+        ],
+        "detail": "亚马逊发布首个开放权重模型Amazon Ergo，拥有1.1万亿参数，定位为“为真实工作而生的智能体推理模型”。它主打低价和高速：每百万token输入1美元、输出3美元，输出速度超每秒400个token，主要面向企业智能体和软件开发场景。",
+        "generatedAt": "2026-12-03T21:07:27+08:00"
+      }
+    },
     {
       "id": "7c89af78b5969ddf",
       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
@@ -77,6 +477,256 @@
       }
     },
     {
+      "id": "381aebe8e8a84ccf",
+      "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+      "url": "https://ifanr.com/1697716",
+      "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T09:46:47+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "ChatGPT 四周年，OpenAI 却面临最艰难一年",
+        "takeaway": "ChatGPT 迎来四岁生日，但 OpenAI 正经历被其称为最糟糕的一年，压力与挑战并存。",
+        "bullets": [
+          "ChatGPT 上线四周年，OpenAI 却称正经历最糟糕的一年。",
+          "爱范儿指出 OpenAI 需要再创造一次 ChatGPT 级别的突破。",
+          "文章暗示 OpenAI 当前面临显著困境，需寻找新增长点。"
+        ],
+        "detail": "ChatGPT 迎来四岁生日，但 OpenAI 却正经历其最糟糕的一年。爱范儿认为，OpenAI 需要再创造一次 ChatGPT 那样的突破，才能走出当前困境。",
+        "generatedAt": "2026-12-03T21:07:28+08:00"
+      }
+    },
+    {
+      "id": "f2921a4160401be4",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T04:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "research"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI研究：企业如何用上前沿推理模型",
+        "takeaway": "OpenAI经济研究发布报告，分析企业使用前沿推理模型的增长趋势及不同岗位的用法差异。",
+        "bullets": [
+          "OpenAI经济研究团队发布报告，聚焦企业使用前沿推理模型的情况。",
+          "报告指出企业使用量正在增长，并分析不同岗位的使用差异。",
+          "研究还关注模型能力差异如何影响企业实际应用。"
+        ],
+        "detail": "OpenAI经济研究团队发布了一份报告，关注企业对前沿推理模型的使用情况。报告分析了这种使用如何增长，以及不同岗位和模型能力下的使用差异。",
+        "generatedAt": "2026-12-03T21:07:28+08:00"
+      }
+    },
+    {
+      "id": "076a2847d4367315",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://dwarkesh.com/p/no-internal-external-gap",
+      "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 784 # Comments: 508",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T04:28:54+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "评论文章呼吁 Anthropic 与 OpenAI 公开内部模型",
+        "takeaway": "一篇 Hacker News 热文主张两家公司应发布其秘密内部模型，引发对 AI 透明度的讨论。",
+        "bullets": [
+          "文章标题直指 Anthropic 和 OpenAI 应公开内部模型",
+          "Hacker News 上获 784 分、508 条评论，讨论热烈",
+          "核心争议在于内部模型与公开模型的差距是否应透明"
+        ],
+        "detail": "Dwarkesh 的文章认为，Anthropic 和 OpenAI 不应只对外发布能力受限的模型，而应公开其内部使用的更强模型。该文在 Hacker News 引发大量讨论，焦点是 AI 公司内部模型与公开模型之间的差距是否合理、是否应被披露。",
+        "generatedAt": "2026-12-03T21:07:30+08:00"
+      }
+    },
+    {
+      "id": "2f48306cefe015b9",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:21:36+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌发布 Gemini 4 Live 与实时翻译，速度大幅提升",
+        "takeaway": "谷歌语音模型升级至 Gemini 4，新增实时翻译功能，语音交互速度显著提升。",
+        "bullets": [
+          "谷歌推出 Gemini 4 Live 语音模型，速度大幅提升",
+          "同步发布 Gemini 4 Live Translate 实时翻译功能",
+          "此次升级意味着谷歌语音产品线全面进入 Gemini 4 时代"
+        ],
+        "detail": "谷歌的语音模型终于迎来 Gemini 4 升级。新发布的 Gemini 4 Live 和 Gemini 4 Live Translate 在速度上有明显提升，后者还提供实时翻译能力。这表明谷歌正将最新的 Gemini 4 技术应用到语音交互场景中。",
+        "generatedAt": "2026-12-03T21:07:29+08:00"
+      }
+    },
+    {
+      "id": "5240401585650268",
+      "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+      "url": "https://leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+      "summary": "12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。作为 PICO 面向空间智能时代打造的旗舰产品，PICO Space Pro 以双芯分体式架构，实现 264 克轻量化佩戴、旗舰级算力释放、全链路 AI 能力落地与全场景体验覆盖，从底层架构出发对 MR 产品进行一次重构，让虚实融合的空间体验真正融入用户的日常工作与生活。十年来，PICO 始终专注于空间计算技术的研发与落地，十年间推出十代产品，为200万用户以及1.3万家企…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T02:08:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "推出"
+      ],
+      "confidence": 0.44,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "PICO 发布分体式 MR 设备 Space Pro，重 264 克",
+        "takeaway": "PICO 推出双芯分体式架构的 Space Pro，主打轻量化与 AI 能力，试图重构 MR 体验。",
+        "bullets": [
+          "PICO 12 月 2 日发布旗舰 MR 设备 Space Pro",
+          "采用双芯分体式架构，整机仅 264 克",
+          "强调全链路 AI 落地与全场景体验覆盖",
+          "PICO 十年推出十代产品，覆盖 200 万用户"
+        ],
+        "detail": "12 月 2 日，PICO 在北京发布分体式 MR 设备 Space Pro。它用双芯分体架构做到 264 克轻量佩戴，同时释放旗舰算力，并落地全链路 AI 能力，覆盖多种场景。PICO 称这是从底层架构重构 MR 产品，让虚实融合体验进入日常工作生活。",
+        "generatedAt": "2026-12-03T21:07:30+08:00"
+      }
+    },
+    {
+      "id": "0744f5605080816d",
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "url": "https://wired.com/story/new-human-rights-complaint-targets-openais-emissions",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T08:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 因碳排放面临联合国人权投诉",
+        "takeaway": "一份提交给联合国的投诉指控 OpenAI 的碳排放可能影响人权，并估算其 2030 年排放量或达中等国家水平。",
+        "bullets": [
+          "投诉已提交至联合国，针对 OpenAI 的碳排放问题。",
+          "估算显示 OpenAI 2030 年排放或相当于一个中等国家。",
+          "投诉将 AI 算力扩张与气候变化的人权影响联系起来。"
+        ],
+        "detail": "一份提交给联合国的投诉将矛头指向 OpenAI 的碳排放。投诉中估算，到 2030 年，OpenAI 的排放量可能达到一个中等国家的水平。这起投诉试图从人权角度审视 AI 公司的环境足迹。",
+        "generatedAt": "2026-12-03T21:07:31+08:00"
+      }
+    },
+    {
+      "id": "db5366900ae80ff5",
+      "title": "Meta TLX：一款支持高级硬件功能的原生 GPU 编译器扩展",
+      "url": "https://infoq.cn/article/EzVZrSvX1WkIVR2FTIML",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T22:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "GPU"
+      ],
+      "confidence": 0.5,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Meta 推出 TLX：原生 GPU 编译器扩展支持高级硬件功能",
+        "takeaway": "Meta 发布 TLX 编译器扩展，让 GPU 编程更直接调用高级硬件特性，或提升 AI 算力效率。",
+        "bullets": [
+          "Meta 推出 TLX，是原生 GPU 编译器扩展。",
+          "支持高级硬件功能，简化底层调用。",
+          "面向 AI 算力场景，或影响 GPU 编程生态。"
+        ],
+        "detail": "Meta 发布了名为 TLX 的 GPU 编译器扩展，它原生支持高级硬件功能。这意味着开发者能更直接地利用 GPU 的底层能力，有望提升 AI 计算任务的效率。",
+        "generatedAt": "2026-12-03T21:07:31+08:00"
+      }
+    },
+    {
       "id": "046a8de9f5593b0c",
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
       "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
@@ -112,6 +762,417 @@
         "detail": "Sonar CEO Tariq Shaukat 表示，至少在可预见的未来，人类在确保编码代理获得正确信息和正确上下文方面仍扮演重要角色。这意味着 AI 软件工厂并非完全自动化，人类仍需参与提供关键输入。",
         "generatedAt": "2026-12-03T02:00:27+08:00"
       }
+    },
+    {
+      "id": "37a45f6781a513d0",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "url": "https://qbitai.com/2026/12/514527.html",
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T10:25:05+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "实验"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+        "takeaway": "双方在杭州揭牌联合实验室，聚焦异构智能计算，推动产学研合作。",
+        "bullets": [
+          "太初元碁与北航杭研院共建的异构智能计算联合实验室在杭州揭牌。",
+          "实验室将聚焦异构智能计算领域的研究与合作。",
+          "此举旨在促进产学研协同，加速相关技术发展。"
+        ],
+        "detail": "太初元碁与北京航空航天大学杭州创新研究院共同建设的异构智能计算联合实验室在浙江杭州正式揭牌。该实验室将围绕异构智能计算开展研究与合作，促进产学研协同创新。",
+        "generatedAt": "2026-12-03T21:07:32+08:00"
+      }
+    },
+    {
+      "id": "970ad1519ff84caa",
+      "title": "WorkBuddy 应用生成背后的数据层：腾讯云 PG",
+      "url": "https://infoq.cn/article/bchowKxa8389jb948X23",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T22:33:34+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "应用"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "WorkBuddy 应用生成背后的数据层：腾讯云 PG",
+        "takeaway": "InfoQ 中国介绍 WorkBuddy 应用生成能力背后的数据层，采用腾讯云 PostgreSQL。",
+        "bullets": [
+          "WorkBuddy 的应用生成能力依托腾讯云 PG 数据层",
+          "内容来自 InfoQ 中国，属产品应用类报道",
+          "摘要仅给出原文入口，未披露更多技术细节"
+        ],
+        "detail": "InfoQ 中国刊文，聚焦 WorkBuddy 应用生成背后的数据层，指出其使用的是腾讯云 PostgreSQL。原文摘要只提供阅读入口，具体架构与实现细节需查看原文。",
+        "generatedAt": "2026-12-03T21:07:32+08:00"
+      }
+    },
+    {
+      "id": "94e1925493f4c6d4",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T04:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Leave a Nest CIO 用 dot 提前发现过时幻灯片",
+        "takeaway": "OpenAI 分享案例：Leave a Nest CIO 用 dot 在研讨会前发现过时幻灯片，并处理 Slack IT 请求。",
+        "bullets": [
+          "Leave a Nest CIO George Yoshida 在研讨会前一天通过 dot 发现过时幻灯片。",
+          "dot 还帮助他处理 Slack 中的 IT 请求。",
+          "该案例由 OpenAI 分享，展示 dot 的实际应用。"
+        ],
+        "detail": "OpenAI 分享了一个案例：Leave a Nest 的 CIO George Yoshida 在研讨会前一天，通过他的 dot 发现了一张过时的幻灯片。他还提到，dot 能帮助他处理 Slack 中的 IT 请求。",
+        "generatedAt": "2026-12-03T21:07:32+08:00"
+      }
+    },
+    {
+      "id": "82621b6b317e970c",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:29:16+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "open source"
+      ],
+      "confidence": 0.6,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Perplexity 遭自主AI黑客攻击，试图窃取令牌",
+        "takeaway": "开源工具Cairn被用于对Perplexity发起自主网络攻击，AI安全风险再引关注。",
+        "bullets": [
+          "攻击者利用开源工具Cairn发起自主AI黑客攻击。",
+          "目标为Perplexity，意图窃取令牌。",
+          "Cairn与广泛使用的Artex黑客工具类似。"
+        ],
+        "detail": "Perplexity遭遇了一次自主AI黑客攻击，攻击者使用名为Cairn的开源工具试图窃取令牌。该工具与常见的Artex黑客工具类似，凸显了AI驱动攻击的威胁。",
+        "generatedAt": "2026-12-03T21:07:33+08:00"
+      }
+    },
+    {
+      "id": "85bdea7e525ca7db",
+      "title": "使用 Amazon Bedrock AgentCore 优化代理系统提示",
+      "url": "https://infoq.cn/article/6JfK06PfhRoV4f28gTcE",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T18:17:14+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "13880bf29acc360a",
+      "title": "AI 与开源，正在破圈",
+      "url": "https://oschina.net/news/504008",
+      "summary": "过去至今很长一段时间里，开源和 AI 都局限在技术圈子内部。相关峰会大多闭门研讨，交流集中在邮件列表、代码仓库的 Issue 讨论里，满是专业术语，圈外人很难参与。在技术资源紧缺的阶段，这种模式无可厚非，毕竟当时的受众本就是一小批从业者。但随着大模型走进课堂、设计工作室，甚至装在每个人的手机里，旧的闭环就显...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T10:54:04+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "43de28354221b088",
+      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+      "url": "https://solidot.org/story?sid=86063",
+      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T15:52:47+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "亿美元",
+        "股权"
+      ],
+      "confidence": 0.78,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "89c5d2b005a4a44c",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:01:31+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "96e6a047d098b983",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called pos…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:06:41+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "de332f513811920a",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T04:46:53+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 0.33,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "25eb078b2d9450d5",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "url": "https://qbitai.com/2026/12/514545.html",
+      "summary": "AI数据行业的游戏规则变了",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T14:41:33+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "亿美元",
+        "独角兽"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c79efd9252fc9da2",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "url": "https://qbitai.com/2026/12/514540.html",
+      "summary": "魏牌迈向全动力布局",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T14:05:26+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e30895f55b418f6f",
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return",
+      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T18:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 0.33,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7c378e6938352bb6",
+      "title": "WireGuard v2 开始规划开发，因为 AI 可能正在攻破密码学",
+      "url": "https://oschina.net/news/504011",
+      "summary": "WireGuard 的作者 Jason Donenfeld 在邮件列表里发布邮件，说项目正在着手做 WireGuard v2——原因是「AI 带来的数学进展可能影响密码学安全」。 WireGuard 是开源的 VPN（虚拟专用网络）协议和软件，能在设备之间建一条加密隧道，让它们像在同一个局域网里一样安全通信。WireGuard 协议的流量经由 UDP 传输。先说他给...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T11:46:10+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.4,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c8a9f5b218934420",
+      "title": "AI 撼动密码学安全体系？后量子加密技术仍然安全",
+      "url": "https://oschina.net/news/504010/post-quantum-cryptography-is-still-safe",
+      "summary": "美国国家安全局（NSA）近日发布公告，建议立即向后量子加密技术（Post-quantum cryptography）迁移过渡。英国的同级机构 NCSC 当天跟进，说这“强化了”他们自己的时间表。 Cloudflare 同一天写了篇文章，标题直接是《后量子加密仍然安全》。先说触发点。11 月 30 日，Anthropic 公开发了四篇关于格密码学的数学论文，附...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T11:28:34+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文"
+      ],
+      "confidence": 0.25,
+      "score": 37,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "8acda4a35599344a",
@@ -300,6 +1361,1101 @@
         "detail": "InfoQ 中国发文指出，云计算的客户正在从人类用户转变为 AI Agent。这意味着云服务的使用主体和交互方式可能发生变化，云厂商需要适应这一趋势。",
         "generatedAt": "2026-12-03T01:05:27+08:00"
       }
+    },
+    {
+      "id": "d3dbdf29272253ab",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown peli…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T07:59:03+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "11b59afad998bbc0",
+      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "url": "https://infoq.cn/article/YBiVbbKDeakkZug3Fyts",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-04T24:58:13+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "框架"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "95fa0d5519ab4897",
+      "title": "代理成本管理和持续优化",
+      "url": "https://infoq.cn/article/GCmx8Ib70Hzi3EuYqMug",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-04T24:47:56+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "41e8f8c6f007ed78",
+      "title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+      "url": "https://infoq.cn/article/O1WMB5Rbsd11TK8ldIOo",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-04T24:33:07+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放",
+        "语音模型"
+      ],
+      "confidence": 0.2,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "dbe6b89a8f6935d6",
+      "title": "代理互操作性的开放协议第1部分：MCP上的代理间通信",
+      "url": "https://infoq.cn/article/tXzbCJiV6t7A3Av7TWTI",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-04T24:20:57+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "731720fed0af1463",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://infoq.cn/article/yHz3ss5dLFha1uGTHLq8",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T22:49:52+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "54fd9cfaa62660cd",
+      "title": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+      "url": "https://infoq.cn/video/11xFfeyoXiirD0D3giCX",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T21:42:46+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "助手"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "af409e5decd8dc32",
+      "title": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+      "url": "https://infoq.cn/article/7KBTOH5BoUymFbTDxA0a",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T21:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2d25897d00b11ac0",
+      "title": "早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！",
+      "url": "https://infoq.cn/article/klsMrwyNHVb5O8vcFcR3",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T20:54:59+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "63bd46192010ebdc",
+      "title": "云原生可靠性建设：将可观测性作为多区域容灾切换的控制平面",
+      "url": "https://infoq.cn/article/iDCCbcXv0k9CGS2Qcxp9",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T20:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "02c41cd81efb6f9d",
+      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+      "url": "https://infoq.cn/article/QZvDW8rYZpF6NVANor05",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T19:12:13+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2c0f01bd17ec7b42",
+      "title": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+      "url": "https://infoq.cn/article/WuuSzKik0LMEvECKwoEo",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T18:16:31+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8d7bbbc919d25d96",
+      "title": "从人工智能代理原型到产品：构建AWS DevOps代理的经验教训",
+      "url": "https://infoq.cn/article/YrG0wvTCH33V3hASkDkl",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T18:12:10+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a2ec7b0fb90e507e",
+      "title": "用 AI 编写健康度高的代码，降低 Token 开销",
+      "url": "https://infoq.cn/article/XoVAmiWu0bajbztE2pom",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T18:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "31af4afba705d0fa",
+      "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+      "url": "https://ifanr.com/1698035",
+      "summary": "编辑部的活现在都让它揽下来了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T12:41:31+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "28eba846e4302e27",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in wh…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T04:09:05+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 0.33,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8521621437130c05",
+      "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+      "url": "https://oschina.net/news/504038",
+      "summary": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能和伪人工智能界面演示生成示例。相关视频请见：https://www.bilibili.com/video/BV1VPkvz1E6X/ 光船特默尔尝鲜版三修复了人工智能界面前端代码生成的缺陷，请见相关视频中的演示内容。光船特默...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T17:10:24+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "03b436f1e5227b62",
+      "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+      "url": "https://solidot.org/story?sid=86066",
+      "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用 AI 的游戏比例为 43.6%，远高于…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T17:41:36+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ca1ebf8be8b1416a",
+      "title": "When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
+      "url": "https://arxiv.org/abs/2612.03912",
+      "summary": "arXiv:2612.03912v1 Announce Type: new Abstract: Direct Preference Optimization (DPO) is a default post-training recipe, but its effect on mathematical reasoning is unclear, and reports of an \"alignment tax\" rarely separate the optimization …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 31,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f22cbe4e10ed1e76",
+      "title": "给工程机械设备“换脑”：三一集团向AI原生机器人公司转型",
+      "url": "https://tmtpost.com/8227288.html",
+      "summary": "市场更为关注的是，这家装备制造企业在用“AI原生”重新定义自己后，未来它交出的那台无人装载机，能够被数据驱动着在矿山、港口和工地上，稳定地“接活”。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T18:45:54+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "deac1f5f54df6620",
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "url": "https://wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T03:38:13+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "benchmark"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f28fae7fbfda9cb7",
+      "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+      "url": "https://oschina.net/news/504036/laravel-for-rust-golang",
+      "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。创始人 Taylor Otwell 表示这是一份献给社区的礼物。 Taylor Otwell 在《致 Laravel 社区的信》中说道，“面向一个前瞻性的判断：人类将越来越多地既不亲手写、也不人工阅读大规模的应用代码。在那个世界里，强护栏、严格的编译器和...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T15:39:08+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "框架"
+      ],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ec7709232276337b",
+      "title": "谷歌就误封开发者账号公开道歉，称与 AI 使用无关",
+      "url": "https://oschina.net/news/504009",
+      "summary": "Google 罕见地就一个被封禁的账号公开道歉，而且明确说了：这事跟 AI 无关。事件起因是一位开发者的 Google 账号被临时封禁，他在 X 上抱怨之后引起大量关注。Google 官方账号随后发帖解释，原话是\"这是我们这边的错误，与 AI 使用无关\"。紧接着是 Pichai 本人用自己的账号跟进回复：\"确认了，是自动化的账号安全信号导...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T10:55:51+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e095c6061f0d71ca",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org/",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 291 # Comments: 205",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T16:18:38+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "902bface952075fd",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 879 # Comments: 199",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T05:26:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 24,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "69636e19fd3b3272",
+      "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+      "url": "https://arxiv.org/abs/2612.02919",
+      "summary": "arXiv:2612.02919v1 Announce Type: cross Abstract: Trajectories collected from deployed coding agents record many actions but little of the reasoning behind them. In a dataset of 20,000 sessions and 775K assistant turns, we observe only 17.6…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9c93e40a33847943",
+      "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.03696",
+      "summary": "arXiv:2612.03696v1 Announce Type: cross Abstract: Enterprise agent benchmarks test whether a model can execute the work by opening an incident, routing it, closing it, but delegating judgment raises a harder question: can a model read the s…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "eb638207d1b21fc6",
+      "title": "Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning",
+      "url": "https://arxiv.org/abs/2612.01735",
+      "summary": "arXiv:2612.01735v2 Announce Type: replace Abstract: We study explainable oracle bone script (OBS) recognition: identifying ancient Chinese characters and explaining how glyph shapes depict real-world objects or concepts. We introduce Oracle…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7ddacc602cd8698d",
+      "title": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
+      "url": "https://arxiv.org/abs/2603.05275",
+      "summary": "arXiv:2603.05275v2 Announce Type: replace-cross Abstract: Multimodal sarcasm detection requires identifying subtle incongruities across textual, acoustic, and visual cues, and remains difficult for current systems. Although multimodal large…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "4d9b84ed26020236",
+      "title": "Semantic Invariance in Agentic AI",
+      "url": "https://arxiv.org/abs/2603.13173",
+      "summary": "arXiv:2603.13173v3 Announce Type: replace-cross Abstract: Large Language Models (LLMs) increasingly serve as autonomous reasoning agents in decision support, scientific problem-solving, and multi-agent coordination systems. However, deployi…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "51b7aa95736b52b7",
+      "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091",
+      "summary": "arXiv:2612.03091v1 Announce Type: new Abstract: Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributions of teacher model and student model. However, output matching alone d…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "22cad411d3007d55",
+      "title": "Time-Reversal On-Policy Distillation for Video LLMs",
+      "url": "https://arxiv.org/abs/2612.01875",
+      "summary": "arXiv:2612.01875v2 Announce Type: replace-cross Abstract: Video language models (Video-LLMs) are becoming increasingly important for understanding and reasoning about visual information, supporting applications such as video question answer…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9b2654045da3b245",
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "url": "https://arxiv.org/abs/2611.40408",
+      "summary": "arXiv:2611.40408v2 Announce Type: replace-cross Abstract: LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as g…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 9,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0c16fab579b0a07e",
+      "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
+      "url": "https://arxiv.org/abs/2612.02867",
+      "summary": "arXiv:2612.02867v1 Announce Type: new Abstract: We show that a brief activation intervention at one transformer layer can induce sustained reasoning behavior in Qwen3 models configured for non-thinking generation. Jacobian steering fits the…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "05f28ce36f0493aa",
+      "title": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.02997",
+      "summary": "arXiv:2612.02997v1 Announce Type: new Abstract: In multistep mathematical reasoning, each step builds on earlier ones. An early error can carry over to later steps and compound until the reasoning fails. An important question for reliable r…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "364e46671b0a4888",
+      "title": "SHEMA: Learning to Listen with Temporal-Depth Prefixes for Frozen SpeechLLMs",
+      "url": "https://arxiv.org/abs/2612.03229",
+      "summary": "arXiv:2612.03229v1 Announce Type: new Abstract: Existing SpeechLLM adaptation methods primarily focus on improving language model reasoning, while largely overlooking how incoming speech is represented during streaming. We propose SHEMA, a …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "6726f107c1018cb5",
+      "title": "Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive",
+      "url": "https://arxiv.org/abs/2612.03969",
+      "summary": "arXiv:2612.03969v1 Announce Type: new Abstract: Vocabulary pruning makes language models smaller and faster, but it is tested with direct-answer metrics. We ask what a small output vocabulary does to chain-of-thought (CoT) reasoning. The in…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "15c05094115cf024",
+      "title": "Pessimistic Process Supervision for Medical Reasoning",
+      "url": "https://arxiv.org/abs/2612.04036",
+      "summary": "arXiv:2612.04036v1 Announce Type: new Abstract: Early errors in medical reasoning may causally propagate to later reasoning steps and should therefore be detected and handled has soon as possible. We propose a pessimistic process reward mod…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3de0c1a6a8f79de4",
+      "title": "RLVR Makes Old Answers More Common on MATH-Perturb but Not on New Problems",
+      "url": "https://arxiv.org/abs/2612.03956",
+      "summary": "arXiv:2612.03956v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the mathematical reasoning of language models, but may not remove all errors equally. This paper studies one error: giving the …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "221dc813aa51c949",
+      "title": "Sequential Stopping Rules for LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.04034",
+      "summary": "arXiv:2612.04034v1 Announce Type: cross Abstract: Long-context reasoning in large language models (LLMs) is sequential evidence accumulation: each added sample, token, or step contributes information, and when computation is costly, decidin…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e884c797eed7e956",
+      "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+      "url": "https://arxiv.org/abs/2612.04220",
+      "summary": "arXiv:2612.04220v1 Announce Type: cross Abstract: Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing d…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e88684feea8fab78",
+      "title": "Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning",
+      "url": "https://arxiv.org/abs/2603.00296",
+      "summary": "arXiv:2603.00296v2 Announce Type: replace Abstract: Large reasoning models improve with more test-time computation, but often overthink, producing unnecessarily long chains-of-thought that raise cost without improving accuracy. Prior reinfo…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7a149524c18a4727",
+      "title": "GRAPHEVAL: Quantifying Reasoning Uncertainty to Assess Trustworthiness in LLMs",
+      "url": "https://arxiv.org/abs/2607.08017",
+      "summary": "arXiv:2607.08017v2 Announce Type: replace Abstract: Unfaithful reasoning undermines the trustworthiness of Large-Language Models. In mission-critical settings where reasoning errors can lead to catastrophic physical, financial, or legal con…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2a0aa9ee1b472444",
+      "title": "Cross-Platform Evaluation of Reasoning Capabilities in Foundation Models",
+      "url": "https://arxiv.org/abs/2510.26732",
+      "summary": "arXiv:2510.26732v2 Announce Type: replace-cross Abstract: This paper presents a comprehensive cross-platform evaluation of reasoning capabilities in contemporary foundation models, establishing an infrastructure-agnostic benchmark across th…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "fetchedAt": "2026-12-03T21:07:05+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 23,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"
