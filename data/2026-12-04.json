@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T19:08:41+08:00",
+  "updatedAt": "2026-12-04T19:26:32+08:00",
   "items": [
     {
       "id": "e314805596c6f564",
@@ -1390,6 +1390,43 @@
         ],
         "detail": "Futurism 的文章讨论 OpenAI 的融资困境，并用“气泡里的空气已经跑掉”来形容 AI 热潮降温。Hacker News 上相关讨论获得较多关注，但标题和摘要未给出具体融资数据或投资方信息。",
         "generatedAt": "2026-12-04T17:04:23+08:00"
+      }
+    },
+    {
+      "id": "e9005791608c0223",
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
+      "url": "https://oschina.net/news/504071",
+      "summary": "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版讲三件事：给 agent 一条能进 CI 的体检裁决、模型降级不再静默、升级先验签再换二进制。 phimint doctor：一条 CI 能门禁的裁决 agent 干活前最怕的是「配...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-04T18:25:37+08:00",
+      "fetchedAt": "2026-12-04T19:26:22+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "升级"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Rust 终端 AI 编程 agent phimint 发布 v0.16.0",
+        "takeaway": "新增 doctor 体检裁决、模型降级链和发布签名校验，让 agent 更可控、可进 CI。",
+        "bullets": [
+          "phimint 是 Rust 写的终端 AI 编程 agent，一条命令安装即可用。",
+          "v0.16.0 加入 doctor 探针裁决，可作 CI 门禁检查配置。",
+          "模型降级不再静默，升级前先验签再替换二进制。"
+        ],
+        "detail": "phimint v0.16.0 于 2026-12-04 发布。这个 Rust 终端 AI 编程 agent 一条命令装好、配好 API key 就能把需求变成可运行代码。新版重点：doctor 提供可进 CI 的体检裁决，模型降级不再悄悄发生，升级先验签再换二进制。",
+        "generatedAt": "2026-12-04T19:26:32+08:00"
       }
     },
     {
