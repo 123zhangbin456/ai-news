@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T12:47:09+08:00",
+  "updatedAt": "2026-12-05T21:53:18+08:00",
   "items": [
     {
       "id": "2de44a5bde01019b",
@@ -39,6 +39,151 @@
         "generatedAt": "2026-12-04T18:51:31+08:00"
       },
       "pushedAt": "2026-12-05T11:11:50+08:00"
+    },
+    {
+      "id": "6639273a70be3354",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://qbitai.com/2026/12/515458.html",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T15:43:14+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 57,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "国产开源15B模型攻克奥数金牌，手机可跑",
+        "takeaway": "国产开源模型MiniCPM5-15B-A2.5B实现奥数金牌级推理，且能在手机端运行，降低AI数学推理门槛。",
+        "bullets": [
+          "模型名为MiniCPM5-15B-A2.5B，参数15B，激活仅2.5B",
+          "宣称达到奥数金牌水平，推理能力突出",
+          "开源且手机可跑，推动AI数学推理普及"
+        ],
+        "detail": "国产开源模型MiniCPM5-15B-A2.5B正式发布，号称具备奥数金牌级别的数学推理能力。该模型总参数15B，但推理时仅激活2.5B，因此能在手机等端侧设备运行，大幅降低使用门槛。",
+        "generatedAt": "2026-12-05T21:53:12+08:00"
+      }
+    },
+    {
+      "id": "f521555b80dc0cec",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "url": "https://qbitai.com/2026/12/515097.html",
+      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T10:22:46+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源",
+        "github"
+      ],
+      "confidence": 0.56,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达CUDA在GitHub被开源，开源方案反超官方TensorRT",
+        "takeaway": "开源社区在GitHub上开源了CUDA相关实现，同一块英伟达板子上性能反超官方TensorRT。",
+        "bullets": [
+          "开源项目在GitHub上发布了CUDA相关代码，实现开源化。",
+          "在同一块英伟达硬件上，开源方案性能反超官方TensorRT。",
+          "事件涉及英伟达CUDA生态与开源社区，可能影响推理优化工具格局。"
+        ],
+        "detail": "据量子位报道，英伟达CUDA在GitHub上被开源。在同一块英伟达板子上，开源社区手搓的方案性能反超了官方TensorRT。这可能会对英伟达的推理优化工具生态产生影响。",
+        "generatedAt": "2026-12-05T21:53:12+08:00"
+      }
+    },
+    {
+      "id": "9086bd290ce817c6",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://qbitai.com/2026/12/515539.html",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T17:19:34+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 0.5,
+      "score": 54,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic公开Claude预训练loss曲线，算力消耗低于预期",
+        "takeaway": "Anthropic罕见披露历代Claude训练细节，显示实际算力消耗远低于外界预估，为模型效率提供新参考。",
+        "bullets": [
+          "Anthropic公开了Claude历代模型的预训练loss曲线。",
+          "数据显示训练消耗的算力远低于此前预期。",
+          "此举为外界评估大模型训练成本提供了新依据。"
+        ],
+        "detail": "Anthropic首次公开了Claude系列模型的预训练loss曲线，展示了历代模型的训练过程。数据显示，实际消耗的算力远低于外界预期，表明模型训练效率可能比想象中更高。这一披露为研究大模型训练成本与效率提供了重要参考。",
+        "generatedAt": "2026-12-05T21:53:12+08:00"
+      }
+    },
+    {
+      "id": "3a76b2c43b8cfadc",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "url": "https://qbitai.com/2026/12/515393.html",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T13:16:43+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 53,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude之父评黄仁勋贪婪，Anthropic文化另类",
+        "takeaway": "Anthropic CEO达里奥·阿莫代伊在访谈中评价黄仁勋贪婪，并透露公司内部文化独特。",
+        "bullets": [
+          "Claude之父达里奥·阿莫代伊称黄仁勋贪婪",
+          "Anthropic CEO带面包开会，员工Slack上吵架",
+          "展现Anthropic非传统企业文化"
+        ],
+        "detail": "Anthropic CEO达里奥·阿莫代伊在访谈中直言英伟达CEO黄仁勋贪婪，并分享公司趣事：自己带面包开会，员工在Slack上与他争论。这反映了Anthropic开放直接的文化。",
+        "generatedAt": "2026-12-05T21:53:13+08:00"
+      }
     },
     {
       "id": "de80ce686baebf16",
@@ -108,6 +253,76 @@
         ],
         "detail": "据报道，OpenAI的年化收入约为500亿美元，但该季度收入增长停滞。公司表示，其两款新前沿模型出现了计费问题，同时广告收入可能有所改善。",
         "generatedAt": "2026-12-05T11:11:44+08:00"
+      }
+    },
+    {
+      "id": "c94aea3799cfe574",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://qbitai.com/2026/12/515507.html",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T17:05:18+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI宣称证伪四维光滑庞加莱猜想",
+        "takeaway": "OpenAI用两条技术路线寻找四维空间反例，若成立将颠覆拓扑学认知。",
+        "bullets": [
+          "OpenAI宣称证伪四维光滑庞加莱猜想，引发数学界关注。",
+          "研究采用两条技术路线，目标寻找四维空间反例。",
+          "该猜想是拓扑学核心问题，证伪将带来重大影响。"
+        ],
+        "detail": "OpenAI宣布证伪了四维光滑庞加莱猜想，通过两条技术路线寻找反例。该猜想是拓扑学重要难题，若结论成立将改变数学界认知。",
+        "generatedAt": "2026-12-05T21:53:13+08:00"
+      }
+    },
+    {
+      "id": "08436aa556e3d3aa",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://qbitai.com/2026/12/515552.html",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T17:22:59+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "GPU"
+      ],
+      "confidence": 0.5,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek改造为循环Transformer，4张GPU可循环8轮",
+        "takeaway": "研究者将循环机制引入DeepSeek编码器，仅用4张GPU实现8轮循环，探索循环结构是否更有效。",
+        "bullets": [
+          "改造对象是DeepSeek模型，在编码器中加入循环结构。",
+          "实验仅用4张GPU就完成8轮循环，硬件门槛较低。",
+          "核心疑问是循环放进编码器是否真的更有用。"
+        ],
+        "detail": "量子位报道，有人把DeepSeek模型改造成循环Transformer，将循环机制放进编码器，用4张GPU就能跑8轮循环。文章提出疑问：这种循环设计是否真的更有用，值得进一步验证。",
+        "generatedAt": "2026-12-05T21:53:14+08:00"
       }
     },
     {
@@ -289,6 +504,40 @@
         ],
         "detail": "英伟达CEO黄仁勋在参议院银行委员会接受了两天质询。周五上午，特朗普对记者表示，听证会后他仍支持黄仁勋，但态度似乎有所反复。此事凸显英伟达在华盛顿面临的政治压力。",
         "generatedAt": "2026-12-05T03:55:59+08:00"
+      }
+    },
+    {
+      "id": "f0794c7841fbaf1d",
+      "title": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "url": "https://tmtpost.com/8229788.html",
+      "summary": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T16:16:45+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "豆包开卖AI同事，字节要让AI真正进企业",
+        "takeaway": "字节把豆包包装成可售卖的AI同事，标志其从个人助手转向企业级AI用工场景。",
+        "bullets": [
+          "豆包推出面向企业的AI同事产品",
+          "字节希望AI真正嵌入企业日常流程",
+          "从个人助手扩展到企业级应用场景"
+        ],
+        "detail": "据钛媒体报道，豆包开始以“AI同事”的形式对外售卖，字节的目标是让AI真正进入企业，而不只是停留在个人聊天助手层面。这意味着豆包正尝试切入企业办公与业务流程。",
+        "generatedAt": "2026-12-05T21:53:14+08:00"
       }
     },
     {
@@ -502,6 +751,42 @@
       }
     },
     {
+      "id": "37a44efe5d27128a",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://qbitai.com/2026/12/515519.html",
+      "summary": "1999年，Agent就得有记忆了",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T17:13:19+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "1999年国产Agent论文翻红，满篇当今AI热词",
+        "takeaway": "武汉理工1999年论文已提出Agent需有记忆，与当下AI热词高度重合，值得回看。",
+        "bullets": [
+          "论文出自武汉理工大学，1999年发表。",
+          "文中提出Agent应具备记忆能力。",
+          "内容与当今AI热词高度重合，引发关注。"
+        ],
+        "detail": "量子位报道，武汉理工大学1999年发表的一篇关于Agent的论文近日走红。论文中已提出Agent需要具备记忆能力，且满篇术语与当今AI领域的热词高度重合，让网友感叹前瞻性。",
+        "generatedAt": "2026-12-05T21:53:15+08:00"
+      }
+    },
+    {
       "id": "6359d7780e5ac1f7",
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
@@ -535,6 +820,183 @@
         ],
         "detail": "OpenAI一篇关于矩阵乘法的研究论文在Hacker News上引发讨论。有观点认为，该论文实际解决的是计算机科学中一个比矩阵乘法更难的难题。目前讨论热度较高，但具体技术细节和影响仍需进一步观察。",
         "generatedAt": "2026-12-05T12:47:09+08:00"
+      }
+    },
+    {
+      "id": "c7f27c3cd8581c2a",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T14:14:18+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "莱斯格：代笔普遍，我们却视而不见",
+        "takeaway": "莱斯格指出，重要人物常借他人代笔和准备发言，社会却习惯性忽略这一事实。",
+        "bullets": [
+          "莱斯格点明：重要人物常让他人代写、代准备发言",
+          "社会已适应这种现象，却刻意忽略代笔事实",
+          "这引发对公开言论真实性与作者身份的思考"
+        ],
+        "detail": "莱斯格认为，我们身处一个重要人物频繁借助他人完成写作、演讲及准备工作的社会。所有人都已适应这一现实，办法就是忽略写作其实并非出自本人之手。",
+        "generatedAt": "2026-12-05T21:53:15+08:00"
+      }
+    },
+    {
+      "id": "86209832e4001227",
+      "title": "最新研究：失眠怕不是缺维D了",
+      "url": "https://qbitai.com/2026/12/515422.html",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T13:18:55+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "研究称失眠或与缺维D有关",
+        "takeaway": "新研究提示维生素D不足可能与失眠相关，为睡眠问题提供新视角。",
+        "bullets": [
+          "研究关注维生素D水平与失眠的关联",
+          "提示睡眠质量或受维D影响",
+          "为改善失眠提供新思路"
+        ],
+        "detail": "量子位报道了一项最新研究，指出失眠可能与维生素D缺乏有关。想睡个好觉，或许需要关注维D是否补够。该研究提示两者存在关联，但具体机制和因果仍需进一步验证。",
+        "generatedAt": "2026-12-05T21:53:16+08:00"
+      }
+    },
+    {
+      "id": "ccb8e116482cecbb",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "url": "https://qbitai.com/2026/12/515122.html",
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T13:13:53+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "逐际动力给机器人算时薪、建技能工厂，提出非共识理念",
+        "takeaway": "逐际动力提出机器人时薪与技能工厂概念，探索机器人能力沉淀与复用，值得关注。",
+        "bullets": [
+          "逐际动力提出给机器人算时薪，量化机器人使用成本。",
+          "为技能建工厂，旨在沉淀和复用机器人能力。",
+          "强调机器身体可毁但本事要留下，突出技能价值。"
+        ],
+        "detail": "逐际动力提出非共识理念：为机器人计算时薪，并建立技能工厂。其核心思想是机器身体可能被淘汰，但技能应保留下来，实现能力沉淀与复用。",
+        "generatedAt": "2026-12-05T21:53:16+08:00"
+      }
+    },
+    {
+      "id": "26cf549ac0767362",
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "url": "https://qbitai.com/2026/12/515109.html",
+      "summary": "AI解题就像直接抄答案",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T10:55:22+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 1,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "克雷数学研究所犯难：百万美元大奖必须发给人？",
+        "takeaway": "AI 能解千禧年难题，但奖项规则只认人类，引发规则漏洞讨论。",
+        "bullets": [
+          "克雷数学研究所的百万美元大奖要求获奖者是人类。",
+          "AI 解题能力逼近甚至超越人类，但无法领奖。",
+          "这暴露了奖项规则在 AI 时代的滞后性。"
+        ],
+        "detail": "克雷数学研究所为七个千禧年难题各设100万美元奖金，但规则默认获奖者是人类。如今AI也能解题，却因身份不符无法领奖，就像直接抄答案却不算数，引发对奖项规则的反思。",
+        "generatedAt": "2026-12-05T21:53:17+08:00"
+      }
+    },
+    {
+      "id": "abf408bf79c339a0",
+      "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+      "url": "https://tmtpost.com/8229966.html",
+      "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T18:39:16+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "融资",
+        "亿元"
+      ],
+      "confidence": 1,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "具身智能数据赛道吸金460亿，商业化难题待解",
+        "takeaway": "人形机器人商业化未通，数据赛道已获460亿融资，但跨本体复用与标准化仍是挑战。",
+        "bullets": [
+          "460亿元融资涌入具身智能数据赛道",
+          "人形机器人整机商业化尚未跑通",
+          "跨本体复用、标准化与闭环能力考验可持续性"
+        ],
+        "detail": "人形机器人整机商业化还没跑通，但数据赛道已吸引460亿元融资。跨本体复用、标准化和闭环能力，仍是这些公司商业化可持续性的关键考验。",
+        "generatedAt": "2026-12-05T21:53:17+08:00"
       }
     },
     {
@@ -818,6 +1280,40 @@
       }
     },
     {
+      "id": "46dcd412a3bf0dc2",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T21:00:00+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "模糊发帖引发AI加密恐慌，但加密并未被破解",
+        "takeaway": "科技界一周的混乱言论和沉默导致加密被破解的谣言扩散，实际加密仍安全。",
+        "bullets": [
+          "模糊声明和误导性猜测加剧了AI相关加密恐慌",
+          "科技界大人物未及时澄清，沉默助长谣言",
+          "加密并未被破解，恐慌源于信息混乱"
+        ],
+        "detail": "由于科技界一周来充斥着令人困惑的声明、误导性猜测以及重要人物的沉默，人们因谣言而恐慌情有可原，但加密实际上并没有被破解。",
+        "generatedAt": "2026-12-05T21:53:17+08:00"
+      }
+    },
+    {
       "id": "28b623dd60bf5fbc",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
@@ -906,6 +1402,125 @@
       "keywords": [],
       "confidence": 0,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "936c0a4b11e93534",
+      "title": "人形机器人正在逃离替代窄门",
+      "url": "https://tmtpost.com/8229920.html",
+      "summary": "算不平替代账，游乐设施或成新解",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T16:52:02+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "dd7ec4fdc36be0d7",
+      "title": "AI 是水电，但修路的人不赚钱",
+      "url": "https://tmtpost.com/8229888.html",
+      "summary": "48.5% 的企业说，AI 项目回报低于预期。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T16:38:55+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "6372f40064efe02c",
+      "title": "2026年AI短剧：狂欢、清场与还债",
+      "url": "https://tmtpost.com/8229709.html",
+      "summary": "进入强监管时代。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T16:16:37+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "监管"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "700e13366b4c45db",
+      "title": "大模型越强，机器人的“大脑”越不值钱",
+      "url": "https://tmtpost.com/8229539.html",
+      "summary": "具身智能进入“大脑贬值，身体升值”的时代",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T16:01:34+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "bcd077b20f26f0bb",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 180 # Comments: 106",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T09:02:50+08:00",
+      "fetchedAt": "2026-12-05T21:53:06+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "benchmark"
+      ],
+      "confidence": 1,
+      "score": 26,
       "related": [],
       "pushed": false
     }
