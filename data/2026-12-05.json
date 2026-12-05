@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T05:17:31+08:00",
+  "updatedAt": "2026-12-05T11:11:50+08:00",
   "items": [
     {
       "id": "2de44a5bde01019b",
@@ -26,7 +26,7 @@
       "confidence": 1,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "前核心研究员万字揭秘：OpenAI与Anthropic底层架构接近Kimi",
         "takeaway": "前核心研究员万字长文揭示，OpenAI和Anthropic的底层架构与Kimi接近，后训练依赖小团队人工修补。",
@@ -37,7 +37,8 @@
         ],
         "detail": "一位前核心研究员发表万字长文，指出OpenAI和Anthropic的底层架构与Kimi接近，后训练阶段主要依靠约30人的小团队人工修补，而非全自动化流程。",
         "generatedAt": "2026-12-04T18:51:31+08:00"
-      }
+      },
+      "pushedAt": "2026-12-05T11:11:50+08:00"
     },
     {
       "id": "de80ce686baebf16",
@@ -73,6 +74,40 @@
         ],
         "detail": "OpenAI正在试行让独立评估员进入其实验室，但这一计划刚启动就遇到问题。Apollo Research的一位高管公开表示，OpenAI正在限制这些独立评估员的工作。此事关乎外部机构能否真正独立审查OpenAI的模型安全。",
         "generatedAt": "2026-12-05T05:17:30+08:00"
+      }
+    },
+    {
+      "id": "c41741ad761b7662",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T08:14:47+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI年化收入据称约500亿美元，季度增长停滞",
+        "takeaway": "OpenAI年化收入达500亿美元，但季度收入停滞，新模型计费问题或影响数据。",
+        "bullets": [
+          "年化收入约500亿美元，但该季度收入据称停滞。",
+          "公司称两款新前沿模型出现计费问题。",
+          "广告收入可能正在改善。"
+        ],
+        "detail": "据报道，OpenAI的年化收入约为500亿美元，但该季度收入增长停滞。公司表示，其两款新前沿模型出现了计费问题，同时广告收入可能有所改善。",
+        "generatedAt": "2026-12-05T11:11:44+08:00"
       }
     },
     {
@@ -113,6 +148,42 @@
       }
     },
     {
+      "id": "1df613d9bd9b396b",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T09:29:08+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达SEC文件承认高层基调问题，黄仁勋调查持续",
+        "takeaway": "英伟达因高层基调问题推迟季报，黄仁勋调查仍在进行，公司治理风险受关注。",
+        "bullets": [
+          "英伟达在SEC文件中将季报延迟归因于高层基调问题。",
+          "黄仁勋相关调查仍在进行中，公司承认管理层面存在缺陷。",
+          "此事可能影响投资者对英伟达治理结构的信心。"
+        ],
+        "detail": "英伟达在最新SEC文件中解释季报延迟原因，指出问题出在“高层基调”。公司正配合对黄仁勋的调查，这一治理瑕疵可能引发市场对其管理规范的担忧。",
+        "generatedAt": "2026-12-05T11:11:44+08:00"
+      }
+    },
+    {
       "id": "977b13d55e777f24",
       "title": "Claude still falls for old jailbreak exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -146,6 +217,42 @@
         ],
         "detail": "有文章指出，Anthropic 的 Claude 模型依然会被一些老旧的越狱手法绕过，说明其安全防护并不牢固。该话题在 Hacker News 上引发讨论，并与 Anthropic 的安全记录及 IPO 背景相关联。",
         "generatedAt": "2026-12-05T03:55:58+08:00"
+      }
+    },
+    {
+      "id": "3589f1206cfa7580",
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "url": "https://infoq.cn/article/HUdVL13figaTiIIyb0Nh",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T18:00:00+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude Code 新增实验性代码模式：用 JavaScript 编排工具调用",
+        "takeaway": "Claude Code 推出实验性代码模式，允许用 JavaScript 编排工具调用，提升自动化灵活性。",
+        "bullets": [
+          "Claude Code 新增实验性代码模式",
+          "开发者可用 JavaScript 编排工具调用",
+          "目前为实验性功能，或影响自动化工作流"
+        ],
+        "detail": "Claude Code 推出实验性代码模式，让开发者用 JavaScript 编排工具调用。这为自动化任务提供更灵活的方式，目前处于实验阶段。",
+        "generatedAt": "2026-12-05T11:11:44+08:00"
       }
     },
     {
@@ -216,6 +323,146 @@
         ],
         "detail": "Simon Willison 已发出11月赞助者专属月度通讯，赞助者可通过链接阅读。本期内容包括 AIE Code Summit 上关于大语言模型拐点的讨论，以及 LLM 对 Lenny's 的工程影响等话题。",
         "generatedAt": "2026-12-05T03:55:59+08:00"
+      }
+    },
+    {
+      "id": "f7ae1bec8a12bb3c",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Py…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T07:54:46+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Simon Willison 做客 Talk Python 播客聊 Python 3.15 与 3.11",
+        "takeaway": "Simon Willison 在 Talk Python 播客中讨论 Python 3.15 与 3.11 的可用性，并分享 Datasette 相关项目。",
+        "bullets": [
+          "Simon Willison 担任 Talk Python 播客嘉宾，与 Michael Kennedy 对谈。",
+          "话题包括 Python 3.15 和 3.11 的版本使用情况。",
+          "还聊到 Datasette Lite 和 Datasette Agent 等项目。"
+        ],
+        "detail": "Simon Willison 在最新一期 Talk Python 播客中与 Michael Kennedy 对话，聊了多个话题，包括 Datasette Lite 和 Datasette Agent，以及他关于 Python 版本的一篇文章。节目标题提到 Python 3.15 和 3.11，但摘要未展开具体内容。",
+        "generatedAt": "2026-12-05T11:11:45+08:00"
+      }
+    },
+    {
+      "id": "c7b309ef481b15bd",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T07:34:10+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette Lite：用 WebAssembly 在浏览器里跑 Python 应用",
+        "takeaway": "Datasette 借助 WebAssembly 和 Pyodide 完全在浏览器中运行，无需服务器。",
+        "bullets": [
+          "Datasette Lite 在 lite.datasette.io 运行，把服务端 Python 应用搬进浏览器。",
+          "依赖 WebAssembly 和 Pyodide 实现，无需后端服务器。",
+          "作者 Simon Willison 在 Datasette Advent 第 4 天分享并附视频演示。"
+        ],
+        "detail": "Datasette Lite 把原本运行在服务器上的 Datasette Python 网页应用，通过 WebAssembly 和 Pyodide 完全搬到了浏览器里。用户访问 lite.datasette.io 就能直接使用，无需后端服务器。Simon Willison 在 Datasette Advent 第 4 ",
+        "generatedAt": "2026-12-05T11:11:45+08:00"
+      }
+    },
+    {
+      "id": "2ced144ca3035b94",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc",
+      "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 229 # Comments: 89",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T08:32:42+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI Dot 未经询问自主发现新线索",
+        "takeaway": "一位用户称其 OpenAI Dot 在未被要求时自行发现信息，引发对 AI 主动性的讨论。",
+        "bullets": [
+          "用户分享 OpenAI Dot 未经提示自主发现内容",
+          "该帖在 Hacker News 获 229 分、89 条评论",
+          "讨论聚焦 AI 主动行为与用户预期边界"
+        ],
+        "detail": "有用户在 Hacker News 发帖，称自己的 OpenAI Dot 在没有被要求的情况下主动发现了一些东西。帖子引来大量关注和讨论，但原文未说明具体发现了什么，也未交代技术细节。",
+        "generatedAt": "2026-12-05T11:11:46+08:00"
+      }
+    },
+    {
+      "id": "552772799c139148",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T06:07:35+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "chips",
+        "TSMC"
+      ],
+      "confidence": 0.8,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "台积电追加千亿美元投资美国亚利桑那州芯片厂",
+        "takeaway": "台积电因芯片需求旺盛，在亚利桑那州工厂追加1000亿美元投资，扩大产能。",
+        "bullets": [
+          "台积电宣布向亚利桑那州新厂追加1000亿美元投资。",
+          "此举源于全球芯片需求持续高涨。",
+          "投资将扩大台积电在美产能，影响芯片供应格局。"
+        ],
+        "detail": "台积电计划向其位于亚利桑那州的新芯片工厂再投入1000亿美元。此举是因为全球对芯片的需求非常旺盛，公司希望扩大产能以满足市场。",
+        "generatedAt": "2026-12-05T11:11:47+08:00"
       }
     },
     {
@@ -326,6 +573,179 @@
       }
     },
     {
+      "id": "0dc25900d72576b3",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "url": "https://infoq.cn/article/voNoklSOkqSvGuFmYDQq",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T19:09:13+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Rust 也挡不住的安全漏洞，大厂却抢着卖 AI 修复",
+        "takeaway": "连以内存安全著称的 Rust 都出了安全漏洞，大厂趁机推销 AI 修复服务，安全叙事值得重新审视。",
+        "bullets": [
+          "Rust 一向被视为内存安全的代表，如今也被曝出安全漏洞",
+          "大厂借机推销 AI 修复方案，把安全问题变成生意",
+          "对开发者而言，语言本身的安全承诺不能替代持续审计"
+        ],
+        "detail": "文章指出，Rust 常被当作内存安全的卖点，但这次连它也没能兜住安全漏洞。与此同时，大厂正抢着把 AI 修复做成生意，安全问题的叙事和商业动机都值得警惕。",
+        "generatedAt": "2026-12-05T11:11:47+08:00"
+      }
+    },
+    {
+      "id": "a7674e6644b98220",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T19:00:00+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "连评判AI的AI都不可靠，大模型如何进金融生产系统？",
+        "takeaway": "InfoQ探讨大模型不确定性对金融级生产系统的挑战，以及如何应对。",
+        "bullets": [
+          "大模型天生不确定，连用于评判的AI也不可靠。",
+          "金融生产系统对可靠性要求极高，矛盾突出。",
+          "文章探讨将大模型装进金融系统的可行路径。"
+        ],
+        "detail": "InfoQ中国发文指出，大模型本身具有不确定性，甚至用于评估AI的AI也不可靠。金融级生产系统要求高稳定性和准确性，如何将大模型安全地集成进去成为关键问题。文章探讨了相关挑战与可能的解决方案。",
+        "generatedAt": "2026-12-05T11:11:47+08:00"
+      }
+    },
+    {
+      "id": "12eec2e505f3e95d",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "url": "https://infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T18:00:00+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "电商广告模型走向生成式：AICon北京分享后训练实践",
+        "takeaway": "AICon北京将分享电商广告模型的生成式演进与后训练实践，值得关注广告技术落地。",
+        "bullets": [
+          "议题聚焦电商广告模型的生成式演进",
+          "内容涉及后训练实践环节",
+          "分享场合为AICon北京技术大会"
+        ],
+        "detail": "InfoQ中国预告了AICon北京的一场分享，主题是电商广告模型的生成式演进与后训练实践。摘要仅提供原文入口，未披露具体方法与效果，适合关注广告模型技术路线的读者跟进。",
+        "generatedAt": "2026-12-05T11:11:48+08:00"
+      }
+    },
+    {
+      "id": "09cf9d7ee8372584",
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "url": "https://ifanr.com/1698837",
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T08:28:37+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "早报：马斯克称人形机器人明年底量产，五月天演唱会登陆Vision Pro",
+        "takeaway": "马斯克给出人形机器人量产时间表，同时Anthropic将纳入纳斯达克100指数，科技与娱乐动态值得关注。",
+        "bullets": [
+          "马斯克表示人形机器人将于明年底量产",
+          "Anthropic将通过快速纳入机制进入纳斯达克100指数",
+          "五月天演唱会登陆Vision Pro，提供沉浸式观看体验",
+          "《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录"
+        ],
+        "detail": "马斯克透露人形机器人明年底量产。Anthropic将快速纳入纳斯达克100指数。《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录。一汽-大众确认大众CC停产。五月天演唱会登陆Vision Pro。",
+        "generatedAt": "2026-12-05T11:11:48+08:00"
+      }
+    },
+    {
+      "id": "1a7d0172129d17eb",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 107 # Comments: 40",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T03:33:25+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "github"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "LLM 用汇编为 C64 写出 3D 第一人称游戏",
+        "takeaway": "大模型直接生成 C64 汇编代码完成 3D 第一人称游戏，展示 AI 在极端受限平台上的编程能力。",
+        "bullets": [
+          "项目由 LLM 编写 C64 汇编代码，实现 3D 第一人称游戏。",
+          "代码托管在 GitHub，Hacker News 获 107 分、40 条评论。",
+          "C64 硬件资源极其有限，汇编开发难度高，引发社区关注。"
+        ],
+        "detail": "有人在 GitHub 发布了一个 Commodore 64 上的 3D 第一人称游戏，全部代码由大语言模型用汇编语言编写。C64 内存和算力极为有限，用汇编实现 3D 渲染难度很高，因此该项目在 Hacker News 上引发讨论。",
+        "generatedAt": "2026-12-05T11:11:48+08:00"
+      }
+    },
+    {
       "id": "28b623dd60bf5fbc",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
@@ -341,6 +761,29 @@
       "topic": "ai",
       "publishedAt": "2026-12-05T24:00:11+08:00",
       "fetchedAt": "2026-12-05T03:55:50+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3d530b51443504a3",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "url": "https://ifanr.com/1698631",
+      "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T10:03:35+08:00",
+      "fetchedAt": "2026-12-05T11:11:38+08:00",
       "category": "其他",
       "keywords": [],
       "confidence": 0,
