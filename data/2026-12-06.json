@@ -1,7 +1,112 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-05T03:56:04+08:00",
+  "updatedAt": "2026-12-06T05:03:25+08:00",
   "items": [
+    {
+      "id": "9ed20d42d186332f",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always exis…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T02:13:53+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 60,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI与Anthropic联合披露互联网加密弱点",
+        "takeaway": "两家AI公司测试未发布模型时，分别发现互联网加密数学基础存在长期弱点。",
+        "bullets": [
+          "OpenAI和Anthropic在测试未发布模型时独立发现加密弱点",
+          "弱点存在于底层数学，并非新产生，而是一直存在",
+          "涉及保护互联网的加密技术，可能影响广泛",
+          "联合声明形式发布，显示两家公司共同关注"
+        ],
+        "detail": "近几个月，OpenAI和Anthropic的研究人员在测试未发布模型时，分别发现了保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。",
+        "generatedAt": "2026-12-06T05:03:23+08:00"
+      }
+    },
+    {
+      "id": "4e3a8ed43e49733c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T04:22:40+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "research"
+      ],
+      "confidence": 1,
+      "score": 60,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI与Anthropic回应新密码学漏洞：非即时威胁",
+        "takeaway": "两家AI公司联合声明称新发现的密码学漏洞不构成即时威胁，但已引起联邦安全机构警觉。",
+        "bullets": [
+          "OpenAI和Anthropic就近期密码学研究发布联合声明",
+          "研究据称触发了联邦安全机构的警报",
+          "两家公司认为漏洞并非迫在眉睫的威胁"
+        ],
+        "detail": "OpenAI与Anthropic针对一项近期密码学研究发表联合声明。该研究似乎引起了美国联邦安全机构的警觉，但两家公司表示，这些新发现的漏洞并不构成即时威胁。",
+        "generatedAt": "2026-12-06T05:03:22+08:00"
+      }
+    },
+    {
+      "id": "f2480000c21543f9",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T03:49:32+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 60,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI与Anthropic发现互联网加密底层弱点",
+        "takeaway": "两家AI公司分别发现当前互联网加密数学基础存在缺陷，可能影响全球网络安全。",
+        "bullets": [
+          "OpenAI和Anthropic联合声明，各自独立发现加密弱点。",
+          "缺陷源于现有加密系统的数学基础，而非实现漏洞。",
+          "可能波及HTTPS等依赖公钥加密的互联网安全协议。"
+        ],
+        "detail": "OpenAI和Anthropic发布联合声明，称他们分别发现了支撑互联网安全的加密技术存在弱点。这些缺陷根植于当前加密系统的数学原理中，而非代码实现问题。声明未透露具体细节，但暗示影响范围可能较广。",
+        "generatedAt": "2026-12-06T05:03:24+08:00"
+      }
+    },
     {
       "id": "9d20888656615720",
       "title": "Expanding AI access for California’s public servants",
@@ -36,6 +141,78 @@
         ],
         "detail": "OpenAI宣布为加州符合条件的州及地方机构提供ChatGPT企业版优惠：免收每用户月度平台费，使用费减半。机构需申请报价以获取资格。此举旨在降低公共部门使用AI的成本门槛。",
         "generatedAt": "2026-12-05T03:55:58+08:00"
+      }
+    },
+    {
+      "id": "7a8762607f9674f7",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T24:45:11+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 0.33,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "黄仁勋国会闭门作证：138次“不记得”，122次“不知道”",
+        "takeaway": "英伟达CEO黄仁勋在闭门听证中频繁以“不记得”“不知道”回应，引发对其证词透明度的关注。",
+        "bullets": [
+          "黄仁勋在国会闭门听证中138次说“不记得”，122次说“不知道”。",
+          "事件涉及英伟达CEO与美国国会，具体听证主题未在摘要中说明。",
+          "高频回避性回答可能引发外界对英伟达配合调查态度的质疑。"
+        ],
+        "detail": "英伟达CEO黄仁勋在国会闭门作证时，反复表示“不记得”和“不知道”，分别出现138次和122次。这一高频回避性回应引发关注，可能影响外界对英伟达在听证中配合程度的判断。",
+        "generatedAt": "2026-12-06T05:03:24+08:00"
+      }
+    },
+    {
+      "id": "7a276583ac01b2a7",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T02:51:03+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "subscription"
+      ],
+      "confidence": 0.33,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "YouTube 将“纯AI”曲目排除在订阅分成之外",
+        "takeaway": "YouTube 调整分成规则，纯AI生成音乐不再参与订阅收入分配，但未下架或完全取消变现。",
+        "bullets": [
+          "YouTube 将“完全由AI生成”的曲目排除在订阅分成之外。",
+          "平台未下架这些曲目，也未完全取消其变现资格。",
+          "此举影响上传AI音乐并依赖订阅分成的创作者。"
+        ],
+        "detail": "YouTube 宣布，完全由AI生成的音乐曲目将不再参与订阅收入分成。不过，平台并未下架这些内容，也没有彻底取消其变现资格。这一调整意味着AI音乐在分成体系中受到区别对待。",
+        "generatedAt": "2026-12-06T05:03:24+08:00"
       }
     }
   ],

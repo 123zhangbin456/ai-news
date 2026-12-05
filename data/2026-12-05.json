@@ -1,7 +1,49 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T21:53:18+08:00",
+  "updatedAt": "2026-12-06T05:03:25+08:00",
   "items": [
+    {
+      "id": "819f28e69b8a52d5",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T17:00:00+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "adoption"
+      ],
+      "confidence": 1,
+      "score": 61,
+      "related": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News"
+        }
+      ],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI与Anthropic联合呼吁加快采用后量子加密标准",
+        "takeaway": "两家AI公司指出部分现有加密存在弱点，支持加速采用不受影响的后量子标准。",
+        "bullets": [
+          "OpenAI和Anthropic联合报告部分在线加密存在弱点",
+          "两家公司支持加快采用NIST后量子标准",
+          "NIST后量子标准未受上述弱点影响"
+        ],
+        "detail": "OpenAI与Anthropic联合发布声明，指出当前互联网使用的一些加密技术存在弱点，并支持加速采用美国国家标准与技术研究院（NIST）的后量子加密标准。两家公司强调，这些后量子标准本身不受相关弱点影响。",
+        "generatedAt": "2026-12-06T05:03:22+08:00"
+      }
+    },
     {
       "id": "2de44a5bde01019b",
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -787,6 +829,42 @@
       }
     },
     {
+      "id": "eb0fa71185557ee9",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T23:00:00+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "CEO"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Odyssey CEO 谈如何训练机器人：世界模型是关键",
+        "takeaway": "Odyssey CEO 在 AWS re:Invent 现场分享，用世界模型训练机器人控制机械，值得关注机器人 AI 新路径。",
+        "bullets": [
+          "Odyssey 开发世界模型，用于控制机器人等机械装置",
+          "CEO Oliver Cameron 在 AWS re:Invent 现场录制 Decoder 节目",
+          "讨论如何训练机器人，涉及世界模型的应用"
+        ],
+        "detail": "这期 Decoder 节目在 AWS re:Invent 大会现场录制，嘉宾是 Odyssey 公司 CEO Oliver Cameron。Odyssey 是一家 AI 公司，正在构建能控制机器人和其他机械装置的世界模型。节目中讨论了如何训练机器人。",
+        "generatedAt": "2026-12-06T05:03:25+08:00"
+      }
+    },
+    {
       "id": "6359d7780e5ac1f7",
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
@@ -997,6 +1075,42 @@
         ],
         "detail": "人形机器人整机商业化还没跑通，但数据赛道已吸引460亿元融资。跨本体复用、标准化和闭环能力，仍是这些公司商业化可持续性的关键考验。",
         "generatedAt": "2026-12-05T21:53:17+08:00"
+      }
+    },
+    {
+      "id": "5e0b8e7384530abd",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe",
+      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 218 # Comments: 74",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T23:38:36+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Mistral"
+      ],
+      "confidence": 1,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Mistral 发布 Vibe 编程智能体，专攻大型代码库",
+        "takeaway": "Mistral 推出面向超大型代码库的编程智能体 Vibe，在 HN 引发热议，值得关注其实际表现。",
+        "bullets": [
+          "Mistral 发布编程智能体 Vibe，定位处理超大型代码库",
+          "该产品在 Hacker News 获 218 分、74 条评论，关注度较高",
+          "面向大型代码库场景，或影响开发者工具选择"
+        ],
+        "detail": "Mistral 发布了名为 Vibe 的编程智能体，主打处理超大型代码库（chonky codebases）。该消息在 Hacker News 上获得 218 分和 74 条评论，引发开发者社区讨论。目前官方页面提供了产品介绍，但具体功能细节尚未在摘要中展开。",
+        "generatedAt": "2026-12-06T05:03:25+08:00"
       }
     },
     {
@@ -1496,6 +1610,31 @@
       "keywords": [],
       "confidence": 0,
       "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "68c510c70e23d8e2",
+      "title": "加州居民有权要求与大公司的真人客服对话",
+      "url": "https://solidot.org/story?sid=86086",
+      "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI …",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T21:13:29+08:00",
+      "fetchedAt": "2026-12-06T05:03:14+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "亿美元"
+      ],
+      "confidence": 1,
+      "score": 28,
       "related": [],
       "pushed": false
     },
