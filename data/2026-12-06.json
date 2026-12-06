@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T05:03:25+08:00",
+  "updatedAt": "2026-12-06T10:51:22+08:00",
   "items": [
     {
       "id": "9ed20d42d186332f",
@@ -23,7 +23,7 @@
       "confidence": 0,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI与Anthropic联合披露互联网加密弱点",
         "takeaway": "两家AI公司测试未发布模型时，分别发现互联网加密数学基础存在长期弱点。",
@@ -35,7 +35,8 @@
         ],
         "detail": "近几个月，OpenAI和Anthropic的研究人员在测试未发布模型时，分别发现了保护互联网的部分加密技术存在弱点。这些弱点源于底层数学，且一直存在。",
         "generatedAt": "2026-12-06T05:03:23+08:00"
-      }
+      },
+      "pushedAt": "2026-12-06T10:51:22+08:00"
     },
     {
       "id": "4e3a8ed43e49733c",
@@ -60,7 +61,7 @@
       "confidence": 1,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI与Anthropic回应新密码学漏洞：非即时威胁",
         "takeaway": "两家AI公司联合声明称新发现的密码学漏洞不构成即时威胁，但已引起联邦安全机构警觉。",
@@ -71,7 +72,8 @@
         ],
         "detail": "OpenAI与Anthropic针对一项近期密码学研究发表联合声明。该研究似乎引起了美国联邦安全机构的警觉，但两家公司表示，这些新发现的漏洞并不构成即时威胁。",
         "generatedAt": "2026-12-06T05:03:22+08:00"
-      }
+      },
+      "pushedAt": "2026-12-06T10:51:22+08:00"
     },
     {
       "id": "f2480000c21543f9",
@@ -94,7 +96,7 @@
       "confidence": 0,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI与Anthropic发现互联网加密底层弱点",
         "takeaway": "两家AI公司分别发现当前互联网加密数学基础存在缺陷，可能影响全球网络安全。",
@@ -105,6 +107,41 @@
         ],
         "detail": "OpenAI和Anthropic发布联合声明，称他们分别发现了支撑互联网安全的加密技术存在弱点。这些缺陷根植于当前加密系统的数学原理中，而非代码实现问题。声明未透露具体细节，但暗示影响范围可能较广。",
         "generatedAt": "2026-12-06T05:03:24+08:00"
+      },
+      "pushedAt": "2026-12-06T10:51:22+08:00"
+    },
+    {
+      "id": "7b7e467b0297aed0",
+      "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+      "url": "https://ifanr.com/1698991",
+      "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T07:42:33+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI与Anthropic罕见联手：AI发现互联网密码学底层弱点",
+        "takeaway": "两大AI公司联合声明，AI发现密码学底层弱点，暂不构成威胁，但需提前启用抗量子方案。",
+        "bullets": [
+          "OpenAI和Anthropic罕见发布联合声明，披露AI发现互联网密码学底层弱点。",
+          "该弱点暂不构成实际威胁，但促使人类提前启用为量子计算时代准备的安全方案。",
+          "事件凸显AI在安全研究中的双刃剑效应，可能加速密码学升级。"
+        ],
+        "detail": "OpenAI与Anthropic罕见联手声明，称AI发现了互联网密码学的底层弱点。目前该弱点暂不构成威胁，但原本为量子计算时代准备的安全方案，因AI的到来不得不提前启用。",
+        "generatedAt": "2026-12-06T10:51:14+08:00"
       }
     },
     {
@@ -214,6 +251,266 @@
         "detail": "YouTube 宣布，完全由AI生成的音乐曲目将不再参与订阅收入分成。不过，平台并未下架这些内容，也没有彻底取消其变现资格。这一调整意味着AI音乐在分成体系中受到区别对待。",
         "generatedAt": "2026-12-06T05:03:24+08:00"
       }
+    },
+    {
+      "id": "34ef841fbb5f7fd2",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo als…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T07:57:34+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "assistant"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette 推出 AI 助手 Datasette Agent，用对话分析 SQLite 数据",
+        "takeaway": "Datasette 新增 AI 助手，让用户通过对话探索和分析 SQLite 数据库，降低数据查询门槛。",
+        "bullets": [
+          "Datasette Agent 是 Datasette 的 AI 助手，可分析 SQLite 数据。",
+          "Simon Willison 发布视频演示，展示其探索数据的能力。",
+          "该工具旨在帮助用户更轻松地查询和理解数据库内容。"
+        ],
+        "detail": "Datasette Agent 是 Datasette 的 AI 助手，能帮助用户分析和探索 SQLite 数据库中的数据。Simon Willison 在 Datasette Advent 第四天的视频中介绍了它，并演示了相关功能。",
+        "generatedAt": "2026-12-06T10:51:14+08:00"
+      }
+    },
+    {
+      "id": "a388511cbc444454",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands a…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T07:12:52+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 0.33,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "datasette-llm 0.2a0 发布，新增 datasette llm 子命令",
+        "takeaway": "Datasette 插件更新，让用户能直接在 Datasette 中调用标准 LLM 命令，简化 AI 集成。",
+        "bullets": [
+          "安装 Datasette Agent 会自动引入 datasette-llm 和 LLM 依赖。",
+          "新版本为 Datasette 添加 datasette llm 子命令。",
+          "该子命令使所有标准 LLM 命令可在 Datasette 内使用。"
+        ],
+        "detail": "datasette-llm 0.2a0 发布。安装 Datasette Agent 时会自动安装 datasette-llm，后者又依赖 LLM。新版为 Datasette 增加了 datasette llm 子命令，让标准 LLM 命令都能在 Datasette 里直接运行。",
+        "generatedAt": "2026-12-06T10:51:14+08:00"
+      }
+    },
+    {
+      "id": "a4b9dcbbca5b8c75",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T06:46:47+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "布鲁克林艺术空间因承办Palantir假日派对道歉",
+        "takeaway": "非营利艺术机构Pioneer Works因给争议数据公司Palantir办派对遭艺术家抗议，被迫道歉。",
+        "bullets": [
+          "Pioneer Works是布鲁克林红钩区的非营利艺术空间。",
+          "它为Palantir承办假日派对，引发数十名艺术家公开反对。",
+          "包括驻场DJ Haram在内的艺术家发声批评，场馆随后道歉。"
+        ],
+        "detail": "布鲁克林红钩区的非营利艺术空间Pioneer Works因承办数据公司Palantir的假日派对而遭到强烈批评，被迫道歉。数十名艺术家公开反对，其中包括驻场DJ Haram。事件凸显艺术机构与争议科技公司合作可能引发的价值观冲突。",
+        "generatedAt": "2026-12-06T10:51:16+08:00"
+      }
+    },
+    {
+      "id": "3cf354dfaac52c2a",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 303 # Comments: 198",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T04:43:01+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 被批未践行自身理念",
+        "takeaway": "LessWrong 文章质疑 Anthropic 言行不一，在 Hacker News 引发近 200 条讨论。",
+        "bullets": [
+          "批评文章发布在 LessWrong 社区，直指 Anthropic 未兑现其公开理念",
+          "Hacker News 上获得 303 分、198 条评论，讨论热度较高",
+          "争议焦点是 AI 安全公司的承诺与实际行为之间的落差"
+        ],
+        "detail": "LessWrong 上的一篇文章批评 Anthropic 没有践行自己宣扬的理念。该帖被转到 Hacker News 后引发大量讨论，获得 303 分和 198 条评论，反映出社区对 AI 公司言行一致性的关注。",
+        "generatedAt": "2026-12-06T10:51:16+08:00"
+      }
+    },
+    {
+      "id": "30b1fba2d3b66ceb",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "url": "https://infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T18:00:00+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Vercel 推出实验性看板，让人与代码智能体协同调度任务",
+        "takeaway": "Vercel 把代码智能体纳入任务看板，探索人机协作开发的新工作流。",
+        "bullets": [
+          "Vercel 发布实验性看板，用于人和代码智能体协同调度任务",
+          "看板把智能体当作可分配任务的执行者，与人类并列",
+          "目前处于实验阶段，具体能力与开放范围尚未披露"
+        ],
+        "detail": "Vercel 推出一个实验性看板，核心是让人类和代码智能体在同一套任务调度里协作。它把智能体视为可被派活的执行方，而非单纯的补全工具，指向人机混合的开发流程。目前该功能仍属实验性质。",
+        "generatedAt": "2026-12-06T10:51:16+08:00"
+      }
+    },
+    {
+      "id": "fd3efbb4fc15388c",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "url": "https://infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T18:00:00+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AReno 训推一体架构：大模型后训练的新思路",
+        "takeaway": "InfoQ 介绍 AICon 北京分享，聚焦大模型后训练阶段的 AReno 训推一体架构设计。",
+        "bullets": [
+          "主题为大模型后训练，属研究论文类内容",
+          "AReno 主打训练与推理一体化架构设计",
+          "内容来自 AICon 北京站的技术分享"
+        ],
+        "detail": "InfoQ 中国刊出 AICon 北京站的一场分享，主题是大模型后训练阶段的 AReno 训推一体架构设计。原文摘要仅给出标题和跳转链接，未展开具体技术细节，可关注其如何把训练与推理整合到同一架构中。",
+        "generatedAt": "2026-12-06T10:51:17+08:00"
+      }
+    },
+    {
+      "id": "94cee7c0585cfb9d",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 165 # Comments: 56",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T05:20:56+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "deb86740688bc4e7",
+      "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+      "url": "https://tmtpost.com/8230262.html",
+      "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T09:25:38+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 0.25,
+      "score": 30,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"

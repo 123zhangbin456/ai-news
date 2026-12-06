@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-06T05:03:25+08:00",
+  "updatedAt": "2026-12-06T10:51:22+08:00",
   "items": [
     {
       "id": "819f28e69b8a52d5",
@@ -31,7 +31,7 @@
           "source": "Hacker News"
         }
       ],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI与Anthropic联合呼吁加快采用后量子加密标准",
         "takeaway": "两家AI公司指出部分现有加密存在弱点，支持加速采用不受影响的后量子标准。",
@@ -42,7 +42,8 @@
         ],
         "detail": "OpenAI与Anthropic联合发布声明，指出当前互联网使用的一些加密技术存在弱点，并支持加速采用美国国家标准与技术研究院（NIST）的后量子加密标准。两家公司强调，这些后量子标准本身不受相关弱点影响。",
         "generatedAt": "2026-12-06T05:03:22+08:00"
-      }
+      },
+      "pushedAt": "2026-12-06T10:51:22+08:00"
     },
     {
       "id": "2de44a5bde01019b",
@@ -1659,6 +1660,29 @@
         "benchmark"
       ],
       "confidence": 1,
+      "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "efc461748eb8e7d3",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 118 # Comments: 47",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-05T22:23:49+08:00",
+      "fetchedAt": "2026-12-06T10:51:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
       "score": 26,
       "related": [],
       "pushed": false
