@@ -1,7 +1,119 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T05:01:50+08:00",
+  "updatedAt": "2026-12-07T10:56:23+08:00",
   "items": [
+    {
+      "id": "6319aea9c00eeb40",
+      "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
+      "url": "https://tmtpost.com/8230842.html",
+      "summary": "今起恒生科技指数迎大调整，恒生科技指数成分股扩容至50只；微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签；美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪；Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年；多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶；国内首个聚焦共享充电宝服务领域的湾区标准落地；摩尔线程：面向大模型训练的20000卡全功能GPU产品交付；“算力金属”爆发，铟价格大涨350%",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T07:20:00+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力",
+        "英伟达",
+        "GPU"
+      ],
+      "confidence": 0.42,
+      "score": 57,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "科技早报：美科技巨头设作战室应对国会质询，摩尔线程交付2万卡GPU",
+        "takeaway": "黄仁勋之后，美科技巨头纷纷成立作战室演练国会质询；摩尔线程交付2万卡GPU，算力芯片竞争升温。",
+        "bullets": [
+          "美国多家科技巨头成立“作战室”，演练应对国会质询，此前黄仁勋曾接受质询。",
+          "摩尔线程交付20000卡全功能GPU，面向大模型训练，国产算力供给增加。",
+          "美国司法部长称无证据显示英伟达及黄仁勋涉嫌犯罪，缓解市场担忧。",
+          "Anthropic和OpenAI将后量子密码技术迁移提前至2027年上半年。"
+        ],
+        "detail": "美国科技巨头在黄仁勋被质询后，纷纷设立“作战室”模拟国会听证，以应对监管压力。摩尔线程宣布交付2万卡全功能GPU，专攻大模型训练，显示国产算力进展。美司法部长表态无证据显示英伟达及黄仁勋犯罪，暂时缓和了市场对芯片巨头的担忧。",
+        "generatedAt": "2026-12-07T10:56:18+08:00"
+      }
+    },
+    {
+      "id": "597141b7e5cc75ae",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 170 # Comments: 41",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T06:53:09+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 被指消耗用户 token 为 Anthropic 准备 bug 报告",
+        "takeaway": "开发者反映 Claude 在提交问题反馈时消耗用户自己的 token，引发对计费透明度的讨论。",
+        "bullets": [
+          "有开发者称 Claude 会消耗用户 token 来整理给 Anthropic 的 bug 报告",
+          "该帖在 Hacker News 获 170 分、41 条评论，关注度较高",
+          "争议点在于用户是否为厂商的问题反馈流程买单"
+        ],
+        "detail": "一位开发者在社交平台反映，Claude 在准备提交给 Anthropic 的 bug 报告时会消耗用户自己的 token。该帖被转到 Hacker News 后引发讨论，评论集中在计费是否透明、用户是否该为厂商收集问题信息付费。",
+        "generatedAt": "2026-12-07T10:56:18+08:00"
+      }
+    },
+    {
+      "id": "be75c40092e53749",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+      "source": {
+        "id": "cursor-changelog",
+        "name": "Cursor Changelog",
+        "weight": 5,
+        "type": "cursor"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T08:00:00+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "Cursor",
+      "keywords": [
+        "Cursor"
+      ],
+      "confidence": 1,
+      "score": 48,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Cursor 云代理支持多人协作，覆盖 Slack、Teams 等平台",
+        "takeaway": "Cursor 云代理升级为多人协作模式，可在常用工作平台中由团队共同操控，并支持按用户计费与归属。",
+        "bullets": [
+          "云代理默认支持多人协作与操控",
+          "覆盖 Slack、Teams、Linear、GitHub、Jira",
+          "以团队服务账号运行，支持按用户认证、归属和计费"
+        ],
+        "detail": "Cursor 的云代理现在默认支持多人协作，可在 Slack、微软 Teams、Linear、GitHub 和 Jira 等平台中使用。它们以团队服务账号形式运行，并支持按用户进行认证、归属和计费。",
+        "generatedAt": "2026-12-07T10:56:18+08:00"
+      },
+      "pushedAt": "2026-12-07T10:56:23+08:00"
+    },
     {
       "id": "2a38e38936a20da8",
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -144,6 +256,193 @@
         "detail": "YouTube 宣布在其平台上对 AI 生成的音乐取消变现资格。此前，Tidal 和 Deezer 等流媒体平台已采取措施，将大部分完全由 AI 生成的音乐从版税池中移除。YouTube 此举跟随了行业趋势，可能影响依赖 AI 音乐获利的创作者。",
         "generatedAt": "2026-12-07T05:01:50+08:00"
       }
+    },
+    {
+      "id": "8f1c82b2bf352333",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run qu…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T05:40:29+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette 推出 Apps：在数据平台内构建自定义 HTML+JS 应用",
+        "takeaway": "Datasette 新增 Apps 功能，让用户直接在平台内用 HTML+JS 开发应用，沙箱环境确保安全。",
+        "bullets": [
+          "Datasette Apps 是运行在 Datasette 内的 HTML+JavaScript 应用",
+          "应用在沙箱中运行，可受控访问数据",
+          "这是 Datasette Advent 日历第 6 天的发布内容"
+        ],
+        "detail": "Datasette 推出了 Apps 功能，允许用户构建自定义的 HTML+JavaScript 应用，这些应用直接运行在 Datasette 平台内。它们被放在沙箱环境中，只能以受控方式访问数据，兼顾灵活性与安全性。这是 Datasette Advent 日历第 6 天的内容。",
+        "generatedAt": "2026-12-07T10:56:19+08:00"
+      }
+    },
+    {
+      "id": "7e6dd98f875f246f",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T05:42:49+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "valuation"
+      ],
+      "confidence": 0.25,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "估值1亿美元的Vibe-coding创企Anything关停AI应用构建器",
+        "takeaway": "Anything曾达1亿美元估值，如今关停产品并建议用户迁移至竞争对手Replit，反映AI编程工具竞争激烈。",
+        "bullets": [
+          "Anything关停其AI应用构建器，距估值1亿美元仅一年。",
+          "官方建议客户迁移至竞争对手Replit。",
+          "事件凸显Vibe-coding赛道竞争激烈、洗牌加速。"
+        ],
+        "detail": "AI编程初创公司Anything在达到1亿美元估值一年后，关闭了其AI应用构建器，并建议客户迁移到竞争对手Replit。此举显示Vibe-coding领域竞争激烈，初创公司面临持续压力。",
+        "generatedAt": "2026-12-07T10:56:19+08:00"
+      }
+    },
+    {
+      "id": "57f715b73365de59",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "summary": "This was probably inevitable.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T05:03:40+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "SNL恶搞黄仁勋参议院听证会：两党齐批的“混合双打”",
+        "takeaway": "《周六夜现场》调侃英伟达CEO黄仁勋在参议院听证会上遭两党议员轮番批评，科技巨头面临的政治压力可见一斑。",
+        "bullets": [
+          "SNL最新小品讽刺黄仁勋在参议院听证会上被两党议员联合“炮轰”。",
+          "节目将听证会形容为“两党齐上阵的混合双打”，凸显政治审视的跨党派性。",
+          "英伟达因AI芯片主导地位成为华盛顿关注焦点，CEO亲自出席听证会。"
+        ],
+        "detail": "《周六夜现场》最新一期节目恶搞了英伟达CEO黄仁勋在参议院听证会上的遭遇，将两党议员对他的轮番质询戏称为“两党齐上阵的混合双打”。这反映出英伟达在AI芯片领域的主导地位正引发美国政界跨党派的审视，科技巨头面临的政治压力日益增大。",
+        "generatedAt": "2026-12-07T10:56:21+08:00"
+      }
+    },
+    {
+      "id": "c075e9f5bb9bdf86",
+      "title": "从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
+      "url": "https://infoq.cn/article/rI6Uw9Zo7girCUlV9aBX",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T18:00:00+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "京东GOC自进化Agent：从故障经验走向可控进化",
+        "takeaway": "京东分享GOC Self-Evolving Agent实践，探讨如何把故障经验转化为可控的Agent进化能力。",
+        "bullets": [
+          "京东在AICon北京分享GOC Self-Evolving Agent实践",
+          "主题是从故障经验到可控进化",
+          "聚焦运维场景下Agent的自我演进",
+          "摘要未披露具体技术细节与效果数据"
+        ],
+        "detail": "这是京东在AICon北京的一场实践分享，主题是GOC Self-Evolving Agent。内容围绕如何把故障经验沉淀下来，让Agent实现可控的自我进化。原文摘要信息有限，具体方案与效果尚未展开。",
+        "generatedAt": "2026-12-07T10:56:21+08:00"
+      }
+    },
+    {
+      "id": "d4c4a623711eb8ce",
+      "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+      "url": "https://ifanr.com/1699040",
+      "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T08:00:09+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "app"
+      ],
+      "confidence": 0.5,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "af4959d56d607990",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 169 # Comments: 144",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T04:29:13+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 28,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"

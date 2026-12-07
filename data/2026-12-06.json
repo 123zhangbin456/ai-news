@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-07T05:01:50+08:00",
+  "updatedAt": "2026-12-07T10:56:21+08:00",
   "items": [
     {
       "id": "9ed20d42d186332f",
@@ -252,6 +252,44 @@
         ],
         "detail": "微软亚洲研究院开源了一个新的Agent框架，只需一条bash命令就能运行，并在评测中胜过三家主流厂商的官方Harness。原文以“苦涩的教训”作引，暗示框架设计在简洁与通用性上做了取舍。",
         "generatedAt": "2026-12-06T21:45:37+08:00"
+      }
+    },
+    {
+      "id": "2c009314a656154b",
+      "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
+      "url": "https://oschina.net/news/504085",
+      "summary": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在同一工作区，离开电脑后也能通过手机继续操作。v0.21.5 改进了多终端切换和远程交互。终端切换器可以搜索标签，悬停时放大当前卡片并预览近期输出。靠近边缘时，列表会滑动，露出被遮住的卡片，方便先确认内容再切换。终端里的...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T20:59:45+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Claude"
+      ],
+      "confidence": 0.38,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Termexo v0.21.5 发布：手机远程终端支持图片粘贴与上传进度",
+        "takeaway": "开源 AI 编程终端工作台 Termexo 更新，强化手机远程操作与多终端切换体验。",
+        "bullets": [
+          "新增手机远程终端图片粘贴与上传进度显示",
+          "终端切换器支持搜索标签、悬停放大并预览近期输出",
+          "列表靠近边缘可滑动露出被遮卡片，切换前先确认内容",
+          "面向 Codex CLI、Claude Code 等会话集中管理的用户"
+        ],
+        "detail": "Termexo 是开源本地 AI 编程终端工作台，能把 Codex CLI、Claude Code 等会话集中在一个工作区，离开电脑也能用手机继续操作。v0.21.5 改进了多终端切换和远程交互，新增手机端图片粘贴与上传进度，切换器支持搜索、悬停预览和边缘滑动查看被遮卡片。",
+        "generatedAt": "2026-12-07T10:56:19+08:00"
       }
     },
     {
@@ -772,6 +810,31 @@
       "keywords": [],
       "confidence": 0,
       "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d628e8ec9c712a47",
+      "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
+      "url": "https://oschina.net/news/504081",
+      "summary": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。白皮书认为，Agent 在运行时自己决定调用哪些工具、带什么参数，而影响它决定的文本可能来自用户、网页、邮件、共享文档、其他工具的输出或其他 Agent。Agent 不...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-06T18:48:22+08:00",
+      "fetchedAt": "2026-12-07T10:56:07+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0,
+      "score": 33,
       "related": [],
       "pushed": false
     },
