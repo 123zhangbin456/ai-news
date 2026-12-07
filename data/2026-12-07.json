@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:40:44+08:00",
+  "updatedAt": "2026-12-07T12:00:35+08:00",
   "items": [
     {
       "id": "6319aea9c00eeb40",
@@ -261,6 +261,79 @@
       }
     },
     {
+      "id": "508434dd8615ce03",
+      "title": "🔥ApiGo接口发布平台 v5.6.1 发布",
+      "url": "https://oschina.net/news/504104",
+      "summary": "ApiGo（apigo.cn） 是一款基于 AI 技术的企业级低代码 API 开发与治理平台。通过 AI 办公智能体使用自然语言对话即可将数据变成标准 REST API 和MCP服务， 实现从设计、开发到运维的全生命周期AI智能化管理。支持WorkBuddy、千问办公、豆包等AI办公平台MCP接入。平台内置支持多数据源（mysql、oracle 、postgresql、Kin...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T11:36:21+08:00",
+      "fetchedAt": "2026-12-07T12:00:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0.5,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "ApiGo v5.6.1 发布：AI 对话生成 REST API 与 MCP 服务",
+        "takeaway": "低代码 API 平台 ApiGo 更新，主打用自然语言对话把数据变成标准 API 和 MCP 服务。",
+        "bullets": [
+          "ApiGo 是基于 AI 的企业级低代码 API 开发与治理平台",
+          "支持通过 AI 办公智能体自然语言对话生成 REST API 和 MCP 服务",
+          "可接入 WorkBuddy、千问办公、豆包等 AI 办公平台的 MCP",
+          "内置 MySQL、Oracle、PostgreSQL 等多数据源支持"
+        ],
+        "detail": "ApiGo 是一款基于 AI 的企业级低代码 API 开发与治理平台。用户通过 AI 办公智能体用自然语言对话，就能把数据变成标准 REST API 和 MCP 服务，覆盖设计、开发到运维的全生命周期管理。平台还支持接入 WorkBuddy、千问办公、豆包等 AI 办公平台的 MCP，并内置多种数据源。",
+        "generatedAt": "2026-12-07T12:00:33+08:00"
+      }
+    },
+    {
+      "id": "d8d9650856593626",
+      "title": "微软发布语音识别模型 MAI Transcribe 2.5",
+      "url": "https://oschina.net/news/504105/microsoft-mai-transcribe-2-5",
+      "summary": "微软旗下语音识别模型 MAI Transcribe 2.5 已正式发布，几个数字摆在一起有点不讲道理：一小时音频六秒内处理完，10000 个自定义关键词，65 种语言，每小时音频 0.10 美元——算下来一分钟音频六分钱。价格和前代一样没涨。前代 MAI Transcribe 2 是 9 月 3 日发的，当时打的就是「最快、最准、最便宜」这张牌。这次微软...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T11:44:51+08:00",
+      "fetchedAt": "2026-12-07T12:00:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "微软发布 MAI Transcribe 2.5：一小时音频六秒处理完",
+        "takeaway": "微软语音识别模型升级，速度、关键词和语言支持提升，价格不变，值得关注。",
+        "bullets": [
+          "一小时音频六秒内处理完，支持65种语言",
+          "可自定义10000个关键词，价格维持0.10美元/小时",
+          "前代9月发布，本次升级速度与能力但未涨价"
+        ],
+        "detail": "微软正式发布语音识别模型 MAI Transcribe 2.5，处理一小时音频只需六秒内，支持65种语言和10000个自定义关键词。每小时音频收费0.10美元，约合每分钟六分钱，价格与前代持平。前代 MAI Transcribe 2 于9月3日发布，主打最快、最准、最便宜。",
+        "generatedAt": "2026-12-07T12:00:32+08:00"
+      }
+    },
+    {
       "id": "fb3623615be25da7",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
@@ -502,6 +575,78 @@
         ],
         "detail": "讯飞 TTS 技术近期取得进展，主要目标是让合成语音摆脱机械感，听起来更自然。虽然具体技术细节未公开，但这一进化意味着 AI 语音在拟人化方面又迈进了一步，未来有望在更多场景中提供更真实的听觉体验。",
         "generatedAt": "2026-12-07T11:40:44+08:00"
+      }
+    },
+    {
+      "id": "b0775e02d5a465e1",
+      "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+      "url": "https://infoq.cn/article/Ju0WeLBphhs1rFGmVscB",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T19:53:25+08:00",
+      "fetchedAt": "2026-12-07T12:00:09+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "客户"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Confluent 用 AI 重写 Kafka 客户端，单元测试全过性能却崩了",
+        "takeaway": "AI 重写核心代码三个月被迫推倒重来，暴露单元测试无法保障性能的短板。",
+        "bullets": [
+          "Confluent 用 AI 重写 Kafka 核心客户端，耗时三个月。",
+          "单元测试全部通过，但实际性能严重下降。",
+          "团队被迫推倒重来，凸显 AI 生成代码的验证盲区。"
+        ],
+        "detail": "Confluent 尝试用 AI 重写 Kafka 核心客户端，历时三个月。虽然单元测试全部通过，但性能却崩溃了，团队不得不推倒重来。这说明仅靠单元测试无法保证 AI 生成代码的实际性能。",
+        "generatedAt": "2026-12-07T12:00:32+08:00"
+      }
+    },
+    {
+      "id": "0028fb7dc3dfa721",
+      "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "url": "https://infoq.cn/video/Evrd1AiElIereBNsSaNu",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T19:52:08+08:00",
+      "fetchedAt": "2026-12-07T12:00:09+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "应用"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "企业自建 AI 应用开发平台，绕不开哪些工程问题？",
+        "takeaway": "InfoQ 中国聚焦企业自建 AI 应用开发平台的工程难点，值得关注落地路径的团队参考。",
+        "bullets": [
+          "InfoQ 中国发文探讨企业自建 AI 应用开发平台",
+          "主题聚焦建设过程中绕不开的工程问题",
+          "面向有自建平台需求的企业技术团队"
+        ],
+        "detail": "InfoQ 中国发布文章，讨论企业自建 AI 应用开发平台时会遇到的工程问题。原文未展开具体问题清单，读者需点击原文查看完整内容。",
+        "generatedAt": "2026-12-07T12:00:35+08:00"
       }
     },
     {
