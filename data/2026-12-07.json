@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T10:56:23+08:00",
+  "updatedAt": "2026-12-07T11:40:44+08:00",
   "items": [
     {
       "id": "6319aea9c00eeb40",
@@ -39,6 +39,42 @@
         ],
         "detail": "美国科技巨头在黄仁勋被质询后，纷纷设立“作战室”模拟国会听证，以应对监管压力。摩尔线程宣布交付2万卡全功能GPU，专攻大模型训练，显示国产算力进展。美司法部长表态无证据显示英伟达及黄仁勋犯罪，暂时缓和了市场对芯片巨头的担忧。",
         "generatedAt": "2026-12-07T10:56:18+08:00"
+      }
+    },
+    {
+      "id": "9f576c342cbb4abe",
+      "title": "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明",
+      "url": "https://oschina.net/news/504102/anthropic-openai-joint-statement-cryptography",
+      "summary": "Anthropic 和 OpenAI 在 12 月 5 日发了一份联合声明。措辞很克制，但底下的事不小：两家在测试未发布模型时，各自独立发现保护互联网的某些密码学存在弱点。要点是这几句：弱点出在底层数学里，一直就存在；不影响 NIST 的后量子标准；对公众不是即时威胁。两家立刻报了美国政府，之后一直紧密配合，包括在披露什么、...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T11:14:48+08:00",
+      "fetchedAt": "2026-12-07T11:40:38+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 与 OpenAI 联合披露：未发布模型发现密码学底层弱点",
+        "takeaway": "两家在测试未发布模型时各自独立发现互联网密码学弱点，已上报美国政府并协同披露。",
+        "bullets": [
+          "弱点出在底层数学，一直存在，非新引入",
+          "不影响 NIST 后量子标准，对公众无即时威胁",
+          "两家已上报美国政府并紧密配合披露节奏"
+        ],
+        "detail": "12 月 5 日，Anthropic 和 OpenAI 发联合声明：测试未发布模型时，各自独立发现某些保护互联网的密码学存在弱点。弱点源于底层数学、本就存在，不影响 NIST 后量子标准，对公众不是即时威胁。两家已上报美国政府并持续配合披露。",
+        "generatedAt": "2026-12-07T11:40:44+08:00"
       }
     },
     {
@@ -184,6 +220,44 @@
         ],
         "detail": "苹果正在把 Siri 变成能自主执行任务的 AI 聊天机器人，并计划接入第三方服务。此前有猜测称，这些第三方扩展会在 App Store 里拥有独立板块，但具体形式尚未确定。",
         "generatedAt": "2026-12-07T05:01:49+08:00"
+      }
+    },
+    {
+      "id": "73c1fbd167bf1b05",
+      "title": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
+      "url": "https://oschina.net/news/504101",
+      "summary": "项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。音频链路：通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话；Java 侧专注呼叫控制、会话编排与业务集成，延迟更低、并发更强。引入依赖、声明一个...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T10:57:09+08:00",
+      "fetchedAt": "2026-12-07T11:40:38+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源",
+        "框架"
+      ],
+      "confidence": 0.25,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "SmartCall v2.1.0 发布：VoxLock 防旁人打断，AI 通话只认主叫",
+        "takeaway": "开源 AI 语音通话框架 SmartCall 更新，新增 VoxLock 功能，让 AI 通话只响应主叫，避免旁人干扰。",
+        "bullets": [
+          "SmartCall 是基于 AI 大模型、Asterisk 和实时音频链路的开源语音通话框架。",
+          "v2.1.0 引入 VoxLock，防止旁人打断，AI 只响应主叫声音。",
+          "音频经 Asterisk AudioSocket 直达 Python Agent，实现低延迟全双工对话。",
+          "Java 侧负责呼叫控制与业务集成，提升并发能力。"
+        ],
+        "detail": "SmartCall 是一套开源 AI 语音通话框架，结合大模型、Asterisk 通信引擎和实时音频链路。通话音频通过 AudioSocket 直达独立 Python Agent，完成语音识别、大模型处理和语音合成，实现全双工对话；Java 侧专注呼叫控制和业务集成。新版本 v2.1.0 加入 VoxLock 功能，防",
+        "generatedAt": "2026-12-07T11:40:44+08:00"
       }
     },
     {
@@ -394,6 +468,40 @@
         ],
         "detail": "这是京东在AICon北京的一场实践分享，主题是GOC Self-Evolving Agent。内容围绕如何把故障经验沉淀下来，让Agent实现可控的自我进化。原文摘要信息有限，具体方案与效果尚未展开。",
         "generatedAt": "2026-12-07T10:56:21+08:00"
+      }
+    },
+    {
+      "id": "ec1ceb84583d6295",
+      "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+      "url": "https://infoq.cn/article/GiFVJYtamrq1oowvsNA1",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T19:33:51+08:00",
+      "fetchedAt": "2026-12-07T11:40:38+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "讯飞 TTS 进化：合成语音如何摆脱“AI 味”",
+        "takeaway": "讯飞 TTS 技术升级，重点解决合成语音机械感问题，让 AI 声音更自然。",
+        "bullets": [
+          "讯飞 TTS 技术进化，旨在消除合成语音的“AI 味”。",
+          "目标让语音合成更贴近真人，提升自然度。",
+          "对语音交互、内容创作等场景有积极影响。"
+        ],
+        "detail": "讯飞 TTS 技术近期取得进展，主要目标是让合成语音摆脱机械感，听起来更自然。虽然具体技术细节未公开，但这一进化意味着 AI 语音在拟人化方面又迈进了一步，未来有望在更多场景中提供更真实的听觉体验。",
+        "generatedAt": "2026-12-07T11:40:44+08:00"
       }
     },
     {
