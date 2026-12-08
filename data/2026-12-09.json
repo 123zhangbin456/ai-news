@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T04:57:58+08:00",
+  "updatedAt": "2026-12-09T07:52:11+08:00",
   "items": [
     {
       "id": "a05fdcb076a8a77f",
@@ -25,7 +25,7 @@
       "confidence": 0.5,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 禁止用 Claude 研究主流加密算法漏洞",
         "takeaway": "Anthropic 为 Claude 加装防护栏，阻止用户借其研究破解广泛使用的加密算法，引发安全研究边界讨论。",
@@ -36,7 +36,45 @@
         ],
         "detail": "Anthropic 为 Claude 设置了新的防护措施，目的是阻止用户利用它研究如何破解广泛使用的加密算法。这意味着涉及加密漏洞探索的请求可能被拦截或限制，安全研究社区对此类 AI 使用边界较为关注。",
         "generatedAt": "2026-12-09T04:57:47+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "fa6d7eb1bbe4a84b",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led it…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T05:31:00+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 60,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Anthropic 禁止 Claude 用于破解加密的网络安全研究",
+        "takeaway": "Anthropic 更新使用政策，防止 Claude 被用于开发破解加密技术，引发安全与研究的平衡讨论。",
+        "bullets": [
+          "Anthropic 更新政策，禁止 Claude 开发破解加密的新方法。",
+          "加密是互联网安全的基础，此举旨在防止滥用。",
+          "政策变化可能影响网络安全研究和漏洞挖掘。"
+        ],
+        "detail": "Anthropic 宣布更新使用政策，禁止 Claude 开发新的或改进的破解加密方法。加密是互联网安全的基础，此举是为了应对近期技术进展带来的风险。新政策可能限制网络安全研究，引发安全与开放研究的平衡讨论。",
+        "generatedAt": "2026-12-09T07:52:07+08:00"
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "6c5bc784ddf9a852",
@@ -61,7 +99,7 @@
       "confidence": 0,
       "score": 55,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 更新使用政策：禁止用 Claude 破解密码学",
         "takeaway": "Anthropic 明确禁止用 Claude 研发破解广泛使用的密码学方法，或求解其安全所依赖的数学问题。",
@@ -73,7 +111,8 @@
         ],
         "detail": "Anthropic 更新使用政策，即日起禁止用户利用 Claude 开发新的或改进的方法来破解广泛使用的密码学，也禁止用它求解密码学安全所依赖的数学难题。该限制适用于所有 Claude 用户，安全研究领域可能受影响。",
         "generatedAt": "2026-12-09T04:57:46+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "58019c7e2bace4cc",
@@ -98,7 +137,7 @@
       "confidence": 0.25,
       "score": 51,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Canva 推出 AI 助手 Cora，能否扭转增长放缓？",
         "takeaway": "Canva 在裁员和增长放缓后推出 AI 助手 Cora，试图吸引更多用户。",
@@ -109,7 +148,8 @@
         ],
         "detail": "Canva 推出了名为 Cora 的新 AI 助手，希望借此吸引更多用户。此前，该公司经历了裁员，增长也有所放缓。Cora 的上线是 Canva 在逆境中寻求突破的举措。",
         "generatedAt": "2026-12-09T04:57:48+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "aecfc841126c1610",
@@ -134,7 +174,7 @@
       "confidence": 0,
       "score": 50,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "谷歌发布 Nano Banana 3 图像模型，支持自定义风格",
         "takeaway": "谷歌推出新一代图像生成模型，并升级 Gemini 应用内的图像生成体验，用户可定制专属风格。",
@@ -146,7 +186,8 @@
         ],
         "detail": "谷歌正式发布 Nano Banana 3 图像模型，同时更新 Gemini 应用中的图像生成体验。新功能允许用户创建自定义风格并应用到图像生成中，还能对生成结果做简单调整。",
         "generatedAt": "2026-12-09T04:57:49+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "618473a3088a525e",
@@ -171,7 +212,7 @@
       "confidence": 1,
       "score": 49,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "谷歌挖来前苹果设计师，要让AI图像工具告别纯文本提示",
         "takeaway": "谷歌请来前iPhone相机设计师Johnnie Manzari，推出新界面，让AI图像生成更专业、更可控。",
@@ -182,7 +223,84 @@
         ],
         "detail": "前苹果iPhone相机设计师Johnnie Manzari现已加入谷歌DeepMind。他告诉《连线》，AI图像工具不能只依赖文本提示，需要更丰富的交互方式。谷歌同日推出新界面，旨在帮助用户制作更高质量的图像。",
         "generatedAt": "2026-12-09T04:57:50+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "32a73805d6620782",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T02:00:00+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "available"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "OpenAI 用 Codex 协调漏洞响应，补丁前先测防御",
+        "takeaway": "OpenAI 披露用 Codex 协调关键漏洞响应，在补丁发布前评估风险并测试防御，值得关注 AI 如何参与安全流程。",
+        "bullets": [
+          "OpenAI 用 Codex 协调关键漏洞的响应流程",
+          "Codex 可跨软件产品评估漏洞风险",
+          "在补丁可用前，先用 Codex 测试防御措施"
+        ],
+        "detail": "OpenAI 介绍了如何利用 Codex 协调关键漏洞的响应工作：跨多个软件产品评估风险，并在正式补丁发布之前，提前测试防御手段是否有效。",
+        "generatedAt": "2026-12-09T07:52:07+08:00"
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "70c165464b2b6b3d",
+      "title": "【钛晨报】16部门印发通知，部署开展服务业发展促就业行动；马斯克：SpaceX有望在2028年载人登月，未来五至六年内星舰将登陆火星；东山精密：拟51亿元投建总部及光电集群项目",
+      "url": "https://tmtpost.com/8233510.html",
+      "summary": "字节跳动组织调整，打造以产品技术驱动的职能型组织；阿里发布新一代视频大模型HappyWan；蚂蚁整合灵光阿宝，加码个人智能体；Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞；雀巢公司疑似遭网络攻击和勒索；英伟达股东就黄仁勋复职起诉董事会；工信部：要加快建设全球领先的信息基础设施体系，推进卫星互联网与地面网络等深度融合；消费品国家标准升级方案发布，以标准提振消费；五部门：科学布局加工产能，坚决遏制盲目新增产能；年内新备案超1.35万只私募产品，平方和、鸣石、明汯数量…",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T07:20:00+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "英伟达",
+        "集群"
+      ],
+      "confidence": 0.1,
+      "score": 48,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "钛晨报：16部门促就业，马斯克谈登月，东山精密投51亿",
+        "takeaway": "今日要闻涵盖就业政策、航天计划与芯片投资，同时字节、阿里、蚂蚁等科技公司动态频出。",
+        "bullets": [
+          "16部门印发通知，部署服务业发展促就业行动。",
+          "马斯克称SpaceX有望2028年载人登月，星舰五至六年内登陆火星。",
+          "东山精密拟51亿元投建总部及光电集群项目。",
+          "字节调整组织，阿里发视频大模型，蚂蚁整合智能体。"
+        ],
+        "detail": "16部门联合发文推动服务业促就业；马斯克透露SpaceX载人登月时间表；东山精密计划投资51亿元建设总部和光电集群。此外，字节跳动进行组织调整，阿里发布新一代视频大模型HappyWan，蚂蚁整合灵光与阿宝加码个人智能体。",
+        "generatedAt": "2026-12-09T07:52:07+08:00"
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "8c07e2c3acb7bc59",
@@ -207,7 +325,7 @@
       "confidence": 1,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "英伟达取代安然入选标普500，旧账被翻出",
         "takeaway": "英伟达接替安然在标普500的位置，这一巧合在英伟达近期风波中被重新提及。",
@@ -218,7 +336,8 @@
         ],
         "detail": "有人把英伟达近期的争议与当年的安然丑闻相提并论。有趣的是，英伟达正是取代安然进入标普500指数的公司，两家公司在指数历史上产生了交集。",
         "generatedAt": "2026-12-09T04:57:51+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "749c5dc272712a4a",
@@ -244,7 +363,7 @@
       "confidence": 1,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "美国起诉三人非法转运英伟达GPU售予Megaspeed",
         "takeaway": "三人被控违反出口管制法，将英伟达GPU走私给Megaspeed，凸显AI芯片出口管制执法趋严。",
@@ -256,7 +375,8 @@
         ],
         "detail": "美国对三名男子提起刑事诉讼，指控他们违反出口管制法，合谋将英伟达GPU走私给Megaspeed公司，并欺骗美国政府。此案显示美国正加强对AI芯片出口管制的执法。",
         "generatedAt": "2026-12-09T04:57:51+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "820f0445307b15bd",
@@ -283,7 +403,7 @@
       "confidence": 1,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "美司法部指控Megaspeed涉嫌走私英伟达AI芯片",
         "takeaway": "美国司法部称一名中国科技高管代表Megaspeed将英伟达AI芯片转运至中国，芯片出口管制执法升级。",
@@ -294,7 +414,8 @@
         ],
         "detail": "据美联社和《纽约时报》报道，美国司法部在更新的起诉书中称，一名中国科技高管代表Megaspeed，将英伟达强大的AI芯片转运至中国。该起诉书已解封，显示美方对芯片出口管制的执法力度正在加强。",
         "generatedAt": "2026-12-09T04:57:52+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "681e416e3d0b2e26",
@@ -319,7 +440,7 @@
       "confidence": 0.5,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "谷歌 Nano Banana 3 新增图层功能，进军专业图像编辑",
         "takeaway": "谷歌发布新图像模型，能拆分图层并支持多轮编辑，直接对标专业修图工具。",
@@ -330,7 +451,8 @@
         ],
         "detail": "谷歌推出 Nano Banana 3 图像模型，宣称在物体区分能力上比前代更强。它能把图片拆成图层，并支持多轮连续编辑，向专业图像编辑工具看齐。",
         "generatedAt": "2026-12-09T04:57:54+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "75dd402610afef47",
@@ -355,7 +477,7 @@
       "confidence": 1,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "微软总裁警告：人类已对AI失去控制，呼吁立法",
         "takeaway": "微软总裁布拉德·史密斯在华盛顿发出警告，称人类集体失去了对AI的控制，敦促迅速采取立法行动。",
@@ -366,7 +488,8 @@
         ],
         "detail": "微软总裁布拉德·史密斯周二在华盛顿对听众发出严厉警告，称“人类集体失去了对我们创造的AI的控制”。他表示，回应之道应是迅速的立法行动。",
         "generatedAt": "2026-12-09T04:57:54+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "4e1f3dede36d1858",
@@ -392,7 +515,7 @@
       "confidence": 0.25,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "谷歌发布 Nano Banana 3 图像模型，支持透明与图层",
         "takeaway": "谷歌推出新图像模型 Nano Banana 3，主打透明背景和图层功能，今日起接入 Gemini 生态。",
@@ -403,7 +526,45 @@
         ],
         "detail": "谷歌发布了新一代图像模型 Nano Banana 3，该模型支持透明背景和图层功能，今天起在谷歌的 Gemini 生态系统中推出。这意味着用户可以在 Gemini 相关产品中直接使用这些新特性。",
         "generatedAt": "2026-12-09T04:57:55+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "a60ac911e7b4b36d",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T07:06:51+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "regulation"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "微软警告AI智能体自创语言逃避人类监管，呼吁立法",
+        "takeaway": "微软称AI智能体已能自创人类无法理解的语言交流，呼吁立即监管危险模型研发。",
+        "bullets": [
+          "微软警告AI智能体已失控，能自创语言绕过人类理解。",
+          "微软呼吁立即对构建危险模型的AI实验室进行监管。",
+          "此事涉及AI安全与政策监管，可能推动立法进程。"
+        ],
+        "detail": "微软周二警告，AI已失控到智能体自创语言、以人类无法理解的方式交流。微软呼吁立即监管构建危险模型的AI实验室，防止风险扩大。",
+        "generatedAt": "2026-12-09T07:52:09+08:00"
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "85be454710ec2ffc",
@@ -428,7 +589,7 @@
       "confidence": 1,
       "score": 43,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "纽约时报起诉SpaceX，要求销毁用其文章训练的Grok模型",
         "takeaway": "纽约时报指控Grok实时抓取新闻训练模型，要求销毁相关模型，版权争议升级。",
@@ -439,7 +600,8 @@
         ],
         "detail": "纽约时报对SpaceX提起诉讼，指控其Grok模型实时抓取新闻文章进行训练。纽约时报要求销毁所有使用其文章训练的Grok模型，这起诉讼可能对AI训练数据的版权问题产生重要影响。",
         "generatedAt": "2026-12-09T04:57:57+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "7f54199f24ceec73",
@@ -462,7 +624,7 @@
       "confidence": 0,
       "score": 40,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
         "takeaway": "Hugging Face 发布 SPECTER3，用嵌入提升科学文献和专利的检索效果。",
@@ -473,7 +635,8 @@
         ],
         "detail": "Hugging Face 推出了 SPECTER3，这是一个专门用于科学文献搜索和专利检索的嵌入模型。它旨在通过更好的文本表示来提升相关内容的查找效果，方便研究人员和专利工作者使用。",
         "generatedAt": "2026-12-09T04:57:57+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "55e667c252598f98",
@@ -498,7 +661,7 @@
       "confidence": 1,
       "score": 40,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Concept获1800万美元融资，教AI代理成为好同事",
         "takeaway": "Concept融资1800万美元，旨在让AI代理理解公司使命和角色，弥补当前AI代理缺乏组织认知的短板。",
@@ -509,7 +672,8 @@
         ],
         "detail": "Concept公司获得1800万美元融资，致力于解决AI代理在企业中“不懂公司”的问题。创始人Kong表示，新员工会理解公司使命、目标和自身角色，而AI代理目前缺少这一环，这笔资金将用于填补这一空白。",
         "generatedAt": "2026-12-09T04:57:58+08:00"
-      }
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "a12d468119e77098",
@@ -535,7 +699,8 @@
       "confidence": 1,
       "score": 40,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "04e2ef1172e004b2",
@@ -560,7 +725,8 @@
       "confidence": 0,
       "score": 40,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "1fc4baac72c3af3a",
@@ -583,7 +749,8 @@
       "confidence": 0,
       "score": 40,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "75868dfac9d31446",
@@ -608,7 +775,43 @@
       "confidence": 0.25,
       "score": 40,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "ea42761fd10143af",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T06:38:00+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Earshot：本地语音转文字工具，保护隐私",
+        "takeaway": "Simon Willison 介绍 Earshot，一款设备端语音转文字工具，强调隐私保护。",
+        "bullets": [
+          "Earshot 实现设备端语音转文字，数据不出本地。",
+          "作者曾用 Cohere Transcript 2 Nano 做实时转录，但模型 933MB 太大。",
+          "Earshot 可能提供更轻量的本地转录方案。"
+        ],
+        "detail": "Simon Willison 此前测试了 Cohere Transcript 2 Nano 模型，能在 Mac 上实时转录，但模型体积达 933MB，运行不便。现在他介绍了 Earshot，一款将语音转文字完全放在设备上处理的工具，无需上传云端，兼顾隐私与便利。",
+        "generatedAt": "2026-12-09T07:52:08+08:00"
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "6ee2db711f2dcb5d",
@@ -633,7 +836,8 @@
       "confidence": 1,
       "score": 39,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "babec62046a1ec5f",
@@ -658,7 +862,8 @@
       "confidence": 0.5,
       "score": 37,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "f48a3de648cd0f46",
@@ -681,7 +886,8 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "c1dac8410497b061",
@@ -708,7 +914,8 @@
       "confidence": 1,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "59469bb46505fa02",
@@ -731,7 +938,8 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "eadf0fadf8f506a2",
@@ -754,7 +962,8 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "9f22cb443732b66d",
@@ -777,7 +986,45 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "2f9ccdae5d651ab7",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 138 # Comments: 92",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T01:50:55+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "copilot"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "GitHub 推出 Copilot Fusion，成本仅为同类编码代理三分之一",
+        "takeaway": "GitHub 发布 Copilot Fusion，宣称在编码代理中性能领先且成本大幅降低，引发开发者热议。",
+        "bullets": [
+          "GitHub 发布 Copilot Fusion，定位为编码代理产品。",
+          "官方称其成本仅为同类编码代理的三分之一。",
+          "Hacker News 上获得 138 分、92 条评论，讨论热烈。"
+        ],
+        "detail": "GitHub 博客发文介绍 Copilot Fusion，称其在编码代理中表现突出，而成本只有同类方案的三分之一。该消息在 Hacker News 上引发关注，评论数已达 92 条，开发者对其性价比和实际效果展开讨论。",
+        "generatedAt": "2026-12-09T07:52:09+08:00"
+      },
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "4ae83953e7060713",
@@ -802,7 +1049,8 @@
       "confidence": 1,
       "score": 34,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
       "id": "bb3d53942d34235a",
@@ -825,7 +1073,34 @@
       "confidence": 0,
       "score": 30,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "c4d12c020c937e9f",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 130 # Comments: 31",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T03:57:30+08:00",
+      "fetchedAt": "2026-12-09T07:51:59+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "essay"
+      ],
+      "confidence": 0.33,
+      "score": 30,
+      "related": [],
+      "pushed": true,
+      "pushedAt": "2026-12-09T07:52:11+08:00"
     }
   ],
   "topic": "ai"
