@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T16:42:52+08:00",
+  "updatedAt": "2026-12-09T04:57:58+08:00",
   "items": [
     {
       "id": "3b0bc340e7d45087",
@@ -113,6 +113,42 @@
       }
     },
     {
+      "id": "c2bbf368ec9d0e37",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T23:01:22+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "sues"
+      ],
+      "confidence": 1,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "纽约时报起诉SpaceXAI：指控用其版权内容训练Grok",
+        "takeaway": "纽约时报再诉AI公司，这次瞄准马斯克旗下SpaceXAI，版权争议持续升级。",
+        "bullets": [
+          "纽约时报指控SpaceXAI未经授权用其作品训练Grok模型。",
+          "此前纽约时报已对OpenAI、微软和Perplexity提起类似诉讼。",
+          "案件凸显AI训练数据版权问题，可能影响行业数据使用规范。"
+        ],
+        "detail": "纽约时报起诉SpaceXAI，称其未经许可使用纽约时报的版权内容训练AI模型Grok。这并非纽约时报首次就版权问题起诉AI公司，此前它已对OpenAI、微软和Perplexity提起类似诉讼。",
+        "generatedAt": "2026-12-09T04:57:47+08:00"
+      }
+    },
+    {
       "id": "de46a16890081098",
       "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
       "url": "https://qbitai.com/2026/12/515914.html",
@@ -184,6 +220,42 @@
         ],
         "detail": "qKnow 智能体构建平台开源版发布 v2.4.5，新增可视化系统配置页面。用户可以在线修改站点基础信息、备案信息以及登录页和系统品牌素材，不用改源码或重新打包就能完成品牌自定义。",
         "generatedAt": "2026-12-08T15:20:21+08:00"
+      }
+    },
+    {
+      "id": "9d8294588bf0e28a",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "investment"
+      ],
+      "confidence": 1,
+      "score": 54,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "千禧年与OpenAI扩大合作，多年协议深化模型与专家接入",
+        "takeaway": "投资公司千禧年将扩大使用ChatGPT和Codex，OpenAI工程师继续与其团队协作。",
+        "bullets": [
+          "千禧年与OpenAI签署多年协议，扩大ChatGPT和Codex使用权限。",
+          "OpenAI工程师将继续与千禧年团队合作，提供专业支持。",
+          "合作旨在将AI模型与专家经验结合，提升投资业务效率。"
+        ],
+        "detail": "千禧年与OpenAI达成多年协议，将扩大对ChatGPT和Codex的访问权限。OpenAI工程师会继续与这家投资公司的团队合作，提供专业支持。",
+        "generatedAt": "2026-12-09T04:57:48+08:00"
       }
     },
     {
@@ -292,6 +364,42 @@
         ],
         "detail": "讯飞医疗影像大模型在哈佛ReXrank的盲测中，对1万例未公开病例进行测试并取得第一。同时，讯飞探索出“影像云平台+大模型”的长期运营模式，将AI能力与云平台结合。",
         "generatedAt": "2026-12-08T10:43:15+08:00"
+      }
+    },
+    {
+      "id": "cc87b25e86111816",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T16:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 0,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Perplexity 借 Codex 与 Daybreak 构建并加固 AI 搜索",
+        "takeaway": "Perplexity 用 OpenAI 的 Codex 和 Daybreak 开发软件，用户则通过 GPT-6 模型完成复杂任务。",
+        "bullets": [
+          "Perplexity 工程师用 Codex 和 Daybreak 构建软件",
+          "用户通过 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务",
+          "展示 OpenAI 工具在 AI 搜索产品中的实际应用"
+        ],
+        "detail": "OpenAI 介绍了 Perplexity 如何利用其工具：Perplexity 的用户借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，而 Perplexity 的工程师则使用 Codex 和 Daybreak 来开发软件。这体现了 OpenAI 模型与工具在 AI 搜索场景中的落地方式。",
+        "generatedAt": "2026-12-09T04:57:48+08:00"
       }
     },
     {
@@ -617,6 +725,77 @@
       }
     },
     {
+      "id": "a1a3b4d4bdfbf94d",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T23:47:40+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达芯片流向问题竟靠记者告知",
+        "takeaway": "英伟达高管似乎通过媒体报道才得知芯片被转运至Megaspeed，暴露其内部监控漏洞。",
+        "bullets": [
+          "英伟达高管从《纽约时报》报道才得知Megaspeed芯片转运问题",
+          "事件涉及英伟达芯片可能被违规转售给第三方",
+          "反映英伟达对芯片流向的监控存在盲区"
+        ],
+        "detail": "据TechCrunch AI报道，许多英伟达高管似乎是通过《纽约时报》2025年10月的一篇报道，才了解到Megaspeed公司存在的芯片转运问题。这表明英伟达内部对芯片流向的监控可能不够及时，依赖外部媒体曝光。",
+        "generatedAt": "2026-12-09T04:57:52+08:00"
+      }
+    },
+    {
+      "id": "0924121028d576fc",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://qbitai.com/2026/12/516032.html",
+      "summary": "站到人与AI第一次交换意图的入口",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T23:31:18+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "网易AI输入神器：15秒直出排版，打工人免费嘴替",
+        "takeaway": "网易推出AI输入工具，能快速生成排版文本，号称打工人免费嘴替，提升输入效率。",
+        "bullets": [
+          "网易AI输入神器可15秒直出排版，将打字外包给AI。",
+          "定位为打工人免费嘴替，瞄准日常输入场景。",
+          "被称为人与AI第一次交换意图的入口。"
+        ],
+        "detail": "网易推出了一款AI输入工具，用户只需简单操作，15秒内就能生成带排版的文本，相当于把打字工作外包给AI。它被称作打工人的免费嘴替，也是人与AI交换意图的入口。",
+        "generatedAt": "2026-12-09T04:57:53+08:00"
+      }
+    },
+    {
       "id": "334cdec8487d2139",
       "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
       "url": "https://ifanr.com/1699340",
@@ -685,6 +864,45 @@
         ],
         "detail": "InfoQ 中国报道，Amodei 对“Anthropic 两张皮”的质疑作出强硬回应；与此同时，Altman 四处演讲，呼吁业界保持理性、别发疯。两条消息并列，显示头部 AI 公司在安全与商业化之间的路线张力。",
         "generatedAt": "2026-12-08T16:42:50+08:00"
+      }
+    },
+    {
+      "id": "858dd5a4cd423f81",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says Spac…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T19:35:34+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "lawsuit",
+        "sues",
+        "copyright",
+        "court"
+      ],
+      "confidence": 0.92,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "纽约时报起诉SpaceX：用其文章训练Grok涉嫌侵权",
+        "takeaway": "纽约时报指控SpaceX未经授权用其新闻训练AI聊天机器人Grok，版权争议再升级。",
+        "bullets": [
+          "纽约时报在旧金山联邦法院起诉SpaceX，指控其用新闻文章训练Grok。",
+          "诉讼称SpaceX未经许可使用受版权保护的报道，构成侵权。",
+          "这是媒体与AI公司之间版权纠纷的最新一例，可能影响AI训练数据合规。"
+        ],
+        "detail": "纽约时报周一向旧金山联邦法院提起诉讼，指控马斯克旗下的SpaceX未经授权使用其新闻文章来训练和运行AI聊天机器人Grok，构成版权侵权。这起诉讼加剧了媒体与AI公司之间关于训练数据合法性的法律争议。",
+        "generatedAt": "2026-12-09T04:57:54+08:00"
       }
     },
     {
@@ -836,6 +1054,79 @@
       }
     },
     {
+      "id": "dae8af6d855396c0",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "summary": "",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T22:20:38+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "brings"
+      ],
+      "confidence": 1,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Nano Banana 3 发布：图像创作迎来精准控制",
+        "takeaway": "Google DeepMind 推出 Nano Banana 3，主打对生成图像的精确创意控制，值得创作者关注。",
+        "bullets": [
+          "Google DeepMind 发布图像生成工具 Nano Banana 3",
+          "新版本强调对图像进行精准的创意控制",
+          "面向需要精细调整图像效果的创作者",
+          "具体功能细节尚未在标题中披露"
+        ],
+        "detail": "Google DeepMind 宣布推出 Nano Banana 3，称其能为图像带来精准的创意控制。目前官方未公布更多功能细节，但可以预期该工具将帮助用户更精细地调整生成图像，满足创作需求。",
+        "generatedAt": "2026-12-09T04:57:55+08:00"
+      }
+    },
+    {
+      "id": "6ef683c0e465a972",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and …",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T22:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "raises"
+      ],
+      "confidence": 0.6,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Grubhub联合创始人再创业，AI点餐平台Bites获600万美元融资",
+        "takeaway": "Bites用AI助手直接连接餐厅与消费者，试图绕开DoorDash等第三方外卖平台。",
+        "bullets": [
+          "Bites由Grubhub联合创始人创办，主打AI原生点餐。",
+          "用户可通过App或ChatGPT等AI助手直接向餐厅下单。",
+          "模式旨在跳过DoorDash等聚合平台，降低中间成本。"
+        ],
+        "detail": "Bites是一家AI原生食品点餐初创公司，由Grubhub联合创始人创立。它让消费者通过自家App或ChatGPT等AI助手直接与餐厅连接下单，而不是依赖DoorDash等第三方外卖市场，旨在颠覆在线点餐和配送市场。",
+        "generatedAt": "2026-12-09T04:57:56+08:00"
+      }
+    },
+    {
       "id": "2b9dd6a2c7ec55af",
       "title": "我们开源了 MDSS：让 AI 连续写几十个界面也不走样",
       "url": "https://oschina.net/news/504129",
@@ -940,6 +1231,42 @@
       }
     },
     {
+      "id": "87a56e89b68e521d",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T16:53:06+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "safety"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "前Anthropic研究员另起炉灶，欲破解AI安全测试困局",
+        "takeaway": "Denis Shilov认为前沿实验室的安全测试流于形式，于是自建替代方案，值得关注。",
+        "bullets": [
+          "Denis Shilov曾任Anthropic研究员，现推出替代性安全测试方案。",
+          "他批评前沿AI实验室的安全测试是“安全表演”，而非真正检测。",
+          "新方案旨在提供更实质性的安全评估，可能影响行业测试标准。"
+        ],
+        "detail": "Denis Shilov认为，当前前沿AI实验室的安全测试更像“安全表演”，缺乏真正的安全检验。为此，他开发了一套替代方案，试图推动更务实的安全评估。",
+        "generatedAt": "2026-12-09T04:57:57+08:00"
+      }
+    },
+    {
       "id": "2343c14ddcd14833",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
@@ -1008,6 +1335,31 @@
         "detail": "量子计算威胁传统密码，科技巨头呼吁升级。国内公司已跑通芯片级抗量子安全固件，从底层保护终端和边缘设备的核心数据。",
         "generatedAt": "2026-12-08T16:42:50+08:00"
       }
+    },
+    {
+      "id": "0d0d957bf34b785e",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned e…",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T19:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "raised"
+      ],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "cf426dc9cccd2991",
@@ -1257,6 +1609,105 @@
       }
     },
     {
+      "id": "c315317a87c31669",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T23:41:08+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "tool",
+        "brings"
+      ],
+      "confidence": 0.75,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7e6cbbc4a9495716",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://qbitai.com/2026/12/516051.html",
+      "summary": "把中国智算实战经验带向全球",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T23:42:49+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8e384ee08d4d377b",
+      "title": "AI新时代共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+      "url": "https://oschina.net/news/504146",
+      "summary": "Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12月12日，以“AI新时代共建新生态”为主题的2026昇腾开源软件大会，将在北京中关村国际创新中心举办。本次大会将汇聚开源领域技术专家、产业伙伴与开发者，共同探讨AI软件开源发展趋势，深度拆解前沿技术与落地...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T19:26:06+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.7,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9381283c90909dc6",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 478 # Comments: 356",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T22:48:53+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "8e8c2c00b599c8ef",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
@@ -1360,6 +1811,104 @@
         "detail": "Hugging Face 宣布在 Hub 的 SSH 访问中部署后量子加密技术。这意味着开发者通过 SSH 与平台交互时，通信将能抵抗未来量子计算机的攻击，是应对“先存储后解密”威胁的预防措施。",
         "generatedAt": "2026-12-08T15:47:46+08:00"
       }
+    },
+    {
+      "id": "6ca4dcd2df3ffd7d",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep strai…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T21:35:49+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "review"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "65f141e02aba8f05",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://qbitai.com/2026/12/515992.html",
+      "summary": "就在明天，不见不散！",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T18:33:26+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 37,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b87dcbf85b742265",
+      "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
+      "url": "https://leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
+      "summary": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应链分析指出，在整机核心硬件中，关节模组占物料清单（BOM）成本的 40% 至 60…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T17:25:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0,
+      "score": 36,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f5df5e05b722e812",
+      "title": "Claude用户投奔谷歌，反重力再烂都挡不住",
+      "url": "https://tmtpost.com/8232826.html",
+      "summary": "模型好才是真的好。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T17:45:26+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 36,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "b74b75bc1d28f696",
@@ -1962,6 +2511,31 @@
       "pushed": false
     },
     {
+      "id": "eb3f3d4be7f4465e",
+      "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+      "url": "https://solidot.org/story?sid=86114",
+      "summary": "Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先由设计团队在他指导下撰写，经过内部审核流程，最后由他定稿。但在《Silk and Silver》DLC 中，Oltner 在…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T21:03:59+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "a57a268b4f4ed0d9",
       "title": "亚马逊在AI上大把烧钱，华尔街认为投入正在见到成效",
       "url": "https://tmtpost.com/8232384.html",
@@ -2216,6 +2790,596 @@
       "keywords": [],
       "confidence": 0,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ba8f6f5847711338",
+      "title": "企业AI Coding的生产率J曲线，怎样越过谷底",
+      "url": "https://tmtpost.com/8233169.html",
+      "summary": "世界上没有两家完全相同的企业，哪怕做着一样的生意、卖着类似的产品，但是众多企业的探索和实践汇聚，就能观察出一些共性。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T19:33:39+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品"
+      ],
+      "confidence": 1,
+      "score": 27,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c00e8bd6d0d397d4",
+      "title": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
+      "url": "https://ifanr.com/1699618",
+      "summary": "今天，生数科技的实时视频模型 Vidu S 短时间内迎来了第三次迭代。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T19:21:49+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 27,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1c7b6bfa05833e66",
+      "title": "AI-Driven Modular Services for Accessible Multilingual Education in Immersive Extended Reality Settings: Integrating Speech Processing, Translation, and Sign Language Rendering",
+      "url": "https://arxiv.org/abs/2604.05591",
+      "summary": "arXiv:2604.05591v2 Announce Type: replace-cross Abstract: This work introduces a modular platform that brings together six AI services, automatic speech recognition via OpenAI Whisper, multilingual translation through Meta NLLB, speech synt…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 27,
+      "paperRank": 17,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "dbfce3632e4e43c4",
+      "title": "大模型2026，谁在领跑谁在陪跑",
+      "url": "https://tmtpost.com/8233037.html",
+      "summary": "轮番领先成常态。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T17:51:58+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e40297ceb081b362",
+      "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+      "url": "https://solidot.org/story?sid=86112",
+      "summary": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访者中逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增加了他们的工作负担，其中 17% 称工作负担大幅增加。71% 的在职受访者表示 AI 缩…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T17:45:50+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "裁员"
+      ],
+      "confidence": 1,
+      "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8a8acc475ff456a8",
+      "title": "PatchWorld: Gradient-Free Optimization of Executable World Models for Agent Environments",
+      "url": "https://arxiv.org/abs/2605.30880",
+      "summary": "arXiv:2605.30880v5 Announce Type: replace Abstract: World models for interactive text agents must typically be learned from observation-action trajectories alone. The environment returns natural-language observations after each action, but …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5517d543b0b2149f",
+      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+      "url": "https://arxiv.org/abs/2612.08000",
+      "summary": "arXiv:2612.08000v1 Announce Type: new Abstract: Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in case of non-dictionary words, jargons or…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 7,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a2fca37cd28eb19a",
+      "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.09804",
+      "summary": "arXiv:2612.09804v1 Announce Type: new Abstract: Fact-verification systems use adaptive workflows to decompose claims and acquire evidence through retrieval, tools, and multi-agent reasoning. These workflows can improve verification but may …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "cc627304cc11895a",
+      "title": "RECAST: Context-Aware Forecast Revision via Large Language Models",
+      "url": "https://arxiv.org/abs/2612.09949",
+      "summary": "arXiv:2612.09949v1 Announce Type: new Abstract: Multimodal time series forecasting requires jointly reasoning over numerical history and textual context. Existing time series foundation models (TSFMs) provide numerical precision but ignore …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "eadd994745429d42",
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "url": "https://arxiv.org/abs/2612.10794",
+      "summary": "arXiv:2612.10794v1 Announce Type: new Abstract: Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almos…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8dcb0834540cb8db",
+      "title": "The Idea Gap: Why Open LLM Agents Fail New Environments",
+      "url": "https://arxiv.org/abs/2612.08999",
+      "summary": "arXiv:2612.08999v1 Announce Type: cross Abstract: When a language-model agent fails an unseen task, the score does not say what was missing: context, tools, time, a world model, a larger model, or the idea. We measure it on the agent's own …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ad25af8186f99ee5",
+      "title": "From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.09789",
+      "summary": "arXiv:2612.09789v1 Announce Type: cross Abstract: Reasoning across multiple long-form videos requires models to find sparse evidence within each video and link related entities, events, and narratives across streams. Existing long-video ben…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "08aa34f651b49c0a",
+      "title": "MLLM-CTBench: A Benchmark for Continual Instruction Tuning with Reasoning Process Diagnosis",
+      "url": "https://arxiv.org/abs/2508.08275",
+      "summary": "arXiv:2508.08275v4 Announce Type: replace Abstract: Continual instruction tuning(CIT) during the post-training phase is crucial for adapting multimodal large language models (MLLMs) to evolving real-world demands. However, the progress is h…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "acefb7c5ade7314a",
+      "title": "$R^3$-Bench: LLMs Struggle with Resource-Rational Reasoning under Shared Budgets",
+      "url": "https://arxiv.org/abs/2608.16033",
+      "summary": "arXiv:2608.16033v2 Announce Type: replace Abstract: Resource rationality asks how an agent allocates limited computation across competing goals to maximize expected value. However, standard LLM benchmarks evaluate tasks in isolation, leavin…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e4345c728851e275",
+      "title": "Scaling Laws for Multimodal Data Mixtures",
+      "url": "https://arxiv.org/abs/2610.14423",
+      "summary": "arXiv:2610.14423v4 Announce Type: replace Abstract: Frontier AI systems are increasingly natively multimodal, jointly pretrained on multiple modalities, such as text, vision, and audio. However, the scientific understanding of the multimoda…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c6e300626abfa3b7",
+      "title": "When Think-with-Image Meets Safety: What Determines Multimodal Jailbreak Robustness?",
+      "url": "https://arxiv.org/abs/2605.27932",
+      "summary": "arXiv:2605.27932v2 Announce Type: replace-cross Abstract: Think-with-image reasoning is emerging as a new inference paradigm for large vision-language models, but its safety implications remain poorly understood. Existing systems already sp…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c385a9732a2e685d",
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "summary": "arXiv:2612.08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perf…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9602a47473f41d68",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "url": "https://arxiv.org/abs/2612.11416",
+      "summary": "arXiv:2612.11416v1 Announce Type: new Abstract: Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "fdc7fc69448cabde",
+      "title": "Teaching through Trajectories: Shaping Student Reasoning with On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.10449",
+      "summary": "arXiv:2612.10449v1 Announce Type: cross Abstract: On-policy distillation (OPD) provides teacher supervision only at contexts visited by training trajectories. Default student rollouts may therefore offer limited practice of useful behaviors…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "174d2509dbf9ac97",
+      "title": "Function-Space Temporal Self-Distillation for Policy Optimization",
+      "url": "https://arxiv.org/abs/2610.19687",
+      "summary": "arXiv:2610.19687v2 Announce Type: replace-cross Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) improves reasoning in language models, but scalar outcomes provide coarse supervision over response trajectories. Self-distillat…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ea0bf51b9028ffa4",
+      "title": "Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher",
+      "url": "https://arxiv.org/abs/2612.09011",
+      "summary": "arXiv:2612.09011v1 Announce Type: new Abstract: Customers of Indian banks write in Hindi and Bengali, in native script or romanized, and often mix in English; they also often omit the identifier a banking action needs. We fine-tune Tiny Aya…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 9,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f913ad30bfd9e12a",
+      "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+      "url": "https://arxiv.org/abs/2612.11281",
+      "summary": "arXiv:2612.11281v1 Announce Type: cross Abstract: Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded bo…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 8,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1606d3a94d2a9d47",
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "url": "https://arxiv.org/abs/2612.08167",
+      "summary": "arXiv:2612.08167v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achieved substantial success on tas…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-08T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T04:57:41+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 19,
+      "paperRank": 6,
       "related": [],
       "pushed": false
     }
