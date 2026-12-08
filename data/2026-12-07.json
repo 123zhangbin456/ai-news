@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-08T24:26:54+08:00",
+  "updatedAt": "2026-12-08T10:43:27+08:00",
   "items": [
     {
       "id": "9f4d02c551338741",
@@ -25,7 +25,7 @@
       "confidence": 0.4,
       "score": 63,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Cohere 更新开源转录模型，推出 nano 轻量版",
         "takeaway": "Cohere 升级开源语音转文字模型并新增 nano 版本，提供语音清理模式，适合听写场景。",
@@ -36,7 +36,8 @@
         ],
         "detail": "Cohere 对其开源语音转文字模型进行了更新，并推出了更轻量的 nano 版本。新模型包含语音清理模式，能优化音频质量，特别适合听写等场景。",
         "generatedAt": "2026-12-08T24:26:43+08:00"
-      }
+      },
+      "pushedAt": "2026-12-08T10:43:27+08:00"
     },
     {
       "id": "dde32f4c696f7d72",
@@ -1957,6 +1958,31 @@
       "pushed": false
     },
     {
+      "id": "3ca74cf96ba64fd7",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T15:03:41+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 0.33,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "abc069208cb87a31",
       "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026",
       "url": "https://leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
@@ -2270,6 +2296,31 @@
       "confidence": 1,
       "score": 27,
       "paperRank": 7,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d4327896f5ce6dfe",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain k…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T23:39:06+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "opinion"
+      ],
+      "confidence": 1,
+      "score": 26,
       "related": [],
       "pushed": false
     },
@@ -2708,6 +2759,422 @@
       ],
       "confidence": 1,
       "score": 21,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b45446bf779491fc",
+      "title": "Pok\\'eWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "url": "https://arxiv.org/abs/2612.07628",
+      "summary": "arXiv:2612.07628v1 Announce Type: cross Abstract: Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hou…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "6919d76942bff2c1",
+      "title": "Code-As-Policy Towards Agentic Generative Intelligence",
+      "url": "https://arxiv.org/abs/2612.06940",
+      "summary": "arXiv:2612.06940v1 Announce Type: cross Abstract: Visual generative models produce realistic images but often struggle with precise spatial and quantitative reasoning. Executable code offers complementary structural control but remains less…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b0518dd9386e624b",
+      "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
+      "url": "https://arxiv.org/abs/2612.07105",
+      "summary": "arXiv:2612.07105v1 Announce Type: new Abstract: Urban environments require AI agents to reason over fragmented, multimodal information sources, including maps, web data, and visual observations, under partial observability. However, existin…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 10,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a17e105b2fa2d0a4",
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM proce…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d9fc9d8a0d1732a7",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each f…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "cd7295f4a878b798",
+      "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+      "url": "https://arxiv.org/abs/2612.06666",
+      "summary": "arXiv:2612.06666v1 Announce Type: new Abstract: Reasoning vision-language models trained with GRPO can fail on hard or out-of-distribution inputs by repeating until they exhaust the generation budget instead of answering. We find this colla…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e39f00e52e4d4285",
+      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "url": "https://arxiv.org/abs/2612.07094",
+      "summary": "arXiv:2612.07094v1 Announce Type: new Abstract: Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. H…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8e3170efe6aa28a3",
+      "title": "AraCuisine: Culturally Grounded Instruction-Tuning and Benchmarking for Arabic Culinary Reasoning",
+      "url": "https://arxiv.org/abs/2612.07244",
+      "summary": "arXiv:2612.07244v1 Announce Type: new Abstract: An Arabic recipe can tell us more than how to cook a dish. Its name, ingredients, and preparation steps can offer clues to where it comes from and whether it meets dietary or religious require…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c03bb92816724e8c",
+      "title": "CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives",
+      "url": "https://arxiv.org/abs/2612.07472",
+      "summary": "arXiv:2612.07472v1 Announce Type: new Abstract: Counterfactual reasoning in natural narratives requires large language models (LLMs) to identify causal mechanisms and judge whether the evidence determines a counterfactual outcome. Existing …",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2c3afc5287fd5bd9",
+      "title": "Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text",
+      "url": "https://arxiv.org/abs/2612.07618",
+      "summary": "arXiv:2612.07618v1 Announce Type: new Abstract: Beyond surface-level comprehension, reliable multi-step reasoning over text is central to advanced language understanding: models must compose nonlocal evidence to derive conclusions. Yet mode…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "aa20b9307b280b45",
+      "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+      "url": "https://arxiv.org/abs/2612.07682",
+      "summary": "arXiv:2612.07682v1 Announce Type: new Abstract: LLM-based retrievers still struggle with reasoning-intensive retrieval. Recent embedders address this by generating a few continuous thinking tokens before forming the embedding, laying the re…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a3501041486ff99f",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "url": "https://arxiv.org/abs/2612.07718",
+      "summary": "arXiv:2612.07718v1 Announce Type: new Abstract: Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a frame…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e27e3854522c6a0f",
+      "title": "Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving",
+      "url": "https://arxiv.org/abs/2612.07060",
+      "summary": "arXiv:2612.07060v1 Announce Type: cross Abstract: Reasoning can improve end-to-end driving in rare and ambiguous scenarios, but placing explicit reasoning on the inference path introduces sequential computation that is undesirable for laten…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5306250dab6cf9c1",
+      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+      "url": "https://arxiv.org/abs/2612.07676",
+      "summary": "arXiv:2612.07676v1 Announce Type: cross Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathemat…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "afca6f3f93f16003",
+      "title": "LiteStage: Latency-aware Layer Skipping for Multi-stage Reasoning",
+      "url": "https://arxiv.org/abs/2510.14211",
+      "summary": "arXiv:2510.14211v4 Announce Type: replace Abstract: Multi-stage reasoning has emerged as an effective strategy for improving the reasoning capability of small language models by decomposing complex problems into sequential sub-stages. Howev…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
+      "paperRank": 6,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "efb5a6b37f54aab0",
+      "title": "Localizing Circuits for Deductive Reasoning Traces in Large Language Models",
+      "url": "https://arxiv.org/abs/2605.27824",
+      "summary": "arXiv:2605.27824v3 Announce Type: replace-cross Abstract: Large Language Models (LLMs) achieve strong logical reasoning performance in few-shot settings when prompted with symbolic representations that abstractly describe step-by-step reaso…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-07T13:00:00+08:00",
+      "fetchedAt": "2026-12-08T10:43:08+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 17,
       "paperRank": 6,
       "related": [],
       "pushed": false
