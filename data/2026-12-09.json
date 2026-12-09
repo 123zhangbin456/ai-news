@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T14:15:57+08:00",
+  "updatedAt": "2026-12-09T14:54:39+08:00",
   "items": [
     {
       "id": "a05fdcb076a8a77f",
@@ -819,6 +819,45 @@
       }
     },
     {
+      "id": "2bde314c8248620d",
+      "title": "阿里巴巴成立企业AI事业部陈宇森领衔",
+      "url": "https://leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html",
+      "summary": "12月9日，阿里巴巴宣布在ATH成立企业AI事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向未来AI时代打造统一的解决方案，服务企业客户的AI业务升级。企业AI事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。阿里巴巴方面认为，随着大模型在Coding和Agent能力上的突破，传统独立软件形态正迎来根本性变革，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构。因此，必须面向未来的技术变革进行业务整合，…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T12:14:00+08:00",
+      "fetchedAt": "2026-12-09T14:54:28+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品",
+        "客户",
+        "enterprise"
+      ],
+      "confidence": 0.67,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "阿里成立企业AI事业部，陈宇森统筹整合钉钉等业务",
+        "takeaway": "阿里把千问办公、钉钉、Qoder、瓴羊打包成企业AI事业部，押注多智能体重构企业软件。",
+        "bullets": [
+          "新事业部整合千问办公、钉钉、Qoder、瓴羊及企业级软件",
+          "陈宇森整体统筹，丁宇、朋新宇向其汇报",
+          "阿里判断大模型Coding与Agent突破正消融软件边界",
+          "目标是打造统一方案，服务企业客户AI升级"
+        ],
+        "detail": "12月9日阿里宣布在ATH下成立企业AI事业部，把千问办公、钉钉、Qoder、瓴羊团队及企业软件产品整合到一起。陈宇森负责整体业务，丁宇、朋新宇向他汇报。阿里认为大模型在编程和智能体上的突破会让传统软件形态和边界发生根本变化，企业工作流将被多智能体协同重构，因此需要整合业务应对。",
+        "generatedAt": "2026-12-09T14:54:37+08:00"
+      }
+    },
+    {
       "id": "85be454710ec2ffc",
       "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
@@ -1171,6 +1210,42 @@
       }
     },
     {
+      "id": "1a7155e62889a2db",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much im…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:52:48+08:00",
+      "fetchedAt": "2026-12-09T14:54:28+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette 1.0a48 发布：新增表格筛选与自动补全",
+        "takeaway": "Datasette alpha 系列再迎重要更新，表格筛选表单支持外键和常见值自动补全，提升数据探索效率。",
+        "bullets": [
+          "新增表格筛选表单，支持外键和常见值的自动补全搜索。",
+          "该功能在 PR 中附有视频演示，方便用户了解用法。",
+          "这是 Datasette 1.0 alpha 系列的又一次实质性功能发布。"
+        ],
+        "detail": "Datasette 1.0a48 是 alpha 系列的一次重要功能更新，引入了新的表格筛选表单，现在可以针对外键和常见值进行自动补全搜索。PR 中提供了视频演示，帮助用户快速上手。",
+        "generatedAt": "2026-12-09T14:54:37+08:00"
+      }
+    },
+    {
       "id": "6ee2db711f2dcb5d",
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
@@ -1338,6 +1413,76 @@
         ],
         "detail": "论文指出，当前agentic AI和MCP工作流普遍默认模型越大越安全。但作者在YPipe全栈神经符号平台中测试发现，仅0.8B参数的小语言模型在安全护栏任务上反而优于70B到671B的大模型，包括o1、o3、DeepSeek-R1等推理模型。",
         "generatedAt": "2026-12-09T14:15:52+08:00"
+      }
+    },
+    {
+      "id": "6d7899cad2535e91",
+      "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "url": "https://infoq.cn/article/xO2db4iKuCfm1XISKOBh",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T22:08:00+08:00",
+      "fetchedAt": "2026-12-09T14:54:28+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AgentOps 落地：用 Amazon Bedrock AgentCore 规模化运营 Agentic AI",
+        "takeaway": "InfoQ 介绍如何借助 Amazon Bedrock AgentCore 把 Agentic AI 从试点推向规模化运营。",
+        "bullets": [
+          "主题是 AgentOps，即 Agentic AI 的运营体系",
+          "依托 Amazon Bedrock AgentCore 实现规模化",
+          "面向关注 AI Agent 落地的技术与运维团队"
+        ],
+        "detail": "InfoQ 中国刊文，讨论 AgentOps 这一新方向：如何让具备自主行动能力的 Agentic AI 不只是做演示，而是稳定、可规模化地运营。文章以 Amazon Bedrock AgentCore 为落点，介绍相关实践思路。",
+        "generatedAt": "2026-12-09T14:54:37+08:00"
+      }
+    },
+    {
+      "id": "29d079f415b23c3a",
+      "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+      "url": "https://infoq.cn/article/4f6lMwhr64pRY1hEo9FZ",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T22:07:45+08:00",
+      "fetchedAt": "2026-12-09T14:54:28+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "治理"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "SailPoint 借 Amazon Bedrock AgentCore 治理 AI Agent 身份安全",
+        "takeaway": "案例展示如何为 AI Agent 建立身份与权限管控，是企业落地 Agent 时值得参考的安全实践。",
+        "bullets": [
+          "SailPoint 基于 Amazon Bedrock AgentCore 实现 AI Agent 身份安全治理",
+          "关注点是 AI Agent 的身份与权限管理，而非模型能力本身",
+          "为企业规模化部署 Agent 提供可借鉴的安全治理思路"
+        ],
+        "detail": "InfoQ 中国报道了 SailPoint 的实践：它借助 Amazon Bedrock AgentCore 来管理 AI Agent 的身份安全。随着企业大量部署 Agent，如何确认每个 Agent 的身份、控制其权限成为新问题，这一案例给出了具体做法。",
+        "generatedAt": "2026-12-09T14:54:39+08:00"
       }
     },
     {
@@ -1999,6 +2144,31 @@
       "category": "其他",
       "keywords": [],
       "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5630be5529deb119",
+      "title": "微软张祺：AI原生组织不是给流程提速，而是把Agent写进组织架构",
+      "url": "https://tmtpost.com/8234007.html",
+      "summary": "张祺：当每个人的能力都被放大后，如何把这些超级个体更好地聚拢在一起，让他们在组织层面互相碰撞、产生下一轮价值，这可能是未来管理者需要完成的最重要的功课。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T14:09:26+08:00",
+      "fetchedAt": "2026-12-09T14:54:28+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
       "score": 30,
       "related": [],
       "pushed": false
