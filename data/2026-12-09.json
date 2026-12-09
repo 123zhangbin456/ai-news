@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T07:52:11+08:00",
+  "updatedAt": "2026-12-09T14:15:57+08:00",
   "items": [
     {
       "id": "a05fdcb076a8a77f",
@@ -77,6 +77,44 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "b1ee9570e8f1cac8",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "url": "https://leiphone.com/category/ai/ZenOBwv8HI83sy4x.html",
+      "summary": "12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400多种语言和26 种中文方言。过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。核心评测结果与开源按 H…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T10:49:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "推出"
+      ],
+      "confidence": 0.44,
+      "score": 59,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "昆仑万维发布SkyAudio：全球首个全音频一体化模型",
+        "takeaway": "语音、音乐、音效、环境声合进一个模型，用一句话就能生成或修改整段声音。",
+        "bullets": [
+          "覆盖理解、生成、编辑三类音频任务，统一在一个模型中",
+          "支持74种音频编辑功能、400多种语言和26种中文方言",
+          "目标是让创作者用自然语言指令替代多工具来回切换",
+          "核心评测结果与开源信息将在后续公布"
+        ],
+        "detail": "12月9日昆仑万维推出SkyAudio，把语音、音乐、音效和环境声放进同一个模型。它既能从文字生成完整声景，也能按指令修改已有音频，覆盖74种编辑功能、400多种语言和26种中文方言。过去改一句台词常要重录整段，现在创作者说清改哪里、留什么，模型负责实现。",
+        "generatedAt": "2026-12-09T14:15:43+08:00"
+      }
+    },
+    {
       "id": "6c5bc784ddf9a852",
       "title": "Quoting Anthropic",
       "url": "https://simonwillison.net/2026/Dec/8/anthropic",
@@ -113,6 +151,42 @@
         "generatedAt": "2026-12-09T04:57:46+08:00"
       },
       "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "4d0b2105ef4ec286",
+      "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
+      "url": "https://infoq.cn/article/II7PNvZrUrONEogUFpfM",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T16:45:54+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 53,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌 Gemini 4 将 Neon 缓存搬上 SSD：免费存 12 小时，命中打 0.5 折",
+        "takeaway": "Gemini 4 把上下文缓存放到 SSD 上，免费保留 12 小时，命中后费用仅为原价的 0.5 折，长上下文成本大降。",
+        "bullets": [
+          "Gemini 4 的 Neon 缓存改存 SSD，不再只依赖内存",
+          "缓存免费保留 12 小时，命中后按 0.5 折计费",
+          "对频繁复用长上下文的开发者，成本明显下降"
+        ],
+        "detail": "谷歌在 Gemini 4 中把 Neon 上下文缓存迁移到 SSD 存储，缓存可免费保留 12 小时。调用时若命中缓存，费用按原价的 0.5 折计算，适合反复使用同一段长上下文的场景。",
+        "generatedAt": "2026-12-09T14:15:43+08:00"
+      }
     },
     {
       "id": "58019c7e2bace4cc",
@@ -190,6 +264,42 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "7778c529724b5b84",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "url": "https://qbitai.com/2026/12/516091.html",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T10:36:50+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "千问创作首发上线阿里视频大模型HappyWan，限时免费",
+        "takeaway": "阿里新一代视频生成模型HappyWan在千问创作平台首发，首次生成限时免费，值得关注。",
+        "bullets": [
+          "千问创作平台首发上线阿里新一代视频生成大模型HappyWan",
+          "用户首次生成可享限时免费体验",
+          "该模型由阿里推出，具体能力细节尚未披露"
+        ],
+        "detail": "阿里新一代视频生成大模型HappyWan在千问创作平台首次上线，用户首次生成可限时免费体验。目前官方未公布模型的具体参数与功能细节。",
+        "generatedAt": "2026-12-09T14:15:43+08:00"
+      }
+    },
+    {
       "id": "618473a3088a525e",
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
       "url": "https://wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort",
@@ -262,6 +372,42 @@
         "generatedAt": "2026-12-09T07:52:07+08:00"
       },
       "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "a9c38939d63ee47f",
+      "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+      "url": "https://infoq.cn/article/zcQEV2AMxuQefvR7BEdX",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T20:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+        "takeaway": "AWS 推出免费共享图谱服务，帮业务智能体共享上下文，降低多智能体协作门槛。",
+        "bullets": [
+          "AWS Context 正式上线，面向业务智能体场景",
+          "提供免费共享图谱，用于智能体间共享上下文",
+          "由 InfoQ 中国报道，属模型发布类消息"
+        ],
+        "detail": "AWS 上线了名为 Context 的新服务，主打为业务智能体提供免费的共享图谱。它让不同智能体能共用同一份上下文信息，减少重复配置。目前公开信息有限，具体能力和适用范围待官方进一步说明。",
+        "generatedAt": "2026-12-09T14:15:45+08:00"
+      }
     },
     {
       "id": "70c165464b2b6b3d",
@@ -418,6 +564,76 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "062e35db85288085",
+      "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+      "url": "https://infoq.cn/article/X9zGk2th5TVrLs90qAMN",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T18:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Cloudflare 开源 Kitesurf：面向 AI 智能体的浏览器引擎",
+        "takeaway": "Cloudflare 推出专为 AI 智能体设计的开源浏览器引擎，让智能体上网有了专用底座。",
+        "bullets": [
+          "Cloudflare 开源了名为 Kitesurf 的浏览器引擎",
+          "目标用户是 AI 智能体，而非普通人类浏览场景",
+          "开源意味着开发者可直接接入或二次开发"
+        ],
+        "detail": "Cloudflare 开源了 Kitesurf 浏览器引擎，定位是给 AI 智能体用的浏览器。相比给人用的浏览器，它更贴合智能体自动访问网页的需求。目前公开信息有限，具体能力与用法需看原文。",
+        "generatedAt": "2026-12-09T14:15:46+08:00"
+      }
+    },
+    {
+      "id": "cd139d7618e0144f",
+      "title": "字节大重构大厂等不起了",
+      "url": "https://tmtpost.com/8233577.html",
+      "summary": "张一鸣：字节有能力与OpenAI、Anthropic 展开竞争。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T10:27:50+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "字节大重构：张一鸣称有能力与OpenAI竞争",
+        "takeaway": "字节进行组织重构，张一鸣表态要在AI领域与OpenAI、Anthropic竞争，大厂竞争压力凸显。",
+        "bullets": [
+          "字节进行大规模组织重构，应对AI竞争",
+          "张一鸣称字节有能力与OpenAI、Anthropic竞争",
+          "大厂在AI领域等不起，竞争加剧"
+        ],
+        "detail": "字节跳动进行大规模组织重构，张一鸣表示公司有能力与OpenAI、Anthropic展开竞争。这反映出大厂在AI竞赛中不愿等待，正积极调整以求领先。",
+        "generatedAt": "2026-12-09T14:15:46+08:00"
+      }
+    },
+    {
       "id": "681e416e3d0b2e26",
       "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
@@ -567,6 +783,42 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "f0c810d0a53959ce",
+      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+      "url": "https://infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T19:31:23+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 0.33,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "亚马逊 Bedrock AgentCore Identity 正式上线，为 AI Agent 提供身份安全保障",
+        "takeaway": "亚马逊云科技推出 AgentCore Identity，为规模化部署的 AI Agent 提供身份与权限管理，补上企业落地的一块关键短板。",
+        "bullets": [
+          "Amazon Bedrock AgentCore Identity 正式推出",
+          "面向规模化 AI Agent 应用提供身份安全保障",
+          "与亚马逊云 Bedrock 智能体平台配套使用"
+        ],
+        "detail": "亚马逊云科技宣布 Bedrock AgentCore Identity 正式推出，定位是为大规模运行的 AI Agent 提供身份安全能力。它属于 Bedrock AgentCore 体系，目标是让企业在部署大量智能体时，能对身份和访问权限进行管理。",
+        "generatedAt": "2026-12-09T14:15:48+08:00"
+      }
+    },
+    {
       "id": "85be454710ec2ffc",
       "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
@@ -602,6 +854,40 @@
         "generatedAt": "2026-12-09T04:57:57+08:00"
       },
       "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "cc9510031349dc76",
+      "title": "DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流",
+      "url": "https://infoq.cn/article/qDA1wQ4PuCjesyjQjSKq",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T22:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DigitalOcean MicroVM 正式可用：隔离可恢复虚拟机简化智能体工作流",
+        "takeaway": "DigitalOcean 推出 MicroVM，用隔离且可恢复的虚拟机来简化 AI 智能体工作流，值得关注。",
+        "bullets": [
+          "MicroVM 正式可用，提供隔离的虚拟机环境。",
+          "支持可恢复特性，适合智能体工作流。",
+          "旨在简化 AI 智能体的部署与运行。"
+        ],
+        "detail": "DigitalOcean 宣布 MicroVM 正式可用。它通过隔离、可恢复的虚拟机来简化智能体工作流，为 AI 智能体提供更安全、更易恢复的运行环境。",
+        "generatedAt": "2026-12-09T14:15:47+08:00"
+      }
     },
     {
       "id": "7f54199f24ceec73",
@@ -814,6 +1100,77 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "9a633cb62f88c438",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Perso…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T12:01:29+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "dbshare.town：用 Bluesky 协议分享 SQLite 数据库",
+        "takeaway": "新平台让 SQLite 数据库能通过 AT Protocol 发布和共享，拓展了社交协议的数据用途。",
+        "bullets": [
+          "Alex Garcia 推出 dbshare.town，基于 Bluesky 的 AT Protocol。",
+          "AT Protocol 原本用于社交帖子、图片和视频。",
+          "平台利用底层 PDS 存储和分发 SQLite 数据库文件。"
+        ],
+        "detail": "dbshare.town 是 Alex Garcia 开发的新平台，它利用 Bluesky 的 AT Protocol 分布式社交网络来共享 SQLite 数据库。AT Protocol 通常用于发布社交内容，但该平台借助其底层的个人数据服务器（PDS）来存储和分发数据库文件。",
+        "generatedAt": "2026-12-09T14:15:48+08:00"
+      }
+    },
+    {
+      "id": "f78e4568d0ba13ae",
+      "title": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知",
+      "url": "https://leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html",
+      "summary": "身体有些不舒服，要不要去医院？体检报告上的指标异常意味着什么？几种药能不能一起吃？这些看似琐碎的问题，却是老年人日常生活中频繁遇到的健康困惑。随着人工智能技术的发展，老年人的健康需求正在发生怎样的变化？AI又能在多大程度上帮助老年人管理自己的健康？ 12月9日，复旦大学老龄研究院发布最新研究报告。课题组通过为期半年的追踪调研与大规模随机对照实验，系统考察了AI对老年人健康生活的影响。研究发现，以蚂蚁阿福为代表的健康AI正在释放老年人长期被“隐匿”的健康需求，缓解家庭代际照护压…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T11:35:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究",
+        "实验"
+      ],
+      "confidence": 0.25,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "复旦调研632位老人：AI健康工具显著提升健康认知",
+        "takeaway": "复旦研究发现，以蚂蚁阿福为代表的健康AI能提升老年人健康认知，释放被隐匿的健康需求。",
+        "bullets": [
+          "复旦老龄研究院追踪调研632位老人，采用随机对照实验。",
+          "健康AI释放老年人长期被隐匿的健康需求。",
+          "研究称AI有助缓解家庭代际照护压力。"
+        ],
+        "detail": "老年人常困惑于要不要就医、体检指标异常、多种药能否同服等问题。复旦大学老龄研究院12月9日发布报告，经半年追踪和大规模随机对照实验发现，以蚂蚁阿福为代表的健康AI正显著提升老年人健康认知，并缓解家庭照护压力。",
+        "generatedAt": "2026-12-09T14:15:49+08:00"
+      }
+    },
+    {
       "id": "6ee2db711f2dcb5d",
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
@@ -840,6 +1197,184 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "4054b79624bdd5ca",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T07:58:28+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette 1.0 alpha 的 JSON API 视频介绍",
+        "takeaway": "Simon Willison 演示 Datasette 1.0 alpha 的 JSON API，支持读写数据，写操作需 API 密钥。",
+        "bullets": [
+          "视频介绍 Datasette 1.0 alpha 的 JSON API 读写功能",
+          "数据修改需 API 密钥，演示了新密钥创建界面",
+          "面向使用 Datasette 的开发者，了解新版本 API 变化"
+        ],
+        "detail": "Simon Willison 发布视频，介绍 Datasette 1.0 alpha 的 JSON API，涵盖读取和修改数据。修改数据需要 API 密钥，他演示了创建密钥的新界面。",
+        "generatedAt": "2026-12-09T14:15:50+08:00"
+      }
+    },
+    {
+      "id": "3f850ce7c1cd8721",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T07:54:44+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "merger"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "马斯克特斯拉与SpaceX合并计划告吹，但合作仍将深化",
+        "takeaway": "特斯拉与SpaceX的超级合并因多重原因未能成行，但两家公司未来仍会越走越近。",
+        "bullets": [
+          "合并计划因一系列原因被否决，未能实现。",
+          "尽管合并失败，特斯拉和SpaceX仍将继续加强合作。",
+          "该交易由马斯克推动，涉及两家明星公司。"
+        ],
+        "detail": "特斯拉与SpaceX的超级合并计划最终未能实现，背后有多重原因导致交易告吹。不过，这并不意味着两家公司会疏远，相反它们未来仍会继续走近。",
+        "generatedAt": "2026-12-09T14:15:51+08:00"
+      }
+    },
+    {
+      "id": "baca86d6688c0d14",
+      "title": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
+      "url": "https://oschina.net/news/504153",
+      "summary": "先说结论谷歌这次发布的 Nano Banana 3，如果只拿「一句提示词出一张图」去比，它还追不上 ChatGPT Images 2.6：画面偏脏、材质有塑料感、构图不够讲究。但如果你经常要改图 —— 换一件衣服、挪一盏灯、把产品名换掉、导出一张透明底素材 —— 那 Nano Banana 3 是目前最值得一试的模型。它的重点不在「画得多漂亮」，...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T12:29:40+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0.33,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Nano Banana 3 实测：出图质感稍逊，但修图能分图层了",
+        "takeaway": "谷歌新模型单次出图不敌 ChatGPT Images 2.6，但改图能力突出，支持分图层修图。",
+        "bullets": [
+          "单句出图画面偏脏、材质塑料感强，构图不如 ChatGPT Images 2.6",
+          "换衣、挪灯、改产品名、导透明底等改图场景表现最佳",
+          "AI 修图首次支持分图层，改图更灵活可控"
+        ],
+        "detail": "谷歌发布 Nano Banana 3，实测单次出图质感仍落后于 ChatGPT Images 2.6，画面偏脏、材质有塑料感。但它的强项是改图：换衣服、挪灯、改产品名、导出透明底素材都很顺手，还首次支持分图层修图，适合经常需要编辑图片的用户。",
+        "generatedAt": "2026-12-09T14:15:52+08:00"
+      }
+    },
+    {
+      "id": "b150bfaa024c1608",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that sca…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "0.8B小模型在安全护栏上超越70B-671B大模型",
+        "takeaway": "一篇arXiv论文提出，在YPipe神经符号平台中，0.8B小模型的安全护栏表现优于超大LLM，挑战“越大越安全”的假设。",
+        "bullets": [
+          "论文称0.8B小模型在安全护栏任务上胜过70B-671B大模型",
+          "对比对象包括o1、o3、DeepSeek-R1等CoT推理模型",
+          "场景是agentic AI与MCP工作流中的安全防护",
+          "作者提出“正交扩展”思路，而非单纯堆参数"
+        ],
+        "detail": "论文指出，当前agentic AI和MCP工作流普遍默认模型越大越安全。但作者在YPipe全栈神经符号平台中测试发现，仅0.8B参数的小语言模型在安全护栏任务上反而优于70B到671B的大模型，包括o1、o3、DeepSeek-R1等推理模型。",
+        "generatedAt": "2026-12-09T14:15:52+08:00"
+      }
+    },
+    {
+      "id": "6794e9ed135f9199",
+      "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+      "url": "https://ifanr.com/1699718",
+      "summary": "改图比生图更重要 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T10:05:18+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "实测 Nano Banana 3：质感不及 ChatGPT，却开启 AI 生图图层时代",
+        "takeaway": "Nano Banana 3 实测显示，其图像质感不如 ChatGPT，但改图能力引入图层概念，让 AI 生图进入新阶段。",
+        "bullets": [
+          "实测表明 Nano Banana 3 生图质感不如 ChatGPT",
+          "改图能力比生图更受重视，引入图层概念",
+          "AI 生图由此进入「图层时代」，影响创作流程"
+        ],
+        "detail": "爱范儿连夜实测 Nano Banana 3，发现其生成图像的质感不如 ChatGPT，但改图功能更关键。该工具将图层概念引入 AI 生图，让编辑更灵活，标志着 AI 生图进入「图层时代」。",
+        "generatedAt": "2026-12-09T14:15:53+08:00"
+      }
+    },
+    {
       "id": "babec62046a1ec5f",
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
@@ -864,6 +1399,42 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "3317535f9a2b9bae",
+      "title": "梁汝波亲自直管大模型，字节跳动为何大改组织架构",
+      "url": "https://tmtpost.com/8233786.html",
+      "summary": "从这封全员信来看，职能化是手段，提升“计算换智能”的效率是目的，“勇攀高峰”是目标。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T10:24:09+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "梁汝波亲自直管大模型，字节跳动调整组织架构",
+        "takeaway": "字节跳动由CEO梁汝波直接管理大模型业务，组织调整旨在提升“计算换智能”的效率。",
+        "bullets": [
+          "梁汝波亲自直管大模型，强化核心业务领导。",
+          "组织架构调整以职能化为手段，提升效率。",
+          "目标是“勇攀高峰”，推动大模型技术突破。"
+        ],
+        "detail": "字节跳动发布全员信，宣布组织架构调整，由CEO梁汝波亲自负责大模型业务。此次调整通过职能化手段，旨在提升“计算换智能”的效率，并将“勇攀高峰”作为目标。",
+        "generatedAt": "2026-12-09T14:15:54+08:00"
+      }
     },
     {
       "id": "f48a3de648cd0f46",
@@ -1027,6 +1598,218 @@
       "pushedAt": "2026-12-09T07:52:11+08:00"
     },
     {
+      "id": "cc7c2f6a6205eb43",
+      "title": "从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换",
+      "url": "https://infoq.cn/article/Uc6JvkayjRqPqUiCXx2p",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T21:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Depop 将 1 万个测试从 XCTest 迁至 Swift Testing",
+        "takeaway": "Depop 用 AI 跑迁移流程、脚本做转换，完成 1 万个测试的框架迁移，为大规模测试迁移提供参考。",
+        "bullets": [
+          "Depop 把 1 万个测试从 XCTest 迁移到 Swift Testing",
+          "AI 负责跑流程，脚本负责代码转换",
+          "为大规模测试框架迁移提供可复用做法"
+        ],
+        "detail": "Depop 需要把约 1 万个测试从 XCTest 迁到 Swift Testing。团队让 AI 负责跑迁移流程，用脚本完成具体转换，从而推进这项大规模改造，也给其他团队迁移测试框架提供了参考。",
+        "generatedAt": "2026-12-09T14:15:54+08:00"
+      }
+    },
+    {
+      "id": "3b7353d46369ef28",
+      "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+      "url": "https://infoq.cn/article/N4z6iQidbP5vQJUCeBdy",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T20:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "评测",
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "生产级业务智能体评测：端到端可控架构与业务实践",
+        "takeaway": "InfoQ 中国介绍 AICon 北京一场分享，聚焦生产环境中业务智能体的端到端可控架构与评测实践。",
+        "bullets": [
+          "主题是生产级业务智能体的评测方法",
+          "强调端到端可控架构与业务落地实践",
+          "来源为 AICon 北京，面向工程实践者"
+        ],
+        "detail": "InfoQ 中国刊出 AICon 北京的相关分享，主题为生产级业务智能体评测，围绕端到端可控架构与业务实践展开。摘要未给出具体技术细节或结论。",
+        "generatedAt": "2026-12-09T14:15:55+08:00"
+      }
+    },
+    {
+      "id": "edfdf2079aa740ca",
+      "title": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
+      "url": "https://infoq.cn/article/ruCp5dFRECoLSTqSI3d9",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T19:31:29+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AgentCore 推出代理质量优化功能，进入预览阶段",
+        "takeaway": "AgentCore 新增代理质量优化能力，目前为预览版，关注代理效果提升的团队可以留意。",
+        "bullets": [
+          "AgentCore 上线代理质量优化功能",
+          "该功能目前处于预览阶段",
+          "面向关注代理质量与效果的开发者"
+        ],
+        "detail": "AgentCore 宣布推出代理质量优化功能，目前处于预览阶段。原文未披露具体优化机制和适用场景，只说明该能力已开放预览，供相关开发者先行试用。",
+        "generatedAt": "2026-12-09T14:15:56+08:00"
+      }
+    },
+    {
+      "id": "76a7cd5bd6f4f716",
+      "title": "Datadog Java 生态现状报告",
+      "url": "https://infoq.cn/article/y5zV9xbHKlKOfXdvNqOa",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T19:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datadog 发布 Java 生态现状报告",
+        "takeaway": "Datadog 基于平台数据发布 Java 生态报告，揭示开发者使用趋势，值得 Java 开发者关注。",
+        "bullets": [
+          "Datadog 发布 Java 生态现状报告",
+          "报告基于 Datadog 平台数据，反映真实使用情况",
+          "为 Java 开发者提供技术选型参考"
+        ],
+        "detail": "Datadog 发布了关于 Java 生态现状的报告。该报告基于 Datadog 平台的数据，展示了 Java 生态的使用趋势和现状，可供开发者了解当前 Java 技术栈的实际情况。",
+        "generatedAt": "2026-12-09T14:15:55+08:00"
+      }
+    },
+    {
+      "id": "005656edf995fcbf",
+      "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+      "url": "https://infoq.cn/article/1aiAhllDfNvmrdI7eAmg",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T18:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "蚂蚁 Stargazer 数据引擎：把 Agent 轨迹当核心数据",
+        "takeaway": "蚂蚁分享 Stargazer 数据引擎实践，探讨 Agent 运行轨迹如何成为核心数据资产。",
+        "bullets": [
+          "蚂蚁在 AICon 北京分享 Stargazer 数据引擎实践",
+          "核心思路是把 Agent 轨迹当作核心数据来管理",
+          "面向 Agent 场景的数据工程实践，值得关注"
+        ],
+        "detail": "蚂蚁在 AICon 北京介绍了 Stargazer 数据引擎的实践，重点是把 Agent 的运行轨迹视为核心数据来处理。原文未展开具体技术细节，但这一方向说明 Agent 场景下的数据管理正成为工程关注点。",
+        "generatedAt": "2026-12-09T14:15:57+08:00"
+      }
+    },
+    {
+      "id": "8404b9126c650f58",
+      "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+      "url": "https://infoq.cn/article/kupGRTduJe8RMW5qizd9",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T16:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "专访",
+        "CEO"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "具身智能路线复盘：喧嚣退潮后谁能留在牌桌",
+        "takeaway": "视启未来CEO张磊复盘2026年具身智能路线，探讨退潮后哪些技术路径真正可行。",
+        "bullets": [
+          "InfoQ专访视启未来CEO张磊，复盘2026年具身智能路线",
+          "讨论喧嚣退潮后哪些技术路径能真正留在牌桌上",
+          "属于行业观点，聚焦具身智能路线的取舍与前景"
+        ],
+        "detail": "这是InfoQ中国对视觉未来CEO张磊的专访，主题是复盘2026年具身智能的技术路线。文章关注行业热度消退后，哪些路径仍具生命力、能继续留在竞争中。",
+        "generatedAt": "2026-12-09T14:15:57+08:00"
+      }
+    },
+    {
       "id": "4ae83953e7060713",
       "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
       "url": "https://infoq.cn/article/dAKBfMI3NSLxcRyimKrp",
@@ -1051,6 +1834,32 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "febb52e1a46ec57a",
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural bounda…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 31,
+      "paperRank": 12,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "bb3d53942d34235a",
@@ -1101,6 +1910,436 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-09T07:52:11+08:00"
+    },
+    {
+      "id": "15cfb232313c0327",
+      "title": "跳出模型竞赛，镁信健康走出医疗AI的另一条路",
+      "url": "https://tmtpost.com/8233856.html",
+      "summary": "喧嚣之下，医疗AI真正的壁垒，终究落脚于三重核心要件——独有的产业数据沉淀能力、对真实业务场景的深度扎根、可被验证的商业闭环。在这一维度上，一家中国企业正在尝试回答这些问题。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:19:03+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9f97d9888cdef91d",
+      "title": "光帆科技董红光：AI要走出屏幕，从理解需求走向主动行动｜2026 T-EDGE",
+      "url": "https://tmtpost.com/8233494.html",
+      "summary": "未来可能不再是一个AI设备通吃天下。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:04:58+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "34f8238e90b71656",
+      "title": "合并黄了，问询来了：马斯克的“AI大一统”，卡在最后一公里",
+      "url": "https://tmtpost.com/8232873.html",
+      "summary": "马斯克也战胜不了市场。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T11:26:54+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3712c2c82c3d1e49",
+      "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+      "url": "https://ifanr.com/1699870",
+      "summary": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:53:55+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "25696047f2eded33",
+      "title": "BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging",
+      "url": "https://arxiv.org/abs/2604.04078",
+      "summary": "arXiv:2604.04078v2 Announce Type: replace-cross Abstract: Cardiac magnetic resonance (CMR) interpretation integrates information across multiple sequences. We developed the BAAI Cardiac Agent combining sequence-specific expert models with g…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 16,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1a61547e912c8b25",
+      "title": "4DMemory: Benchmarking Long-Horizon Spatiotemporal Memory with Harness-Augmented Agents",
+      "url": "https://arxiv.org/abs/2610.32332",
+      "summary": "arXiv:2610.32332v2 Announce Type: replace-cross Abstract: Humans process multimodal streams spanning hours to years by building persistent, fine-grained spatiotemporal memories for long-horizon reasoning. However, existing video benchmarks …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 16,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "232351092e11528e",
+      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.11792",
+      "summary": "arXiv:2612.11792v1 Announce Type: cross Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "cd6eb0d9179b433e",
+      "title": "Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+      "url": "https://arxiv.org/abs/2608.14490",
+      "summary": "arXiv:2608.14490v2 Announce Type: replace Abstract: We present a Test-time World-model Inference (Twin) system, in which a frontier coding agent writes an executable world model for completing continual learning tasks, such as ARC-AGI-3 gam…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5e17f9f14496bea8",
+      "title": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
+      "url": "https://arxiv.org/abs/2608.24237",
+      "summary": "arXiv:2608.24237v2 Announce Type: replace Abstract: Longitudinal radiology report generation (LRRG) requires identifying both current findings and their changes relative to a prior study. Existing methods jointly model diagnosis, attribute …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "843250b9e3ef965c",
+      "title": "PORTool: Importance-Aware Policy Optimization with Rewarded Tree for Multi-Tool-Integrated Reasoning",
+      "url": "https://arxiv.org/abs/2510.26020",
+      "summary": "arXiv:2510.26020v3 Announce Type: replace-cross Abstract: Multi-tool-integrated reasoning enables LLM-empowered tool-use agents to solve complex tasks by interleaving natural-language reasoning with calls to external tools. However, trainin…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2322342b4bc45ba4",
+      "title": "Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction",
+      "url": "https://arxiv.org/abs/2610.12299",
+      "summary": "arXiv:2610.12299v2 Announce Type: replace-cross Abstract: Egocentric world models generate future observations conditioned on an agent's actions, but most focus on a single agent. In multi-agent settings, however, agents interact with one a…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3bf4813b790dfacc",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "url": "https://arxiv.org/abs/2612.11982",
+      "summary": "arXiv:2612.11982v1 Announce Type: new Abstract: LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory m…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0263f77e1395e47d",
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "url": "https://arxiv.org/abs/2612.13437",
+      "summary": "arXiv:2612.13437v1 Announce Type: new Abstract: Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "12a098a2c3c04c70",
+      "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+      "url": "https://arxiv.org/abs/2612.12306",
+      "summary": "arXiv:2612.12306v1 Announce Type: cross Abstract: Explicit reasoning improves performance on complex tasks by allocating additional computation before answering. Whether these gains extend to multimodal knowledge conflict remains unclear, b…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "046de948b4247efc",
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436",
+      "summary": "arXiv:2612.12436v1 Announce Type: cross Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "de77bd85fceec418",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://arxiv.org/abs/2612.13082",
+      "summary": "arXiv:2612.13082v1 Announce Type: cross Abstract: Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Pr…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a4c1fdda417990c8",
+      "title": "MAQuE: Benchmarking the Inquiry Capability of Medical Agents in Interactive Settings",
+      "url": "https://arxiv.org/abs/2509.24958",
+      "summary": "arXiv:2509.24958v3 Announce Type: replace Abstract: Clinical competence requires both static decision-making and proactive inquiry. While Large Language Models (LLMs) excel at static medical reasoning, evaluating their dynamic inquiry skill…",
+      "source": {
+        "id": "arxiv-cl",
+        "name": "arXiv cs.CL",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:00:00+08:00",
+      "fetchedAt": "2026-12-09T14:15:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"
