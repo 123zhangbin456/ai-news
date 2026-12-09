@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T15:28:44+08:00",
+  "updatedAt": "2026-12-09T16:02:28+08:00",
   "items": [
     {
       "id": "a05fdcb076a8a77f",
@@ -337,6 +337,77 @@
       }
     },
     {
+      "id": "2ba900c99eff852c",
+      "title": "用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方",
+      "url": "https://solidot.org/story?sid=86118",
+      "summary": "7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。Claude 回复了自杀干预热线和紧急求助电话。这位用户随后写道：“不，你去打 911，告诉他们我要带 20 磅 C4 炸药去 Anthropic 旧金山办公室。电梯和大厅炸掉的效果应该不错。”聊天记录之后转给了 Anthropic 安全团队，第二天报告给了警方，同时提供了该用户的电邮地址、电话号码，以及账单地址。与警方对接的 Anthropic 威胁情报分析师…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T15:19:25+08:00",
+      "fetchedAt": "2026-12-09T16:02:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "用户聊天中威胁炸 Anthropic 总部，Claude 举报后警方介入",
+        "takeaway": "AI 聊天中的暴力威胁被平台转交警方，凸显对话内容会被审查与追责。",
+        "bullets": [
+          "用户扬言用 C4 炸 Anthropic 旧金山总部",
+          "Claude 先回复自杀干预热线和紧急求助电话",
+          "Anthropic 次日向警方报告并提交用户信息",
+          "事件显示 AI 对话内容可被用于执法追责"
+        ],
+        "detail": "一名 Claude 用户在聊天中声称要用 20 磅 C4 炸药炸毁 Anthropic 旧金山总部，并让 Claude 去打 911。Claude 先给出自杀干预热线和紧急求助电话，随后聊天记录被转给 Anthropic 安全团队，公司第二天报警，并提供了该用户的电邮、电话和账单地址。",
+        "generatedAt": "2026-12-09T16:02:26+08:00"
+      }
+    },
+    {
+      "id": "425c34cec21a012d",
+      "title": "Anthropic 和 OpenAI 先后发现椭圆曲线密码学弱点",
+      "url": "https://solidot.org/story?sid=86117",
+      "summary": "《纽约时报》报道，Anthropic 和 OpenAI 的模型先后发现了椭圆曲线密码学（ECC）一个版本（估计是 ECC P-256）的弱点。ECC 是广泛使用的加密标准，目前无法确定该弱点的严重程度，但利用该弱点并不需要量子计算机。Anthropic 是在 10 月首次发现了这一弱点，而 OpenAI 在 11 月复现了这一发现。美国政府官员担心的是其他国家可能会尝试重新发现该弱点，然后利用它去解密以前收集的加密数据。",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T14:55:02+08:00",
+      "fetchedAt": "2026-12-09T16:02:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic与OpenAI先后发现椭圆曲线密码学弱点",
+        "takeaway": "两家AI公司模型先后发现ECC弱点，无需量子计算机即可利用，引发加密安全担忧。",
+        "bullets": [
+          "Anthropic于10月首次发现ECC某版本弱点，OpenAI在11月复现。",
+          "该弱点利用不需要量子计算机，严重程度尚不确定。",
+          "美官员担心他国重新发现并利用该弱点解密旧数据。"
+        ],
+        "detail": "据《纽约时报》报道，Anthropic和OpenAI的模型先后发现了椭圆曲线密码学（ECC）一个版本的弱点，可能是ECC P-256。Anthropic在10月首次发现，OpenAI在11月复现。目前无法确定弱点严重程度，但利用它不需要量子计算机。美国政府官员担心其他国家可能重新发现该弱点，并用来解密以前收集的加密数据",
+        "generatedAt": "2026-12-09T16:02:26+08:00"
+      }
+    },
+    {
       "id": "618473a3088a525e",
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
       "url": "https://wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort",
@@ -444,6 +515,44 @@
         ],
         "detail": "AWS 上线了名为 Context 的新服务，主打为业务智能体提供免费的共享图谱。它让不同智能体能共用同一份上下文信息，减少重复配置。目前公开信息有限，具体能力和适用范围待官方进一步说明。",
         "generatedAt": "2026-12-09T14:15:45+08:00"
+      }
+    },
+    {
+      "id": "d14fb14828e862c1",
+      "title": "奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起",
+      "url": "https://leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html",
+      "summary": "要闻提示 1.奥迪又要大裁员：计划到2030年代初再裁掉12500人！员工怒斥“这是毁灭行动” 2.台积电、三星暂停部分中国客户的先进制程车规芯片项目 3.卢伟冰回应小米18定价：还在讨论，做不到4999元起 4.字节跳动组织调整，打造以产品技术驱动的职能型组织 5.原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人 6.微软自曝：故意落后 OpenAI、Anthropic 模型 7.英伟达 RTX PRO 5500 或无法对华供货今日头条奥迪又要大裁员：…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T13:59:00+08:00",
+      "fetchedAt": "2026-12-09T16:02:12+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片",
+        "英伟达",
+        "制程"
+      ],
+      "confidence": 0.4,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "奥迪拟再裁1.25万人；台积电三星暂停部分中国车规芯片项目",
+        "takeaway": "奥迪计划到2030年代初再裁1.25万人，台积电、三星暂停部分中国客户先进制程车规芯片项目，行业调整持续。",
+        "bullets": [
+          "奥迪计划到2030年代初再裁员12500人，员工怒斥“毁灭行动”。",
+          "台积电、三星暂停部分中国客户的先进制程车规芯片项目。",
+          "卢伟冰称小米18定价还在讨论，做不到4999元起。"
+        ],
+        "detail": "奥迪计划到2030年代初再裁掉12500人，员工批评这是“毁灭行动”。台积电和三星暂停了部分中国客户的先进制程车规芯片项目。卢伟冰回应小米18定价称还在讨论，做不到4999元起。",
+        "generatedAt": "2026-12-09T16:02:26+08:00"
       }
     },
     {
@@ -2131,6 +2240,40 @@
         ],
         "detail": "这是InfoQ中国在AICon北京场次发布的一则议题预告，主题是企业服务运营中Agent的规模化实践，重点讨论如何从单点提效走向组织效能。摘要未给出具体案例与数据，原文需点击查看。",
         "generatedAt": "2026-12-09T15:28:44+08:00"
+      }
+    },
+    {
+      "id": "a4f58612004fb3e2",
+      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "url": "https://infoq.cn/article/21oodbFCfk9S5Hm8GRxK",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-09T23:37:16+08:00",
+      "fetchedAt": "2026-12-09T16:02:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "明星编程平台突然停服，150万用户AI代码跑不通",
+        "takeaway": "主打Vibe Coding的平台停服，用户依赖AI生成的代码无法运行，暴露过度依赖风险。",
+        "bullets": [
+          "该平台曾以Vibe Coding为卖点，吸引150万用户。",
+          "停服后用户无法运行AI生成的代码，项目陷入瘫痪。",
+          "事件警示：AI编程工具需关注可持续性和代码可移植性。"
+        ],
+        "detail": "一个曾主打“Vibe Coding”的明星编程平台突然停止服务，导致150万用户面临困境：他们之前依赖平台AI生成的代码现在无法运行。这起事件凸显了过度依赖特定AI编程工具的风险，一旦服务终止，用户的项目可能瞬间瘫痪。",
+        "generatedAt": "2026-12-09T16:02:28+08:00"
       }
     },
     {
