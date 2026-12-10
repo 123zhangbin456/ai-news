@@ -78,9 +78,9 @@
     "lastOkDay": "2026-12-10"
   },
   "leiphone": {
-    "failDays": 1,
-    "lastFailDay": "2026-12-10",
-    "lastError": "请求超时",
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
     "lastOkDay": "2026-12-10"
   },
   "tmtpost": {
@@ -96,9 +96,9 @@
     "lastOkDay": "2026-12-10"
   },
   "oschina": {
-    "failDays": 1,
-    "lastFailDay": "2026-12-10",
-    "lastError": "网络请求失败",
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
     "lastOkDay": "2026-12-10"
   },
   "solidot": {
@@ -108,9 +108,9 @@
     "lastOkDay": "2026-12-10"
   },
   "hackernews": {
-    "failDays": 1,
-    "lastFailDay": "2026-12-10",
-    "lastError": "网络请求失败",
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
     "lastOkDay": "2026-12-10"
   },
   "localllama": {
@@ -122,7 +122,7 @@
   "arxiv-ai": {
     "failDays": 1,
     "lastFailDay": "2026-12-10",
-    "lastError": "请求超时",
+    "lastError": "HTTP 403",
     "lastOkDay": "2026-12-10"
   },
   "arxiv-cl": {

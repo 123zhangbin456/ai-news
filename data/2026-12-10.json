@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T18:02:45+08:00",
+  "updatedAt": "2026-12-10T18:34:31+08:00",
   "items": [
     {
       "id": "df1e6e27078aec5b",
@@ -443,6 +443,42 @@
       "pushedAt": "2026-12-10T07:33:49+08:00"
     },
     {
+      "id": "3506db21aad888b1",
+      "title": "OpenRoute 年度报告发布：Token 使用量暴涨至 3130 万亿、中国大模型领跑开源",
+      "url": "https://oschina.net/news/504194/openrouter-ai-state-of-ai-2026",
+      "summary": "OpenRouter 近日发布的《State of AI 2026》报告把这一年的数据摊开了：3.13 quadrillion 个 token（约 3130 万亿），2090 亿次请求，时间跨度从 2025 年 12 月到 2026 年 11 月。报告的第一句话就很引发共鸣： 「有些年代里什么都没发生，有些星期里发生了好几个年代」，这话虽然很老套。但过去这一年，全是这种星期。...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:52:46+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.4,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenRouter 年度报告：Token 用量达 3130 万亿，中国大模型领跑开源",
+        "takeaway": "OpenRouter 2026 年度报告显示 AI 调用量爆发式增长，中国开源模型表现突出。",
+        "bullets": [
+          "全年处理约 3130 万亿 token、2090 亿次请求",
+          "统计周期为 2025 年 12 月至 2026 年 11 月",
+          "报告称中国大模型在开源阵营中领跑"
+        ],
+        "detail": "OpenRouter 发布《State of AI 2026》报告，统计一年内处理约 3130 万亿个 token、2090 亿次请求。报告用「有些星期里发生了好几个年代」形容这一年的变化节奏，并指出中国大模型在开源领域处于领先位置。",
+        "generatedAt": "2026-12-10T18:34:27+08:00"
+      }
+    },
+    {
       "id": "ce505b07286798c6",
       "title": "Nori launches an AI agent to help families manage their everyday lives",
       "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
@@ -513,6 +549,42 @@
         ],
         "detail": "作者在引用 Claude 模型 4 时提到，如果评分者能访问其推理内容，就会知道它在想什么；而任何关于评分者会如何回应的推理，只有在无人可见时才成立。因此作者认为评分者不应看到这些推理，并决定换用其他模型。",
         "generatedAt": "2026-12-10T18:02:36+08:00"
+      }
+    },
+    {
+      "id": "0039766b367f30b3",
+      "title": "向 ChatGPT 提问一次耗费多少水和电？OpenAI 把两笔账算了一遍",
+      "url": "https://oschina.net/news/504198/how-much-water-and-electricity-does-ai-use",
+      "summary": "关于 AI 有多耗水耗电，这几年流传的说法从「一封一百字的邮件相当于一瓶水」到「一次典型提问只耗五滴水」，差了三个数量级。OpenAI 12 月 9 日发了一份报告，想把这个问题的口径说清楚。他们的解释很朴素：不同研究测的根本不是同一件事。有的只算数据中心自身消耗的直接用水用电，有的把发电时消耗的水也算进去，再加...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T17:13:04+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "数据中心"
+      ],
+      "confidence": 0.5,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 算清 ChatGPT 一次提问的水电账",
+        "takeaway": "OpenAI 回应 AI 耗水耗电争议，指出不同研究口径差异导致数字相差三个数量级。",
+        "bullets": [
+          "OpenAI 12 月 9 日发布报告，解释 ChatGPT 单次提问的水电消耗。",
+          "争议源于统计口径不同：有的只算数据中心直接消耗，有的计入发电用水。",
+          "此前流传说法从「一封邮件一瓶水」到「一次提问五滴水」，相差悬殊。"
+        ],
+        "detail": "关于 AI 耗水耗电，坊间说法从「一封百字邮件耗一瓶水」到「一次提问只耗五滴水」，相差三个数量级。OpenAI 12 月 9 日发报告解释：不同研究测的根本不是同一件事，有的只算数据中心直接消耗，有的把发电用水也算进去。",
+        "generatedAt": "2026-12-10T18:34:28+08:00"
       }
     },
     {
@@ -891,6 +963,42 @@
         ],
         "detail": "Yelp 在 EKS 上云迁移中让 Claude 写了 800 行脚本，提升了效率，但备份系统却中断了 48 小时。复盘指出，AI 辅助编码虽快，备份等关键环节的隐藏风险仍需人工把关。",
         "generatedAt": "2026-12-10T18:02:35+08:00"
+      }
+    },
+    {
+      "id": "3254722074cc9db8",
+      "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+      "url": "https://leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
+      "summary": "具身智能可以更加直接地受益于通用大语言模型的进步。作者丨张岂萍编辑丨张驰第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文” ，即可报名参会。 AI Agent 正在全面入侵机器人。 GPT-6 Astra 登顶 RoboDojo 榜单后，具身智能行业一度陷入讨论：前沿大模型能操作机器人，还需要专门为机器人训练大…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:37:00+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "榜单"
+      ],
+      "confidence": 0.33,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI Agent 接管机器人研发，具身智能迎来 Scaling Law？",
+        "takeaway": "讨论通用大模型能否直接驱动机器人研发，让具身智能借力大模型 scaling 红利。",
+        "bullets": [
+          "GPT-6 Astra 登顶 RoboDojo 榜单，引发行业讨论。",
+          "核心争议：前沿大模型能操作机器人，是否还需专门训练。",
+          "观点认为具身智能可更直接受益于通用大语言模型进步。"
+        ],
+        "detail": "文章探讨 AI Agent 全面进入机器人领域的趋势。GPT-6 Astra 在 RoboDojo 榜单登顶后，业界争论前沿大模型已能操作机器人，是否还需要为机器人专门训练模型。作者认为，具身智能可以更直接地受益于通用大语言模型的进步。",
+        "generatedAt": "2026-12-10T18:34:28+08:00"
       }
     },
     {
@@ -1284,6 +1392,42 @@
       "pushedAt": "2026-12-10T07:33:49+08:00"
     },
     {
+      "id": "dd29f2fd9ef92e22",
+      "title": "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目",
+      "url": "https://leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html",
+      "summary": "随着AI加速走向产业一线，蚂蚁数科的AI生态圈也在持续扩容。记者今日在第二届蚂蚁数科生态伙伴大会上获悉，自“星澜计划”发布一年来，已有超过100家合作伙伴加入蚂蚁数科AI生态，联合落地近1000个AI项目，覆盖银行、保险、电力、汽车、零售、新能源等38个行业。如何让AI真正走进核心业务场景、持续创造结果，已成为产业AI智能化升级的核心命题。蚂蚁数科结合实践给出的解法是——智能体超级工厂。据了解，蚂蚁数科智能体超级工厂是一套支持企业规模化生产和管理智能体的基础设施（Agent …",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:11:00+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "蚂蚁数科AI生态扩容：超100家伙伴落地近千个项目",
+        "takeaway": "蚂蚁数科“星澜计划”一年吸引超100家伙伴，落地近1000个AI项目，覆盖38个行业。",
+        "bullets": [
+          "超100家合作伙伴加入蚂蚁数科AI生态",
+          "联合落地近1000个AI项目，覆盖38个行业",
+          "推出“智能体超级工厂”支持企业规模化生产智能体"
+        ],
+        "detail": "蚂蚁数科在第二届生态伙伴大会上披露，“星澜计划”发布一年来，已有超100家合作伙伴加入其AI生态，联合落地近1000个AI项目，覆盖银行、保险、电力、汽车、零售、新能源等38个行业。蚂蚁数科以“智能体超级工厂”作为解法，这是一套支持企业规模化生产和管理智能体的基础设施。",
+        "generatedAt": "2026-12-10T18:34:29+08:00"
+      }
+    },
+    {
       "id": "ea9365aaf40a5383",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -1367,6 +1511,43 @@
         ],
         "detail": "Python 软件基金会 2026 年度筹款页面现已上线，并新增了一个自制蛇形象的工具。Simon Willison 用它把自己做成了卡拉OK蛇，并称赞 Cristián Maureira-Fredes 等人的工作。",
         "generatedAt": "2026-12-10T18:02:39+08:00"
+      }
+    },
+    {
+      "id": "8dfc212a5c30b392",
+      "title": "千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作",
+      "url": "https://leiphone.com/category/industrynews/FJy1pGOFXEd9UMku.html",
+      "summary": "12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械，并通过千问的人群分层与记忆机制，实现针对性的药品推荐和购买体验。",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T10:14:00+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "接入"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "千问联手阿里健康，对话中就能买药",
+        "takeaway": "千问接入阿里健康供应链，用户可在对话中购药，AI健康场景落地加速。",
+        "bullets": [
+          "阿里健康自营供应链和履约能力率先接入千问",
+          "用户可在对话中选购药品、保健品和医疗器械",
+          "借助人群分层与记忆机制实现针对性推荐",
+          "双方还将在AI健康管家、健康设备生态上合作"
+        ],
+        "detail": "12月10日，千问宣布与阿里健康达成战略合作，重点在医药供给、AI健康管家和健康设备生态上协同。阿里健康自营供应链和履约能力将率先接入千问，用户通过对话就能买阿里健康大药房的药品、保健品和医疗器械，并借助人群分层与记忆机制获得针对性推荐。",
+        "generatedAt": "2026-12-10T18:34:29+08:00"
       }
     },
     {
@@ -1743,6 +1924,83 @@
       }
     },
     {
+      "id": "d81b7569f836fd82",
+      "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD",
+      "url": "https://leiphone.com/category/academic/k67KjZsDQZaziPCE.html",
+      "summary": "聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施。作者丨张岂萍编辑丨张驰第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文” ，即可报名参会。美国德克萨斯大学奥斯汀分校计算机科学系近日公布，Thinking Machines Lab 推理团队成员 Yuhan Li…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:42:00+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文"
+      ],
+      "confidence": 0.25,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "ACM EuroSys 最佳论文作者 Yuhan Liu 将加入 UT Austin 并招 PhD",
+        "takeaway": "大模型推理系统研究者 Yuhan Liu 将入职 UT Austin，方向聚焦 KV Cache 优化，并开放博士招生。",
+        "bullets": [
+          "Yuhan Liu 是 ACM EuroSys 最佳论文作者之一。",
+          "其研究围绕 KV Cache 的压缩、复用与跨模型共享。",
+          "他将加入 UT Austin 计算机科学系并招收 PhD。"
+        ],
+        "detail": "UT Austin 计算机科学系公布，Thinking Machines Lab 推理团队的 Yuhan Liu 将加入该系。他的研究聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施，目前正在招收博士生。",
+        "generatedAt": "2026-12-10T18:34:29+08:00"
+      }
+    },
+    {
+      "id": "213224fb2f5fb22d",
+      "title": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
+      "url": "https://oschina.net/news/504197",
+      "summary": "Looped Transformer 不算新概念，但过去几年的受控实验，最多做到几十亿参数，而且大多是重新从零训练的。到更大的量级上还成不成立，一直没答案。小米 MiMo 团队把它推到了 700B，论文叫《Scaling Looped Language Models: Regularization and Efficiency in Depth》，12 月 8 日发布到 arXiv。罗福莉是通讯作者，她 ...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:51:19+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文",
+        "研究",
+        "实验",
+        "架构",
+        "arxiv"
+      ],
+      "confidence": 0.84,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "小米 MiMo 团队将循环语言模型推至 700B 参数",
+        "takeaway": "循环语言模型首次在 700B 量级验证可行性，为超大模型架构提供新思路。",
+        "bullets": [
+          "小米 MiMo 团队发布论文，将 Looped Transformer 扩展到 700B 参数",
+          "此前受控实验最多几十亿参数，且多从零训练，更大规模效果未知",
+          "论文聚焦深度方向的正则化与效率，12 月 8 日上线 arXiv",
+          "罗福莉为通讯作者，成果或影响未来大模型架构设计"
+        ],
+        "detail": "循环语言模型（Looped Transformer）并非新概念，但过去实验规模仅几十亿参数，且多需从头训练，更大规模是否有效一直存疑。小米 MiMo 团队将这一架构推到 700B 参数，论文探讨深度方向的正则化与效率问题，罗福莉担任通讯作者。",
+        "generatedAt": "2026-12-10T18:34:31+08:00"
+      }
+    },
+    {
       "id": "5ab136f1c059bb50",
       "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
       "url": "https://infoq.cn/video/JJBsjGzOD2UJawUwCYer",
@@ -1767,6 +2025,32 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-10T07:33:49+08:00"
+    },
+    {
+      "id": "b317359c32e3a4e6",
+      "title": "英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流",
+      "url": "https://leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html",
+      "summary": "本月初，英矽智能宣布，由AI发现的非阿片类止痛候选药物ISM9528完成首例人体给药。据公司披露，ISM9528针对一种全新的疼痛作用机制，其临床前数据显示止痛效果超过吗啡。这也是AI药物发现领域近期密集进展的一个缩影。在此之前，英矽智能用于治疗特发性肺纤维化的rentosertib已推进至III期临床。公司披露的财务数据也显示，其2026年上半年实现经调整盈利，年内先后与礼来、SK生物制药等达成潜在交易总额最高可达数十亿美元的对外授权合作。进展密集的另一面，是模型能力本身的…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T09:54:00+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "创始人",
+        "CEO"
+      ],
+      "confidence": 0.7,
+      "score": 32,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "92bdfd7d200e8742",
@@ -2077,6 +2361,29 @@
       ],
       "confidence": 1,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1eeca6e0621d7e85",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 340 # Comments: 234",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T12:24:35+08:00",
+      "fetchedAt": "2026-12-10T18:34:21+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
       "related": [],
       "pushed": false
     }
