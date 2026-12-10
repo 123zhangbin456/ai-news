@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T11:51:34+08:00",
+  "updatedAt": "2026-12-10T18:02:45+08:00",
   "items": [
     {
       "id": "df1e6e27078aec5b",
@@ -223,6 +223,42 @@
       }
     },
     {
+      "id": "307e18e1f9d55713",
+      "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+      "url": "https://infoq.cn/article/dd9EKWeQLqQYxIRDAJYf",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T20:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "插件"
+      ],
+      "confidence": 0.33,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌开放企业级 Agent，可接入 OpenAI 与 Claude",
+        "takeaway": "谷歌把企业级 Agent 平台全面开放，并支持接入 OpenAI、Claude 等外部模型，值得关注。",
+        "bullets": [
+          "谷歌全面放开企业级 Agent 能力",
+          "OpenAI 和 Claude 可作为插件接入",
+          "企业可在谷歌体系内调用多家模型"
+        ],
+        "detail": "据 InfoQ 中国报道，谷歌全面开放企业级 Agent，并把 OpenAI、Claude 等外部模型做成可接入的插件。这意味着企业在谷歌的 Agent 框架里，可以同时调用多家模型能力。",
+        "generatedAt": "2026-12-10T18:02:35+08:00"
+      }
+    },
+    {
       "id": "0e8074df34c83910",
       "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
@@ -442,6 +478,42 @@
         "generatedAt": "2026-12-09T04:57:49+08:00"
       },
       "pushedAt": "2026-12-10T07:33:49+08:00"
+    },
+    {
+      "id": "9e301a2a19792993",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaber…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:35:15+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 模型 4 被曝推理过程可见，引发评测公平性担忧",
+        "takeaway": "模型推理内容若被评分方看到，可能影响评测公正，作者因此考虑更换模型。",
+        "bullets": [
+          "作者担心评分者能看到自己的推理过程，从而影响评分。",
+          "推理中涉及对评分者行为的预测，需保密才有效。",
+          "因此作者表示将改用其他模型（Gaber…）。"
+        ],
+        "detail": "作者在引用 Claude 模型 4 时提到，如果评分者能访问其推理内容，就会知道它在想什么；而任何关于评分者会如何回应的推理，只有在无人可见时才成立。因此作者认为评分者不应看到这些推理，并决定换用其他模型。",
+        "generatedAt": "2026-12-10T18:02:36+08:00"
+      }
     },
     {
       "id": "1eb0fd16f6a873dd",
@@ -786,6 +858,42 @@
       "pushedAt": "2026-12-10T07:33:49+08:00"
     },
     {
+      "id": "7faafad45f55d4e0",
+      "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "url": "https://infoq.cn/article/CNexhxQG6zPA3WLMQH6K",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T22:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Yelp 复盘 EKS 上云：Claude 写 800 行脚本迁移，备份却挂了 48 小时",
+        "takeaway": "AI 能加速迁移脚本编写，但备份等基础环节的隐藏风险仍需人工兜底。",
+        "bullets": [
+          "Yelp 用 Claude 生成 800 行脚本完成 EKS 迁移",
+          "迁移过程中备份系统意外中断 48 小时",
+          "复盘揭示上云隐藏风险：AI 提效不等于全流程安全"
+        ],
+        "detail": "Yelp 在 EKS 上云迁移中让 Claude 写了 800 行脚本，提升了效率，但备份系统却中断了 48 小时。复盘指出，AI 辅助编码虽快，备份等关键环节的隐藏风险仍需人工把关。",
+        "generatedAt": "2026-12-10T18:02:35+08:00"
+      }
+    },
+    {
       "id": "ea44eb69e4ac62f2",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
       "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -966,6 +1074,42 @@
       }
     },
     {
+      "id": "606642679a4deb27",
+      "title": "巨头收权AI：阿里押办公，字节追SOTA",
+      "url": "https://tmtpost.com/8235580.html",
+      "summary": "AI竞争进入组织效率之争。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:01:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "SOTA"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "巨头收权AI：阿里押办公，字节追SOTA",
+        "takeaway": "AI竞争从技术比拼转向组织效率之争，阿里和字节各选路径收权。",
+        "bullets": [
+          "阿里聚焦办公场景，字节追逐SOTA模型。",
+          "巨头收权意味着AI业务决策权上收。",
+          "竞争重点转向组织效率，而非单纯技术。"
+        ],
+        "detail": "AI竞争进入新阶段，比拼的不再只是模型能力，而是组织效率。阿里选择押注办公场景，字节则继续追求SOTA（当前最优）模型。两大巨头都在收权，意味着AI业务的管理和决策更加集中。",
+        "generatedAt": "2026-12-10T18:02:39+08:00"
+      }
+    },
+    {
       "id": "bbd0e49b6ee3330c",
       "title": "AI’s Jevons paradox may be losing steam",
       "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
@@ -1025,6 +1169,42 @@
         ],
         "detail": "Nothing CEO 裴宇表示，公司目前在流程上还不是一家 AI 原生公司，他希望 Nothing 能更快地推进转型。这番表态显示，Nothing 不满足于只做 AI 可穿戴领域的挑战者。",
         "generatedAt": "2026-12-10T11:51:30+08:00"
+      }
+    },
+    {
+      "id": "2a964702e794a8be",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T17:18:08+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "GPU"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "QVAC TranscribePsy2 发布：多语言语音识别更准，手机到 GPU 都能跑",
+        "takeaway": "Hugging Face 上新模型，主打更准的多语言语音识别，且覆盖手机到 GPU 多种设备。",
+        "bullets": [
+          "模型名为 QVAC TranscribePsy2，发布在 Hugging Face 平台",
+          "主打更准确的多语言语音识别能力",
+          "支持从手机到 GPU 的多种硬件运行环境"
+        ],
+        "detail": "Hugging Face 上出现了 QVAC TranscribePsy2，官方称它在多语言语音识别上更准确，并且能从手机一路跑到 GPU。这意味着同一套识别能力可以覆盖不同算力设备，方便开发者在端侧和服务器端部署。",
+        "generatedAt": "2026-12-10T18:02:39+08:00"
       }
     },
     {
@@ -1152,6 +1332,42 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-10T07:33:49+08:00"
+    },
+    {
+      "id": "21219fa58be57ba2",
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate",
+      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi K…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T09:39:20+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "tool"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "PSF 2026 筹款活动上线，可自制专属蛇形象",
+        "takeaway": "Python 软件基金会年度筹款页新增自制蛇工具，Simon Willison 晒出卡拉OK蛇形象。",
+        "bullets": [
+          "PSF 2026 年度筹款页面新增自制蛇工具",
+          "Simon Willison 用该工具创作卡拉OK蛇形象",
+          "工具由 Cristián Maureira-Fredes 等人开发"
+        ],
+        "detail": "Python 软件基金会 2026 年度筹款页面现已上线，并新增了一个自制蛇形象的工具。Simon Willison 用它把自己做成了卡拉OK蛇，并称赞 Cristián Maureira-Fredes 等人的工作。",
+        "generatedAt": "2026-12-10T18:02:39+08:00"
+      }
     },
     {
       "id": "b9f85edd56cea0c0",
@@ -1355,6 +1571,178 @@
       }
     },
     {
+      "id": "d72d9cd749680b1d",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://wired.com/story/black-forest-labs-acquires-mimic-robotics",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "德国AI创企用图像生成模型驱动机器人，欲重振欧洲制造业",
+        "takeaway": "Black Forest Labs从图像生成转向机器人，试图以AI技术降低对华制造依赖。",
+        "bullets": [
+          "Black Forest Labs以图像生成模型起家，现转向机器人领域。",
+          "公司押注其AI技术能驱动机器人，提升欧洲制造竞争力。",
+          "目标是对抗中国在制造业的主导地位，重振欧洲工业。"
+        ],
+        "detail": "Black Forest Labs原本以开发图像生成AI模型闻名，现在正将这项技术用于机器人，希望让欧洲制造业重拾昔日工业优势，并减少对中国制造的依赖。",
+        "generatedAt": "2026-12-10T18:02:42+08:00"
+      }
+    },
+    {
+      "id": "be2ecad41611bc5e",
+      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "url": "https://infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T23:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 时代设计生产一体化：企业级 UI 代码高可用交付实践",
+        "takeaway": "AICon 北京分享如何让 AI 生成的企业级 UI 代码真正可用、可交付。",
+        "bullets": [
+          "议题聚焦设计到生产的一体化流程",
+          "关注企业级 UI 代码的高可用交付",
+          "来自 AICon 北京大会的实践分享"
+        ],
+        "detail": "这是 InfoQ 中国发布的 AICon 北京大会议题，主题是 AI 时代的设计生产一体化，重点讨论企业级 UI 代码如何做到高可用交付。摘要仅提供原文入口，未给出具体方案细节。",
+        "generatedAt": "2026-12-10T18:02:42+08:00"
+      }
+    },
+    {
+      "id": "5fb5479ae4c93d0d",
+      "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "url": "https://infoq.cn/article/WWjEM1e1DwkN2rurjtje",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T21:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Vercel 为 Agent 重做 UI 基础设施：三大框架共用一套行为",
+        "takeaway": "Vercel 重构 UI 基础设施，让 React、Vue、Svelte 共享同一套行为逻辑，面向 Agent 场景。",
+        "bullets": [
+          "Vercel 为 Agent 场景重做 UI 基础设施",
+          "React、Vue、Svelte 三个框架共用一套行为",
+          "目标是让不同框架下的交互行为保持一致"
+        ],
+        "detail": "Vercel 正在为 Agent 场景重新设计 UI 基础设施，核心思路是让 React、Vue、Svelte 三个前端框架共用同一套行为逻辑，而不是各写各的。这样做的目的是统一交互行为，降低多框架维护成本。",
+        "generatedAt": "2026-12-10T18:02:42+08:00"
+      }
+    },
+    {
+      "id": "0487ffb710880547",
+      "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "url": "https://infoq.cn/article/I8B9oaV5fNTcLVdqd7dC",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T20:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "快手主站服务端智能化验证实践亮相AICon",
+        "takeaway": "快手分享AI Native交付最后一公里的服务端智能化验证经验，值得关注AI落地工程化的团队参考。",
+        "bullets": [
+          "快手主站团队在AICon北京分享服务端智能化验证实践",
+          "聚焦AI Native交付的最后一公里难题",
+          "面向服务端场景，探索AI落地工程化路径"
+        ],
+        "detail": "快手主站团队在AICon北京介绍了服务端智能化验证的实践，重点解决AI Native交付中最后一公里的问题。内容围绕如何把AI能力真正落到服务端交付流程中展开，为关注AI工程化落地的团队提供参考。",
+        "generatedAt": "2026-12-10T18:02:45+08:00"
+      }
+    },
+    {
+      "id": "6d6fdd43aac3f1bf",
+      "title": "一个端点开放整段 CIDR：PrivateLink 是更方便了，还是风险更大了？",
+      "url": "https://infoq.cn/article/TfaWZ7jsmklzk7P04J4I",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T20:00:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "PrivateLink 开放整段 CIDR：便利与风险并存",
+        "takeaway": "AWS PrivateLink 支持一个端点开放整段 CIDR，简化网络配置的同时也扩大了暴露面。",
+        "bullets": [
+          "PrivateLink 端点现可一次性开放整段 CIDR 网段",
+          "配置更省事，但访问范围随之变大",
+          "企业需重新评估网络隔离与最小权限策略"
+        ],
+        "detail": "InfoQ 中国讨论 PrivateLink 的新用法：一个端点即可开放整段 CIDR，不再逐个配置。文章追问这究竟是更方便还是风险更大，核心在于暴露面扩大后如何守住网络边界。",
+        "generatedAt": "2026-12-10T18:02:45+08:00"
+      }
+    },
+    {
       "id": "5ab136f1c059bb50",
       "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
       "url": "https://infoq.cn/video/JJBsjGzOD2UJawUwCYer",
@@ -1498,6 +1886,196 @@
         "应用"
       ],
       "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5c6fe3ef37b5ed6e",
+      "title": "钛媒体「最佳具身智能企业”揭榜 | 2026 EDGE AWARDS",
+      "url": "https://tmtpost.com/8235984.html",
+      "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T17:35:02+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "eca333a51be57aa0",
+      "title": "全球算力吃紧，中东抢建AI：中美巨头的AI生意场",
+      "url": "https://tmtpost.com/8235812.html",
+      "summary": "全球性的AI规则将会出现。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:49:58+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b93037e1eac2ef32",
+      "title": "G7易流翟学魂：不造机器人的物理AI，让现场的人被看见、有帮手、有回报 | 2026 T-EDGE",
+      "url": "https://tmtpost.com/8234210.html",
+      "summary": "物流行业的服务看不见摸不着，但AI使它看得见摸得着。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:20:39+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8630b2d2eb3cb811",
+      "title": "门槛崩塌之后：AI游戏纷纷卡位产业链，产品却还是不好玩",
+      "url": "https://tmtpost.com/8235651.html",
+      "summary": "技术兴奋，布局狂奔，产品萎靡。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:16:07+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "110cc507c6ff8ae0",
+      "title": "保险AI步入“产出期”，阳光保险长期布局价值开始兑现",
+      "url": "https://tmtpost.com/8235748.html",
+      "summary": "阳光保险的AI创新实践路径，也为保险业全面数智化转型提供了参考样本。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:02:07+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7fb5f75c39dc513c",
+      "title": "AI越繁荣，国产手机的日子越难过",
+      "url": "https://tmtpost.com/8235183.html",
+      "summary": "手机厂商开始为AI产业的繁荣买单了。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T14:56:00+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3781e62f8b59a189",
+      "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+      "url": "https://ifanr.com/1700177",
+      "summary": "先造一颗恒星，再造一群行星 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:32:57+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "feebf18b7fd97d3c",
+      "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+      "url": "https://ifanr.com/1699994",
+      "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T14:20:18+08:00",
+      "fetchedAt": "2026-12-10T18:02:09+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 1,
       "score": 30,
       "related": [],
       "pushed": false
