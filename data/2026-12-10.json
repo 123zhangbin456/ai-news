@@ -1,7 +1,44 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T19:38:02+08:00",
+  "updatedAt": "2026-12-11T12:49:35+08:00",
   "items": [
+    {
+      "id": "28b5b20ebce7f2f6",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "url": "https://qbitai.com/2026/12/516393.html",
+      "summary": "触觉训练数据暴涨近10倍",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:54:39+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.4,
+      "score": 71,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "国产触觉灵巧操作模型全栈开源，四大榜单登顶",
+        "takeaway": "国产团队开源触觉灵巧操作模型，在四大榜单超越GPT-6 Astra与Fable 5.2，触觉训练数据增近10倍。",
+        "bullets": [
+          "模型在四大榜单登顶，超越GPT-6 Astra与Fable 5.2",
+          "全栈开源，涵盖模型与训练数据",
+          "触觉训练数据规模暴涨近10倍"
+        ],
+        "detail": "国产团队开源了触觉灵巧操作模型，在四个榜单上排名第一，性能超过GPT-6 Astra和Fable 5.2。该模型全栈开源，触觉训练数据量增加了近10倍。",
+        "generatedAt": "2026-12-11T12:49:21+08:00"
+      },
+      "pushedAt": "2026-12-11T12:49:35+08:00"
+    },
     {
       "id": "df1e6e27078aec5b",
       "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
@@ -406,6 +443,43 @@
       }
     },
     {
+      "id": "77e51cc4a09ceccd",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T22:58:02+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA",
+        "data center"
+      ],
+      "confidence": 0.86,
+      "score": 52,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达紧缩波及Nscale，Anthropic数据中心建设暂停",
+        "takeaway": "英伟达成本控制影响供应链，Nscale为Anthropic建造的数据中心停工，AI算力扩张遇阻。",
+        "bullets": [
+          "Nscale暂停为Anthropic建造的数据中心，具体原因未明。",
+          "英伟达的紧缩政策被认为是影响因素，波及合作方。",
+          "事件反映AI算力供应链可能面临调整。"
+        ],
+        "detail": "英伟达的紧缩时代似乎正影响到Nscale。该公司表示，已暂停为Anthropic建造的数据中心的施工。此举凸显出英伟达的成本控制措施可能对AI基础设施的扩张产生连锁反应。",
+        "generatedAt": "2026-12-11T12:49:22+08:00"
+      }
+    },
+    {
       "id": "ce6623aceb7dac4f",
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
@@ -662,6 +736,44 @@
       }
     },
     {
+      "id": "851330c09de4979d",
+      "title": "Go Agent 框架 covonaut v1.1.8 发布，ACP、A2A协议补齐，工具运行时加固",
+      "url": "https://oschina.net/news/504199",
+      "summary": "covonaut 是一个面向生产环境的 Go Agent 框架，MIT 许可，要求 Go 1.25 以上。框架包含 Agent 运行时（agentcore）、内置工具集、多个模型 Provider（OpenAI 兼容、Anthropic、Gemini、Bedrock、Vertex、Mistral、Copilot）、终端界面，以及 ACP、AG-UI、A2UI、A2A 四种协议的接入层。v1.1.8 已经发布，相比 v1.1.7 有 ...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T22:44:39+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Gemini",
+        "Mistral"
+      ],
+      "confidence": 0.4,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Go Agent 框架 covonaut v1.1.8 发布：补齐 ACP、A2A 协议并加固工具运行时",
+        "takeaway": "面向生产环境的 Go Agent 框架更新，协议接入更完整，工具运行更稳，适合关注 Go 生态 AI 基础设施的开发者。",
+        "bullets": [
+          "covonaut 是 MIT 许可的 Go Agent 框架，要求 Go 1.25 以上。",
+          "v1.1.8 补齐 ACP、A2A 协议接入层，并加固工具运行时。",
+          "框架内置多模型 Provider 和终端界面，面向生产环境。"
+        ],
+        "detail": "covonaut 是一个用 Go 写的 Agent 框架，采用 MIT 许可证，需要 Go 1.25 及以上版本。它包含 Agent 运行时、内置工具集、多个模型提供商接入（如 OpenAI 兼容、Anthropic、Gemini 等）、终端界面，以及 ACP、AG-UI、A2UI、A2A 四种协议的接入层。v1.1.",
+        "generatedAt": "2026-12-11T12:49:24+08:00"
+      }
+    },
+    {
       "id": "1eb0fd16f6a873dd",
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
@@ -848,6 +960,80 @@
         ],
         "detail": "英伟达在最新提交的10-Q文件中发出了一系列业务警告，承认公司在出口合规、中国销售以及新兴云业务方面面临问题。这些披露反映出英伟达在多个关键领域遭遇挑战。",
         "generatedAt": "2026-12-10T11:51:28+08:00"
+      }
+    },
+    {
+      "id": "f21ee4ef23ad2b69",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T16:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI与Ligo发布冷冻电镜AI基准，GPT-6.2 Astra部分任务媲美专家",
+        "takeaway": "新基准测试AI解析冷冻电镜结构，GPT-6.2 Astra在简单任务上达到专家水平，但复杂结构仍待突破。",
+        "bullets": [
+          "OpenAI与Ligo Biosciences合作推出CryoAnalysisBench，含100个冷冻电镜任务。",
+          "GPT-6.2 Astra在部分简单分子结构解析上匹配专家结果。",
+          "该基准旨在评估AI在结构生物学中的实际能力，推动模型改进。"
+        ],
+        "detail": "OpenAI和Ligo Biosciences构建了CryoAnalysisBench，用100个冷冻电镜任务测试AI。GPT-6.2 Astra在较简单的分子结构上表现与专家相当，但复杂任务尚未提及。这为AI辅助结构解析提供了量化标准。",
+        "generatedAt": "2026-12-11T12:49:24+08:00"
+      }
+    },
+    {
+      "id": "0dfc05da4e0b2c28",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "url": "https://qbitai.com/2026/12/516326.html",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:10:13+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "推出",
+        "多模态"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OmAI联汇发布VLX-X1智算模组，完善端侧AI底座",
+        "takeaway": "OmAI联汇推出端侧多模态智算模组VLX-X1，旨在完善端侧AI通用大脑底座布局。",
+        "bullets": [
+          "OmAI联汇正式发布VLX-X1智算模组",
+          "定位为端侧多模态智算底座",
+          "旨在完善端侧AI通用大脑底座布局"
+        ],
+        "detail": "OmAI联汇今日正式推出VLX-X1智算模组，该产品定位为端侧多模态智算底座，用于完善端侧AI通用大脑的底层布局。",
+        "generatedAt": "2026-12-11T12:49:25+08:00"
       }
     },
     {
@@ -1150,6 +1336,147 @@
       }
     },
     {
+      "id": "6038bf24f14a4bd6",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T23:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 斥资1亿美元贷款，助力旧金山住房项目",
+        "takeaway": "OpenAI 以贷款形式投资旧金山住房基金，旨在重启停滞的住房项目，缓解当地住房危机。",
+        "bullets": [
+          "OpenAI 承诺向住房加速基金提供高达1亿美元贷款。",
+          "资金用于帮助旧金山停滞的住房项目破土动工。",
+          "此举可能增加住房供应，缓解旧金山住房紧张。"
+        ],
+        "detail": "OpenAI 宣布向旧金山住房加速基金提供最高1亿美元的贷款，目的是帮助当地因资金问题而停滞的住房项目重新启动。这一投资有望增加旧金山的住房供应，缓解该市长期存在的住房短缺问题。",
+        "generatedAt": "2026-12-11T12:49:26+08:00"
+      }
+    },
+    {
+      "id": "26704865ba4f1c54",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T22:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 人权日发布指南，助人权捍卫者安全用 AI",
+        "takeaway": "OpenAI 在国际人权日为人权捍卫者提供账户安全、数据管理和问题报告资源，值得关注。",
+        "bullets": [
+          "OpenAI 在国际人权日发布资源，面向使用 AI 的人权捍卫者。",
+          "资源涵盖账户安全、数据管理和问题报告。",
+          "旨在帮助人权捍卫者更安全地使用 AI 工具。"
+        ],
+        "detail": "在国际人权日，OpenAI 分享了一套资源，专门帮助使用 AI 的人权捍卫者。这些资源指导他们如何保护账户安全、管理数据，以及报告遇到的问题。",
+        "generatedAt": "2026-12-11T12:49:26+08:00"
+      }
+    },
+    {
+      "id": "6038a12fae6783ab",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T23:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "features"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic独特公司结构设计者揭秘",
+        "takeaway": "哈佛法学教授参与设计Anthropic特殊治理结构，长期利益信托可任免多数董事，引发关注。",
+        "bullets": [
+          "Anthropic采用长期利益信托（LTBT）治理结构",
+          "该信托有权 hiring 和 firing 多数董事会成员",
+          "设计者Noah Feldman是哈佛法学院教授",
+          "此结构旨在平衡商业与长期公共利益"
+        ],
+        "detail": "The Verge AI 采访了哈佛法学教授 Noah Feldman，他参与设计了 Anthropic 极不寻常的公司结构。该结构包含一个长期利益信托（LTBT），能够 hiring 和 firing 多数董事会成员，旨在确保公司长期使命。",
+        "generatedAt": "2026-12-11T12:49:28+08:00"
+      }
+    },
+    {
+      "id": "97e3b186177b2f3a",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops th…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T22:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "library"
+      ],
+      "confidence": 0.33,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌新款AI眼镜上手一周：街头实测Gemini助手",
+        "takeaway": "记者佩戴谷歌Android XR眼镜一周，实测Gemini在真实场景中的语音交互表现。",
+        "bullets": [
+          "记者在纽约公共图书馆外通过眼镜与Gemini语音对话",
+          "Gemini能根据位置推荐附近咖啡店等实用信息",
+          "设备为Android XR眼镜，属谷歌AI硬件新尝试"
+        ],
+        "detail": "记者戴着谷歌新款Android XR眼镜在纽约街头待了一周，站在图书馆外顶着出租车噪音和Gemini聊天。这个AI助手通过眼镜听取周围声音，能推荐附近咖啡店等实用信息。",
+        "generatedAt": "2026-12-11T12:49:28+08:00"
+      }
+    },
+    {
       "id": "ea44eb69e4ac62f2",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
       "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -1183,6 +1510,43 @@
         ],
         "detail": "英国 AI 安全研究所（AISI）在新建的网络靶场上测试了 Kimi K3.1 Pro，发现其表现与 Claude Mythos 5 相当。该结果发布在 AISI 博客上，并在 Hacker News 引发讨论，焦点在于国产模型在网络安全场景中的能力已接近国际前沿。",
         "generatedAt": "2026-12-10T11:51:29+08:00"
+      }
+    },
+    {
+      "id": "869e6acd58c424da",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T20:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "privacy"
+      ],
+      "confidence": 0.33,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 发布澳大利亚用户隐私补充说明",
+        "takeaway": "OpenAI 明确在澳收集和使用个人信息的范围，涉及账户管理与服务个性化。",
+        "bullets": [
+          "OpenAI 为澳大利亚用户提供额外隐私信息",
+          "说明程序可能使用个人信息管理账户",
+          "个人信息也用于个性化服务",
+          "此举或为应对当地隐私法规要求"
+        ],
+        "detail": "OpenAI 针对澳大利亚用户发布了补充隐私说明，解释其程序可能使用哪些个人信息来管理账户和个性化服务。这有助于用户了解数据如何被使用，也显示 OpenAI 在配合当地隐私监管。",
+        "generatedAt": "2026-12-11T12:49:29+08:00"
       }
     },
     {
@@ -1296,6 +1660,43 @@
       "pushedAt": "2026-12-10T07:33:49+08:00"
     },
     {
+      "id": "0a8716aadd76c37d",
+      "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
+      "url": "https://leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+      "summary": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务。雷峰网也了解到，第二代AI眼镜Livis正在筹备中，预计将在2027年底推出。新产品拥有显示功能，将搭载全新芯片。从汽…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T21:51:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "融资"
+      ],
+      "confidence": 0.6,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "理想AI眼镜Livis拟独立融资，范皓宇挂帅",
+        "takeaway": "理想汽车将AI眼镜业务拆分独立，由范皓宇负责，计划2027年初融资，首代出货已超10万套。",
+        "bullets": [
+          "理想AI眼镜Livis业务筹备独立运营，范皓宇任负责人",
+          "或于2027年初启动融资，基础是首代出货超10万套",
+          "业务将面向理想车主之外更广泛用户群体",
+          "第二代Livis预计2027年底推出，带显示功能和新芯片"
+        ],
+        "detail": "理想汽车内部孵化的AI眼镜Livis业务正筹备独立运营，计划由范皓宇负责，并可能于2027年初启动融资。首代Livis累计出货超10万套，已完成从0到1的验证。接下来该业务将拓展理想车主以外的用户，第二代产品预计2027年底推出，具备显示功能并搭载新芯片。",
+        "generatedAt": "2026-12-11T12:49:31+08:00"
+      }
+    },
+    {
       "id": "fed3d553eadf53aa",
       "title": "字节拆墙、阿里收拢：AI竞赛下，拆解大厂组织变阵底层逻辑",
       "url": "https://tmtpost.com/8234674.html",
@@ -1364,6 +1765,31 @@
         "detail": "AI竞争进入新阶段，比拼的不再只是模型能力，而是组织效率。阿里选择押注办公场景，字节则继续追求SOTA（当前最优）模型。两大巨头都在收权，意味着AI业务的管理和决策更加集中。",
         "generatedAt": "2026-12-10T18:02:39+08:00"
       }
+    },
+    {
+      "id": "8474899cf0fe0912",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T23:20:13+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "funding"
+      ],
+      "confidence": 0.2,
+      "score": 41,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "bbd0e49b6ee3330c",
@@ -1496,6 +1922,52 @@
         "detail": "过去一年，帮助企业监测是否被AI推荐、建设内容并验证效果，成了一门因焦虑而火爆的生意。但百度、腾讯等大厂已开始切入，创业公司面临被抄后路的压力。",
         "generatedAt": "2026-12-10T19:38:00+08:00"
       }
+    },
+    {
+      "id": "309d0c9ecfc1484b",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T21:59:25+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "cf110853a2fa5f53",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T23:05:52+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "cdf75252aa654ff9",
@@ -2220,6 +2692,32 @@
       }
     },
     {
+      "id": "5581819638234f24",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T21:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "valuation",
+        "investors"
+      ],
+      "confidence": 0.64,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "5ab136f1c059bb50",
       "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
       "url": "https://infoq.cn/video/JJBsjGzOD2UJawUwCYer",
@@ -2244,6 +2742,52 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-10T07:33:49+08:00"
+    },
+    {
+      "id": "6f0ed0461a3ffd83",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://qbitai.com/2026/12/516410.html",
+      "summary": "激辩Agent时代",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T18:39:10+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b1f7aaa5caa45657",
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "url": "https://qbitai.com/2026/12/516403.html",
+      "summary": "奖金和新股票也暂停了",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T17:09:23+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 33,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "b317359c32e3a4e6",
@@ -2294,6 +2838,77 @@
       "confidence": 1,
       "score": 32,
       "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f100b5d24e4e3064",
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "url": "https://qbitai.com/2026/12/516330.html",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T15:23:45+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "91e64805c0f5dd72",
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "url": "https://qbitai.com/2026/12/516318.html",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T14:13:21+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 31,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f99ff56a98df0a64",
+      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+      "url": "https://qbitai.com/2026/12/516312.html",
+      "summary": "一句话，说给全世界听。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T14:07:23+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线"
+      ],
+      "confidence": 1,
+      "score": 31,
       "related": [],
       "pushed": false
     },
@@ -2610,6 +3225,54 @@
       "pushed": false
     },
     {
+      "id": "a36932c54ccdce55",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "url": "https://qbitai.com/2026/12/516244.html",
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T11:56:41+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0e126e7586680d20",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://wired.com/story/flora-ai-ivy-agent",
+      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T22:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "1eeca6e0621d7e85",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -2655,6 +3318,75 @@
       "confidence": 1,
       "score": 29,
       "paperRank": 12,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "349bca1a08ccae47",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T08:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f213d469e56914e6",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T08:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3b535143f8aa33bc",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-10T08:00:00+08:00",
+      "fetchedAt": "2026-12-11T12:49:15+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
       "related": [],
       "pushed": false
     },
