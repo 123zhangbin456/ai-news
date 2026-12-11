@@ -24,10 +24,10 @@
     "lastOkDay": "2026-12-11"
   },
   "importai": {
-    "failDays": 3,
-    "lastFailDay": "2026-12-11",
-    "lastError": "HTTP 403",
-    "lastOkDay": "2026-12-09"
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
+    "lastOkDay": "2026-12-11"
   },
   "techcrunch-ai": {
     "failDays": 0,
@@ -108,9 +108,9 @@
     "lastOkDay": "2026-12-11"
   },
   "hackernews": {
-    "failDays": 0,
-    "lastFailDay": null,
-    "lastError": null,
+    "failDays": 1,
+    "lastFailDay": "2026-12-11",
+    "lastError": "网络请求失败",
     "lastOkDay": "2026-12-11"
   },
   "localllama": {
@@ -126,9 +126,9 @@
     "lastOkDay": "2026-12-11"
   },
   "arxiv-cl": {
-    "failDays": 1,
-    "lastFailDay": "2026-12-11",
-    "lastError": "HTTP 403",
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
     "lastOkDay": "2026-12-11"
   },
   "cursor-changelog": {
