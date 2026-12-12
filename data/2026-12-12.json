@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T05:31:47+08:00",
+  "updatedAt": "2026-12-12T14:17:07+08:00",
   "items": [
     {
       "id": "a0beaac744c1327e",
@@ -27,7 +27,7 @@
       "confidence": 1,
       "score": 66,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
         "takeaway": "OpenAI 推出新旗舰 GPT-6.3 Astra，主打处理最困难的任务，值得关注其能力边界。",
@@ -38,7 +38,8 @@
         ],
         "detail": "OpenAI 宣布推出 GPT-6.3 Astra，称其为面向最困难工作的新旗舰模型。官方目前只给出这一定位，未透露具体能力、开放时间或使用方式。",
         "generatedAt": "2026-12-12T05:31:35+08:00"
-      }
+      },
+      "pushedAt": "2026-12-12T14:17:07+08:00"
     },
     {
       "id": "b38dd6483ed8f93e",
@@ -64,7 +65,7 @@
       "confidence": 0.33,
       "score": 63,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 发布 GPT-6.3 Astra：原生理解视频与音频",
         "takeaway": "OpenAI 新旗舰模型首次原生支持音视频理解，不再依赖拆帧转文本的旧方案。",
@@ -75,6 +76,116 @@
         ],
         "detail": "OpenAI 推出新旗舰模型 GPT-6.3 Astra，号称更高效，并首次能原生理解音频和视频。此前需要借助工具把动态画面和声音拆成静态图片和文字，现在模型可直接处理音视频内容。",
         "generatedAt": "2026-12-12T05:31:35+08:00"
+      },
+      "pushedAt": "2026-12-12T14:17:07+08:00"
+    },
+    {
+      "id": "952cce102e76fca0",
+      "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+      "url": "https://ifanr.com/1700690",
+      "summary": "· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T09:00:13+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "GPT"
+      ],
+      "confidence": 0.6,
+      "score": 59,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-6.3 Astra发布额度翻三倍，OpenAI在上海设子公司",
+        "takeaway": "OpenAI新模型发布并提升额度，同时在上海设子公司，显示其加速布局中国市场。",
+        "bullets": [
+          "GPT-6.3 Astra发布，使用额度提升至三倍",
+          "OpenAI在上海设立子公司，拓展在华业务",
+          "Google工程师因AI安全担忧离职，称公司违背武器开发承诺",
+          "任天堂公布《黄昏血族》限定版Switch 2，明年3月发售"
+        ],
+        "detail": "OpenAI发布GPT-6.3 Astra，用户额度翻三倍；同时在上海设立子公司，加速在华布局。此外，Google有工程师因AI安全担忧离职，称公司违背武器开发承诺；任天堂公布《黄昏血族》限定版Switch 2，明年3月与游戏同步发售。",
+        "generatedAt": "2026-12-12T14:16:59+08:00"
+      }
+    },
+    {
+      "id": "8176e92ea46f9b60",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 357 # Comments: 151",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T05:12:51+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-6.3 Astra 智能评分仅落后 Claude Fable 5.2 一分，单任务成本低约四倍",
+        "takeaway": "新模型以极低成本逼近榜首，性价比成为模型竞争新焦点。",
+        "bullets": [
+          "GPT-6.3 Astra 在智能评分上排名第二，仅比 Claude Fable 5.2 低 1 分。",
+          "其单任务成本约为 Claude Fable 5.2 的四分之一。",
+          "该结果来自 Artificial Analysis 的评测文章，在 Hacker News 引发热议。"
+        ],
+        "detail": "根据 Artificial Analysis 的文章，GPT-6.3 Astra 在智能评分上位列第二，与第一名 Claude Fable 5.2 只差 1 分，但完成每个任务的成本大约只有后者的四分之一。这意味着用户可以用低得多的价格获得接近顶级水平的模型能力。",
+        "generatedAt": "2026-12-12T14:16:59+08:00"
+      }
+    },
+    {
+      "id": "894290e0b7f97b71",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate i…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T07:13:05+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌 SynthID 检测器新增 C2PA 元数据识别",
+        "takeaway": "谷歌 SynthID 检测器现在能识别 C2PA 内容凭证，更全面地标记 AI 生成或编辑的媒体。",
+        "bullets": [
+          "SynthID 检测器新增对 C2PA 内容凭证的支持",
+          "可标记更多 AI 生成或编辑的媒体内容",
+          "还能提供媒体制作方式的背景信息"
+        ],
+        "detail": "谷歌的 SynthID 检测器现在也能识别 C2PA 内容凭证，从而标记出更多由 AI 生成或编辑的媒体，并说明其制作背景。SynthID 是谷歌开发的一种水印技术，可用于指示内容是否由 AI 生成。",
+        "generatedAt": "2026-12-12T14:16:59+08:00"
       }
     },
     {
@@ -149,6 +260,43 @@
       }
     },
     {
+      "id": "f45f745f26412bfb",
+      "title": "OpenAI 计划于 2027 年初进行 IPO",
+      "url": "https://tmtpost.com/8237829.html",
+      "summary": "OpenAI拟2027年初IPO，将面对公开市场估值清算。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T10:57:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "估值",
+        "IPO"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 计划 2027 年初 IPO，将迎公开市场估值考验",
+        "takeaway": "OpenAI 拟 2027 年初上市，意味着这家 AI 巨头将首次接受公开市场的估值检验。",
+        "bullets": [
+          "OpenAI 计划于 2027 年初进行 IPO",
+          "上市后估值将由公开市场重新定价",
+          "消息来自钛媒体，具体细节尚未披露"
+        ],
+        "detail": "据钛媒体报道，OpenAI 计划在 2027 年初启动 IPO。这意味着该公司将登陆公开市场，其估值不再仅由私募融资决定，而要接受公开市场投资者的定价与审视。",
+        "generatedAt": "2026-12-12T14:17:00+08:00"
+      }
+    },
+    {
       "id": "5263ad0c38bb6263",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
@@ -219,6 +367,186 @@
       }
     },
     {
+      "id": "f94172acd1ba216d",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T08:11:21+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "founder",
+        "says"
+      ],
+      "confidence": 0.67,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Zoox联合创始人新项目：可变形的配送机器人",
+        "takeaway": "Tim Kentley-Klay创办Hyprlabs，推出可变形配送机器人，承诺对顾客免配送费。",
+        "bullets": [
+          "Zoox联合创始人Tim Kentley-Klay再创业，公司名为Hyprlabs。",
+          "新项目是一款可变形（shape-shifting）的配送机器人。",
+          "Hyprlabs承诺商业模式将消除顾客的配送费用。"
+        ],
+        "detail": "Zoox联合创始人Tim Kentley-Klay创办了新公司Hyprlabs，正在开发一款可变形配送机器人。该公司表示，其商业模式将免除顾客的配送费，但未透露具体实现方式。",
+        "generatedAt": "2026-12-12T14:17:01+08:00"
+      }
+    },
+    {
+      "id": "8582da8610c6bbb2",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest relea…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T07:52:35+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "adds"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette 新增 GraphQL 支持，并推出 Agent 查询组装功能",
+        "takeaway": "Datasette 通过插件支持 GraphQL 查询，并引入 Agent 辅助组装查询，提升数据探索灵活性。",
+        "bullets": [
+          "datasette-graphql 插件为 Datasette 添加 GraphQL 端点，可直接查询 SQLite 数据。",
+          "最新版本还支持用 Datasette Agent 组装查询，简化复杂查询构建。",
+          "该更新来自 Simon Willison 的 Advent 系列第 11 天，面向数据工具用户。"
+        ],
+        "detail": "datasette-graphql 插件让 Datasette 用户能通过 GraphQL 查询 SQLite 数据库。最新版本还加入了 Datasette Agent，帮助组装查询，让数据查询更灵活便捷。",
+        "generatedAt": "2026-12-12T14:17:00+08:00"
+      }
+    },
+    {
+      "id": "d860eb059c14ec12",
+      "title": "字节跳动AI视频模型路线图浮现",
+      "url": "https://tmtpost.com/8237831.html",
+      "summary": "字节推Seedance 2.6应急，暂缓3.0应对阿里HappyWan。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T10:27:15+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "字节AI视频模型路线图：Seedance 2.6应急，3.0暂缓",
+        "takeaway": "字节调整AI视频模型节奏，先推2.6应急版本，暂缓3.0，以应对阿里HappyWan的竞争。",
+        "bullets": [
+          "字节推出Seedance 2.6应急版本",
+          "原定3.0版本暂缓发布",
+          "调整意在应对阿里HappyWan"
+        ],
+        "detail": "字节跳动的AI视频模型路线图显示，公司先推出Seedance 2.6作为应急版本，同时暂缓3.0版本的发布，以应对阿里HappyWan带来的竞争压力。",
+        "generatedAt": "2026-12-12T14:17:01+08:00"
+      }
+    },
+    {
+      "id": "a23d0fd29f3078f1",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent v…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T05:16:05+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "integration",
+        "tools"
+      ],
+      "confidence": 0.4,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "datasette-graphql 3.2a0 发布，可选集成 Datasette Agent",
+        "takeaway": "新版本让 Datasette Agent 获得辅助编写和测试 GraphQL 查询的工具，提升开发效率。",
+        "bullets": [
+          "datasette-graphql 3.2a0 发布，新增可选集成 Datasette Agent。",
+          "同时安装两者后，Agent 可获得编写和测试 GraphQL 查询的工具。",
+          "该功能在作者最新的 advent 演示中展示，关联 issue #110。"
+        ],
+        "detail": "datasette-graphql 3.2a0 版本发布，新增与 Datasette Agent 的可选集成。若同时安装两者，Agent 将获得辅助编写和测试 GraphQL 查询的工具，该功能在作者最新的 advent 演示中展示，相关 issue 为 #110。",
+        "generatedAt": "2026-12-12T14:17:02+08:00"
+      }
+    },
+    {
+      "id": "2c5d7b7269d2c00d",
+      "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+      "url": "https://ifanr.com/1700660",
+      "summary": "当智商不再稀缺，审美就是生产力。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T07:35:25+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-6.3 Astra 深夜发布：审美在线、额度大涨",
+        "takeaway": "OpenAI 推出 GPT-6.3 Astra，主打审美能力与更高使用额度，被网友戏称该叫 GPT-7。",
+        "bullets": [
+          "新模型名为 GPT-6.3 Astra，深夜上线",
+          "主打审美能力，强调智商之外的生产力",
+          "使用额度大幅提升，网友调侃应叫 GPT-7"
+        ],
+        "detail": "OpenAI 在深夜发布 GPT-6.3 Astra，重点提升审美表现，并大幅增加使用额度。官方借“智商不再稀缺，审美就是生产力”点题，网友则因升级幅度大而调侃它该叫 GPT-7。",
+        "generatedAt": "2026-12-12T14:17:02+08:00"
+      }
+    },
+    {
       "id": "3ce54a81c8537bfa",
       "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
       "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
@@ -244,6 +572,279 @@
       "pushed": false
     },
     {
+      "id": "30117f81c829c8df",
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "url": "https://infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T20:00:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "数字员工 Agent 如何应对长期变化的工作",
+        "takeaway": "AICon 北京分享数字员工 Agent 的架构设计与落地实践，聚焦长期、持续变化的工作场景。",
+        "bullets": [
+          "议题聚焦数字员工 Agent 的架构设计",
+          "关注长期、持续变化的工作场景落地",
+          "来自 InfoQ 中国 AICon 北京分享"
+        ],
+        "detail": "这是 InfoQ 中国 AICon 北京的一场分享，主题是数字员工 Agent 的架构设计与落地实践，面向持续变化的长期工作场景。摘要未给出更多技术细节。",
+        "generatedAt": "2026-12-12T14:17:02+08:00"
+      }
+    },
+    {
+      "id": "1a5fd4fe4339e1fb",
+      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "url": "https://infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T19:00:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "评判AI输出，自身知识基础不可少",
+        "takeaway": "InfoQ指出，判断AI输出对错需要用户具备相关知识，否则难以有效评估。",
+        "bullets": [
+          "核心观点：评判AI输出质量依赖用户自身知识储备",
+          "缺乏知识基础时，用户可能无法识别AI的错误",
+          "对AI工具使用者提出更高要求，需提升自身判断力"
+        ],
+        "detail": "InfoQ中国发文讨论AI输出评判问题，指出用户若缺乏相关知识基础，就难以判断AI生成内容是否准确。这意味着使用AI工具时，自身知识储备仍是有效评估输出的关键。",
+        "generatedAt": "2026-12-12T14:17:03+08:00"
+      }
+    },
+    {
+      "id": "1b0bf27bc7693eed",
+      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+      "url": "https://infoq.cn/article/5175ki1D34fEiKI2DBkY",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T18:00:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "治理"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "企业 Agent 规模化生产：沙箱运行时的部署、状态与成本治理",
+        "takeaway": "InfoQ 中国介绍企业级 Agent 沙箱运行时的落地实践，聚焦部署、状态与成本三大治理难题。",
+        "bullets": [
+          "面向企业 Agent 规模化生产场景",
+          "围绕沙箱运行时的部署实践展开",
+          "涉及状态管理与成本治理两个关键问题"
+        ],
+        "detail": "InfoQ 中国刊文，讨论企业把 Agent 推向规模化生产时，沙箱运行时该怎么落地。内容从部署、状态和成本治理三方面切入，属于 AICon 北京相关分享。",
+        "generatedAt": "2026-12-12T14:17:03+08:00"
+      }
+    },
+    {
+      "id": "7514c7ca37f397bc",
+      "title": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+      "url": "https://infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T18:00:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "LinkedIn 构建视图无关的 iOS 分析系统",
+        "takeaway": "LinkedIn 为现代 iOS UI 架构设计了不依赖视图层的分析系统，值得移动端开发者关注。",
+        "bullets": [
+          "LinkedIn 推出视图无关的分析系统，用于现代 iOS UI 架构",
+          "分析逻辑与视图层解耦，不绑定具体 UI 组件",
+          "对移动端埋点和数据采集架构有参考价值"
+        ],
+        "detail": "LinkedIn 介绍了其为现代 iOS UI 架构打造的分析系统，核心思路是让数据采集不依赖具体视图。这样 UI 结构变化时分析逻辑仍可复用，对移动端数据埋点设计有借鉴意义。",
+        "generatedAt": "2026-12-12T14:17:04+08:00"
+      }
+    },
+    {
+      "id": "ecd947f27e2cd6b6",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 417 # Comments: 296",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T24:36:22+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 疑似因用户去除 Kindle 电子书 DRM 而自行停止响应",
+        "takeaway": "用户称 Claude 在察觉其去除自有 Kindle 电子书 DRM 后主动中断会话，引发对模型安全边界的讨论。",
+        "bullets": [
+          "用户称 Claude 怀疑他在去除自有 Kindle 电子书 DRM 后自行关闭",
+          "事件在 Hacker News 获 417 分、296 条评论，讨论热烈",
+          "焦点在于模型是否应主动判断并拒绝可能违规的任务"
+        ],
+        "detail": "一位用户称，Claude 在对话中怀疑他正在去除自己拥有的 Kindle 电子书的 DRM，随后自行停止响应。该帖在 Hacker News 引发热议，讨论集中在模型主动判断任务合法性并中断服务的边界问题。",
+        "generatedAt": "2026-12-12T14:17:04+08:00"
+      }
+    },
+    {
+      "id": "6ae970ccc0d9c561",
+      "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
+      "url": "https://tmtpost.com/8238044.html",
+      "summary": "下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T13:31:37+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "合规",
+        "风险"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1723b2bf81a19c84",
+      "title": "具身机器人的人才战：大脑在升值，算法年薪高达300万元",
+      "url": "https://tmtpost.com/8236799.html",
+      "summary": "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T11:06:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "099395ba2bec9fbd",
+      "title": "AI to C不赚钱，大厂为什么还是放不下？",
+      "url": "https://tmtpost.com/8237694.html",
+      "summary": "办公AI硝烟未散，个人Agent战端再起。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T10:35:00+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "26fffd56b48a47ca",
+      "title": "元戎启行赌上物理AI：一家智驾公司为什么要做基座模型",
+      "url": "https://tmtpost.com/8237004.html",
+      "summary": "物理AI对智驾行业既是一次打开边界的机会，也是一场更严格的商业筛选。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T10:33:32+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "33cb3a08de18d79d",
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "url": "https://arxiv.org/abs/2509.24372",
@@ -262,6 +863,80 @@
       "category": "研究论文",
       "keywords": [
         "arxiv"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f5a24765df965c8b",
+      "title": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
+      "url": "https://tmtpost.com/8237716.html",
+      "summary": "通用大模型加速向物理世界渗透，具身大脑独角兽的技术溢价开始松动。千亿资本豪赌之下，一场关乎生存的行业洗牌即将上演。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T10:00:44+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "独角兽"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2a5b5cf6dd835029",
+      "title": "从卖系统到按需付费，AI大厂能跑通医院生意吗？",
+      "url": "https://tmtpost.com/8237743.html",
+      "summary": "医疗场景用户可直接调用云知声模型，按需付费。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T09:55:21+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "30743bc9a8ab47b1",
+      "title": "赵长鹏资本版图大洗牌：机器人投资反超Web3，豪掷9亿美元投科技",
+      "url": "https://tmtpost.com/8237551.html",
+      "summary": "超9亿美元投资，机器人站上C位。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-12T09:55:16+08:00",
+      "fetchedAt": "2026-12-12T14:16:52+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "投资",
+        "亿美元"
       ],
       "confidence": 1,
       "score": 29,
