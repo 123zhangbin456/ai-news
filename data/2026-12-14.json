@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-15T01:43:50+08:00",
+  "updatedAt": "2026-12-15T18:27:16+08:00",
   "items": [
     {
       "id": "ee9a46c1cdcaac1c",
@@ -434,6 +434,44 @@
       }
     },
     {
+      "id": "589d8ede5f99cc31",
+      "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+      "url": "https://oschina.net/news/504295",
+      "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。近日 Casvisor 新增了面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可以经 Casvisor 操作服务器、数据库和 Kubernet...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T22:45:36+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源",
+        "apache"
+      ],
+      "confidence": 0.69,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Casvisor 堡垒机新增 MCP 服务，AI 智能体可操作服务器与数据库",
+        "takeaway": "开源堡垒机 Casvisor 接入 MCP，让 Claude Code、Codex 等智能体在受控环境下操作服务器、数据库和 Kubernetes。",
+        "bullets": [
+          "Casvisor 以 Apache-2.0 协议开源，使用 Go 编写",
+          "新增面向 AI 智能体的 MCP 服务，支持 Claude Code、Codex 等",
+          "智能体可经 Casvisor 操作服务器、数据库和 Kubernetes",
+          "原有命令规则、会话录像、访问申请等审计能力仍在"
+        ],
+        "detail": "Casvisor 是一款开源堡垒机，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，并提供命令规则、会话录像、系统账号托管和访问申请等功能。此次新增面向 AI 智能体的 MCP 服务，Claude Code、Codex 等智能体可通过它操作服务器、数据库和 Kubernetes。",
+        "generatedAt": "2026-12-15T18:27:10+08:00"
+      }
+    },
+    {
       "id": "e92df6d024851bca",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
@@ -504,6 +542,43 @@
       }
     },
     {
+      "id": "ee197bcb9785ad02",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "url": "https://qbitai.com/2026/12/517230.html",
+      "summary": "调库侠的尽头是手搓算子",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T16:29:25+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2万+大学生涌入CANN开源社区，调库侠的尽头是手搓算子",
+        "takeaway": "CANN开源社区吸引超2万名大学生参与开发，说明国产AI底层算子开发正成为学生实践的新入口。",
+        "bullets": [
+          "超2万名大学生加入CANN开源社区参与开发",
+          "社区话题聚焦“手搓算子”，即自己编写底层算子",
+          "反映学生从调用现成库转向深入底层开发",
+          "为国产AI软件栈积累开发者与人才"
+        ],
+        "detail": "量子位报道称，已有2万多名大学生涌入CANN开源社区做开发。文章用“调库侠的尽头是手搓算子”点题，意思是开发者不再只调用现成算子库，而是自己动手编写底层算子。这体现出学生参与国产AI底层软件栈的热情。",
+        "generatedAt": "2026-12-15T18:27:13+08:00"
+      }
+    },
+    {
       "id": "31781cf74e8e4bd4",
       "title": "为什么这家新成立具身智能公司能连获产业方投资？",
       "url": "https://leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
@@ -538,6 +613,115 @@
         ],
         "detail": "慧启动元近日获得多家产业方数千万元新投资，包括上海一家头部具身智能公司。产业方连续下注，并非看中又一个机器人本体演示，而是看好其解决机器人从单机能力走向真实作业的系统问题，即让机器人完成一项完整工作，而非单一动作。",
         "generatedAt": "2026-12-14T12:04:19+08:00"
+      }
+    },
+    {
+      "id": "763f7b94f11864e5",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T20:00:00+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "research"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 发文：AI 研究须由人类主导，不追求完全递归自我改进",
+        "takeaway": "OpenAI 明确 AI 研究仍由人类把关，并放弃完全递归自我改进，意在回应超级智能时代的失控担忧。",
+        "bullets": [
+          "OpenAI 阐述如何让 AI 研究始终处于人类指导之下",
+          "明确表示不会追求完全的递归自我改进",
+          "这是 OpenAI 对超级智能时代人类理解力问题的公开表态"
+        ],
+        "detail": "OpenAI 发布文章，说明其计划如何让 AI 研究保持在人类主导之下，并解释为何不追求完全的递归自我改进。文章聚焦超级智能时代如何保留人类的理解与掌控，属于研究论文性质的立场阐述。",
+        "generatedAt": "2026-12-15T18:27:14+08:00"
+      }
+    },
+    {
+      "id": "5a0174109c7f1ee7",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "url": "https://qbitai.com/2026/12/517193.html",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T15:27:50+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "融资",
+        "轮融资"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "百曜科技半年四轮融资，启动“登月计划”攻坚虚拟细胞",
+        "takeaway": "百曜科技半年内连获四轮融资，并启动“登月计划”攻关虚拟细胞三大难题，显示资本对AI+生命科学的持续押注。",
+        "bullets": [
+          "百曜科技宣布完成连续两轮融资，半年内累计四轮",
+          "同步启动“登月计划”，目标攻克虚拟细胞三座大山",
+          "虚拟细胞是AI与生物计算交叉方向，融资节奏反映赛道热度"
+        ],
+        "detail": "2026年12月14日，百曜科技宣布完成连续两轮融资，半年内融资轮次达到四轮。公司同时启动“登月计划”，瞄准虚拟细胞领域的三大难题展开攻关。",
+        "generatedAt": "2026-12-15T18:27:14+08:00"
+      }
+    },
+    {
+      "id": "b4e8efbf32982191",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://qbitai.com/2026/12/517161.html",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T15:20:58+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "雷鸟创新发布第四代彩色光学系统，光引擎仅0.15cm³",
+        "takeaway": "雷鸟创新推出全球最小量产全彩光引擎，体积仅0.15cm³，或推动消费级AR眼镜进一步轻量化。",
+        "bullets": [
+          "雷鸟创新12月11日举办iO系列技术发布会，正式发布第四代彩色光学系统。",
+          "该系统搭载的全彩光引擎体积仅0.15cm³，号称全球最小量产全彩光引擎。",
+          "光引擎是AR眼镜核心部件，体积缩小有助于降低整机重量与厚度。"
+        ],
+        "detail": "12月11日，消费级AR品牌雷鸟创新在iO系列技术发布会上推出第四代彩色光学系统。其全彩光引擎体积仅0.15cm³，被称为全球最小量产全彩光引擎，有望让AR眼镜更轻更薄。",
+        "generatedAt": "2026-12-15T18:27:15+08:00"
       }
     },
     {
@@ -971,6 +1155,58 @@
         "detail": "Wired 的报道认为，围绕黄仁勋的这场风波是多年酝酿的产物，并非一夜之间发生。文章以分步指南的方式，梳理英伟达与特朗普政府如何共同搭建起一条对华芯片的灰色通道，并从中获利。",
         "generatedAt": "2026-12-15T01:43:49+08:00"
       }
+    },
+    {
+      "id": "a9f6e0c7751ee3d3",
+      "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+      "url": "https://qbitai.com/2026/12/517024.html",
+      "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T12:36:32+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线"
+      ],
+      "confidence": 1,
+      "score": 37,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0d5e0539a9c09388",
+      "title": "SmartCall v2.1.1发布智能IVR升级，AI通话支持流程编排与按键收号",
+      "url": "https://oschina.net/news/504294",
+      "summary": "📖 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话，Java 侧专注呼叫控制、会话编排与业务集成，同时支持端到端实时语音模型。引入依赖、声明一个 Be...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T20:46:57+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "升级",
+        "语音模型"
+      ],
+      "confidence": 0.38,
+      "score": 37,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "04e30bb7381b71a9",
@@ -1725,6 +1961,54 @@
       }
     },
     {
+      "id": "9c6dcac455d4dd97",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T08:00:00+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "customers"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9900110e66556af1",
+      "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+      "url": "https://qbitai.com/2026/12/517059.html",
+      "summary": "新车国内直接挂“尊界”标",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T14:10:51+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "5e154371e573d717",
       "title": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\"",
       "url": "https://leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
@@ -1869,6 +2153,54 @@
       "confidence": 1,
       "score": 32,
       "paperRank": 15,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b14c2b6f4293d599",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T08:00:00+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "tools"
+      ],
+      "confidence": 1,
+      "score": 31,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e7d1442e165695bf",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T08:00:00+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 31,
       "related": [],
       "pushed": false
     },
@@ -2234,6 +2566,105 @@
       "pushed": false
     },
     {
+      "id": "f33ee04d5b0f9dc4",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://qbitai.com/2026/12/517224.html",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T15:38:20+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "804a76cbf42aea72",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "url": "https://qbitai.com/2026/12/517194.html",
+      "summary": "“智效比”是模型落地的关键",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T15:28:29+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "榜单"
+      ],
+      "confidence": 0.5,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "67ac47614e29d0aa",
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "url": "https://qbitai.com/2026/12/517135.html",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T15:10:12+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力",
+        "GPU"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0080dde62f3b5398",
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "url": "https://qbitai.com/2026/12/517110.html",
+      "summary": "告别Session牢笼",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T14:40:07+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "fca28a214c1b09c6",
       "title": "AI is writing the equivalent of the public internet every 15 days",
       "url": "https://sid.ai/research/llm-output-vs-human-text",
@@ -2277,6 +2708,31 @@
       "category": "其他",
       "keywords": [],
       "confidence": 0,
+      "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1d702b56ba8147e1",
+      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+      "url": "https://qbitai.com/2026/12/517036.html",
+      "summary": "让Agent主动适应人的习惯",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T12:51:49+08:00",
+      "fetchedAt": "2026-12-15T18:26:52+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品"
+      ],
+      "confidence": 1,
       "score": 28,
       "related": [],
       "pushed": false
