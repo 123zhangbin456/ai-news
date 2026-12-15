@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T18:27:18+08:00",
+  "updatedAt": "2026-12-15T23:50:59+08:00",
   "items": [
     {
       "id": "d8bc73b015cf8c9a",
@@ -453,6 +453,42 @@
       }
     },
     {
+      "id": "9eb48f9693ecf948",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T20:24:20+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 支持在 iOS 和 Android 上创建自定义小组件",
+        "takeaway": "Claude 让用户直接在手机上生成可运行的小组件，无需上架应用商店，降低了个人做小工具的门槛。",
+        "bullets": [
+          "Claude 新增 iOS 与 Android 自定义小组件功能",
+          "小组件本质是设备端运行的迷你应用",
+          "无需提交应用商店即可使用，降低分发门槛"
+        ],
+        "detail": "Claude 现在允许用户在 iOS 和 Android 设备上创建自定义小组件。这些小组件相当于在设备本地运行的迷你应用，用户不必把它们提交到应用商店就能使用。",
+        "generatedAt": "2026-12-15T23:50:48+08:00"
+      }
+    },
+    {
       "id": "1efe026272133541",
       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
@@ -487,6 +523,81 @@
         ],
         "detail": "Perplexity 在新一轮融资中估值达到 350 亿美元，英伟达也参与其中。报道指出，该公司从消费级搜索转向企业级 AI 的调整正在见效。",
         "generatedAt": "2026-12-15T18:27:06+08:00"
+      }
+    },
+    {
+      "id": "310cdff0179f616c",
+      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+      "url": "https://ifanr.com/1701553",
+      "summary": "AI 可以越来越复杂，但使用 AI 应该越来越简单。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T21:13:03+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-6.3 Astra 发布：AI 越来越复杂，用起来却越来越简单",
+        "takeaway": "爱范儿认为新模型发布后不必急着学 AI，因为使用门槛正在降低，重点从“学工具”转向“用工具”。",
+        "bullets": [
+          "GPT-6.3 Astra 发布，爱范儿给出使用体验观点",
+          "作者认为 AI 能力变复杂，但使用应越来越简单",
+          "结论是不必急着学 AI，门槛降低后更易上手"
+        ],
+        "detail": "爱范儿在 GPT-6.3 Astra 发布后提出一个观点：模型本身可以越来越复杂，但用户使用 AI 的方式应该越来越简单。因此作者认为，普通人不必急着去学 AI，等工具把复杂度藏起来，直接用就行。",
+        "generatedAt": "2026-12-15T23:50:49+08:00"
+      }
+    },
+    {
+      "id": "0f14ce5d69155a1c",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T23:11:14+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "chips",
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达据报暂停多款AI芯片对华出货",
+        "takeaway": "即便现行美国出口管制允许销售，英伟达仍主动暂停部分AI芯片对华发货，值得关注。",
+        "bullets": [
+          "英伟达暂停多款AI芯片对华出货",
+          "这些芯片按现行美国出口管制本可合法销售",
+          "暂停原因未披露，或影响中国客户供货节奏"
+        ],
+        "detail": "据报道，英伟达已暂停向中国发运多款AI芯片。值得注意的是，按现行美国出口管制法规，这些芯片在技术上仍属可售范围。目前暂停的具体原因尚未公开。",
+        "generatedAt": "2026-12-15T23:50:49+08:00"
       }
     },
     {
@@ -525,6 +636,45 @@
         ],
         "detail": "DeepSeek V4.1 Flash 昨晚更新至 1214 版本，官方网页端、App 和 API 已同步切换，调用方式无需改动。此次更新重点增强 CUA（Computer Use Agent）能力，模型可借助 Agent 框架在后台使用电脑、读取屏幕信息并完成一系列操作，替用户执行长程复杂任务。",
         "generatedAt": "2026-12-15T18:27:08+08:00"
+      }
+    },
+    {
+      "id": "2451a939ecd75c64",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T22:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "users",
+        "tools",
+        "ads"
+      ],
+      "confidence": 0.17,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具",
+        "takeaway": "YC 支持的 Freebuff 获 1500 万美元融资，用广告变现免费 AI 工具，已有百万用户。",
+        "bullets": [
+          "Freebuff 完成 1500 万美元融资，由 Y Combinator 支持",
+          "公司称已有 100 万用户，年化收入 750 万美元",
+          "核心模式是广告收入补贴免费 AI 工具",
+          "该模式能否持续，取决于广告变现效率"
+        ],
+        "detail": "Freebuff 是一家获得 Y Combinator 支持的初创公司，宣布完成 1500 万美元融资。公司表示目前拥有 100 万用户，年化收入达到 750 万美元，其思路是用广告收入来支撑免费 AI 工具的使用。",
+        "generatedAt": "2026-12-15T23:50:50+08:00"
       }
     },
     {
@@ -743,6 +893,43 @@
       }
     },
     {
+      "id": "46c4ffed38feab4a",
+      "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+      "url": "https://leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+      "summary": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；面对陌生技能，看一条人类示范视频就能上手，One-Shot成功率从0%升到70%；端侧单次推理100毫…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T17:32:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.4,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "大晓机器人开源 Kairos 3.2：为物理智能体原生设计的世界动作模型",
+        "takeaway": "具身行业首个原生面向物理智能体的世界动作基础模型开源，真机少样本成功率从 46.4% 升至 75%。",
+        "bullets": [
+          "大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2）",
+          "双脑架构中作为 System 1 在端侧实时闭环，自主判断何时请云端介入",
+          "20 万小时第一视角视频、22.9 亿条多粒度指令树预训练",
+          "真机少样本成功率 46.4%→75%，陌生技能 One-Shot 0%→70%"
+        ],
+        "detail": "大晓机器人近日发布并开源开悟世界模型 3.2（Kairos 3.2），称其为具身行业首个为物理智能体原生设计的世界动作基础模型。它在双脑协同架构中充当 System 1，在端侧实时闭环运行，执行 System 2 下发的多粒度指令，并自行判断何时需要云端介入。模型用 20 万小时第一视角视频和 22.9 亿条多粒度指令",
+        "generatedAt": "2026-12-15T23:50:51+08:00"
+      }
+    },
+    {
       "id": "3d7072f02fe1abe0",
       "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
       "url": "https://tmtpost.com/8239965.html",
@@ -816,6 +1003,76 @@
       }
     },
     {
+      "id": "cb009366685fc793",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T20:41:58+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英国 CMA 要求 WhatsApp 向第三方 AI 助手开放",
+        "takeaway": "Meta 封禁 Instinct 后，英国监管机构介入，要求 WhatsApp 在调查期间允许竞品 AI 助手接入。",
+        "bullets": [
+          "CMA 要求 Meta 在调查期间允许竞品 AI 助手接入 WhatsApp",
+          "此前 WhatsApp 封禁了 AI 助手 Instinct",
+          "监管介入可能影响 WhatsApp 对第三方 AI 的开放策略"
+        ],
+        "detail": "英国竞争与市场管理局（CMA）表示，在调查进行期间，Meta 必须允许竞争对手的 AI 助手在 WhatsApp 上运行。此前 WhatsApp 封禁了 AI 助手 Instinct，引发监管关注。",
+        "generatedAt": "2026-12-15T23:50:50+08:00"
+      }
+    },
+    {
+      "id": "2c1e0c6802bfce32",
+      "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+      "url": "https://tmtpost.com/8241990.html",
+      "summary": "DeepSeek confirmed for the first time that it had trained its model using Huawei chips.",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T22:00:22+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chips"
+      ],
+      "confidence": 0.5,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek 首次确认用华为芯片训练模型",
+        "takeaway": "国产算力替代迈出关键一步，DeepSeek 首次公开承认用华为芯片训练模型。",
+        "bullets": [
+          "DeepSeek 首次确认模型训练使用华为芯片",
+          "此前外界对国产芯片能否支撑大模型训练存疑",
+          "消息或推动国产算力在 AI 训练场景的应用"
+        ],
+        "detail": "DeepSeek 首次对外确认，其模型训练使用了华为芯片。此前业界普遍关注国产芯片能否承担大模型训练任务，这一表态为国产算力在 AI 训练环节的落地提供了实际案例。",
+        "generatedAt": "2026-12-15T23:50:51+08:00"
+      }
+    },
+    {
       "id": "2cb71b43c727eb07",
       "title": "国行“Apple 智能”正式上线",
       "url": "https://oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
@@ -851,6 +1108,157 @@
         ],
         "detail": "苹果在 12 月 15 日随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 更新，向中国用户推出首批 Apple 智能功能。这些功能由苹果自建的生成式模型驱动，同时苹果与阿里巴巴合作，在部分体验中引入千问支持，用户可在 Siri、写作工具等场景直接使用。",
         "generatedAt": "2026-12-15T18:27:12+08:00"
+      }
+    },
+    {
+      "id": "6276ecf02783ca15",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T14:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "enterprise"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "企业AI使用量翻倍，领先者与落后者差距拉大",
+        "takeaway": "OpenAI称2026年企业AI使用量翻倍、智能体跨行业普及，企业间AI能力差距正在扩大。",
+        "bullets": [
+          "2026年企业AI使用量增长超过一倍",
+          "AI智能体已扩散到多个行业",
+          "前沿企业与普通企业的差距同步拉大",
+          "OpenAI建议企业为2027年智能体化做准备"
+        ],
+        "detail": "OpenAI表示，2026年企业使用AI的规模增长了一倍以上，AI智能体也开始进入各行各业。与此同时，领先企业与落后企业之间的差距在扩大。OpenAI还介绍了前沿企业如何落地AI，并给出面向2027年“智能体企业”的准备建议。",
+        "generatedAt": "2026-12-15T23:50:52+08:00"
+      }
+    },
+    {
+      "id": "e0427af0447aa0de",
+      "title": "百川智能联手中再寿险发布个体保险风险预测大模型，推动健康险迈向“前置风险减量”新阶段",
+      "url": "https://leiphone.com/category/industrynews/V5jshch7g8z93TGR.html",
+      "summary": "12月12日，在南开大学主办、中再寿险承办的“保险与精算四十人论坛2026年会分论坛”上，百川智能与中再寿险联合发布“个体保险风险预测大模型”及“先见-智能体”应用。基于百川生命世界模型，双方在保险场景中率先实现从传统群体风险预测向精细化个体风险预测的跨越，标志着商业健康险正加速走出“事后理赔”与“严苛筛选”的传统路径，迈向“个体风险量化+前置健康干预”的主动风险减量新阶段。破局群体精算：生命世界模型重塑健康险全链路范式继今年7月29日签署合作框架协议后仅四个多月，百川智能与…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T17:12:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "百川智能联手中再寿险发布个体保险风险预测大模型",
+        "takeaway": "健康险从群体精算转向个体风险量化，推动前置健康干预与风险减量。",
+        "bullets": [
+          "百川智能与中再寿险联合发布个体保险风险预测大模型及“先见-智能体”应用。",
+          "基于百川生命世界模型，保险场景首次实现从群体到个体的精细化风险预测。",
+          "商业健康险有望走出事后理赔与严苛筛选，转向主动风险减量。"
+        ],
+        "detail": "12月12日，在南开大学主办的保险与精算论坛分论坛上，百川智能与中再寿险联合发布“个体保险风险预测大模型”和“先见-智能体”。双方基于百川生命世界模型，把保险风险预测从群体精算推进到个体量化，推动健康险从“事后理赔”转向“前置健康干预”。",
+        "generatedAt": "2026-12-15T23:50:52+08:00"
+      }
+    },
+    {
+      "id": "12698945473070c3",
+      "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+      "url": "https://tmtpost.com/8241782.html",
+      "summary": "交易对价5.46亿元，天承科技2025年营收才4.71亿元。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T20:22:11+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "收购",
+        "并购",
+        "亿元",
+        "股权"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "天承科技5.46亿溢价753%收购慧科高新70%股权，押注AI PCB电镀添加剂",
+        "takeaway": "天承科技以远超自身营收的对价收购慧科高新，意在切入AI PCB电镀添加剂赛道，但高溢价带来整合与回报风险。",
+        "bullets": [
+          "交易对价5.46亿元，收购慧科高新70%股权，溢价率高达753%",
+          "天承科技2025年营收仅4.71亿元，收购金额超过其全年营收",
+          "标的聚焦AI PCB电镀添加剂，交易意在卡位AI硬件上游材料"
+        ],
+        "detail": "天承科技宣布以5.46亿元收购慧科高新70%股权，溢价753%。而公司2025年营收只有4.71亿元，这笔交易对价已超过其全年收入。慧科高新主营AI PCB电镀添加剂，天承科技借此押注AI硬件上游材料，但高溢价也意味着后续整合和业绩兑现压力不小。",
+        "generatedAt": "2026-12-15T23:50:52+08:00"
+      }
+    },
+    {
+      "id": "c90a81cb559a5f84",
+      "title": "QuestMobile：Personal Agent正成AI应用下一站，灵光2.0入选国内代表案例",
+      "url": "https://leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html",
+      "summary": "12月15日，知名数据监测机构QuestMobile发布《2026-2027年度中国互联网核心趋势报告》。报告认为，2026年AI应用正从通用问答、单次交付的“响应式服务”，向更强调长期记忆、后台运行和持续执行的“主动式服务”演进。Personal Agent是这一趋势的核心，蚂蚁集团旗下灵光App是这一趋势的典型样本，并入选国内代表案例。报告还显示，灵光App周活跃用户规模跻身行业前十。 QuestMobile在报告中对两种主流Agent进行了界定：以豆包、千问为代表的通用…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T16:43:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "应用",
+        "案例",
+        "app"
+      ],
+      "confidence": 0.7,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "QuestMobile：Personal Agent成AI应用下一站，灵光2.0入选代表案例",
+        "takeaway": "QuestMobile年度报告指出AI应用正从响应式问答转向主动式服务，蚂蚁灵光App入选Personal Agent代表案例。",
+        "bullets": [
+          "QuestMobile发布2026-2027年度中国互联网核心趋势报告",
+          "报告认为AI应用正从通用问答转向长期记忆、后台运行的主动式服务",
+          "蚂蚁集团灵光App入选国内Personal Agent代表案例",
+          "灵光App周活跃用户规模跻身行业前十"
+        ],
+        "detail": "QuestMobile在12月15日发布的年度报告中判断，2026年AI应用将从单次交付的“响应式服务”转向强调长期记忆和持续执行的“主动式服务”，Personal Agent是核心方向。报告将蚂蚁集团旗下灵光App列为国内典型样本，并显示其周活跃用户已进入行业前十。",
+        "generatedAt": "2026-12-15T23:50:53+08:00"
       }
     },
     {
@@ -1015,6 +1423,184 @@
       "pushed": false
     },
     {
+      "id": "ba2aeecae33d96a7",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T23:47:52+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Ash 用 8GB Jetson 驱动真实机械臂，技能来自仿真训练",
+        "takeaway": "仿真学到的技能可直接部署到低算力边缘设备，机器人落地门槛有望降低。",
+        "bullets": [
+          "Ash 在 8GB 显存的 Jetson 上驱动真实机械臂",
+          "机械臂技能先在仿真环境中学习获得",
+          "低算力边缘设备即可运行，无需高端 GPU"
+        ],
+        "detail": "Hugging Face 分享的案例显示，名为 Ash 的系统能在仅 8GB 的 Jetson 设备上控制真实机械臂，所用技能是在仿真中训练出来的。这说明仿真到现实的迁移可以在低算力硬件上实现。",
+        "generatedAt": "2026-12-15T23:50:53+08:00"
+      }
+    },
+    {
+      "id": "7b1a45eb0a6a905c",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T23:13:08+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Hugging Face 谈如何构建稳健、可适配领域的表格基础模型",
+        "takeaway": "表格数据长期缺少通用基础模型，这篇内容聚焦如何让表格基础模型更稳健、更能适配不同业务领域。",
+        "bullets": [
+          "主题是表格基础模型的稳健性与领域适配",
+          "来源为 Hugging Face，属技术分享类内容",
+          "面向表格数据场景，与结构化数据分析相关"
+        ],
+        "detail": "原文只有标题、没有摘要，因此只能确认主题方向：讨论如何构建在真实业务中更稳健、并能针对特定领域做适配的表格基础模型。表格数据在金融、医疗、运营等场景广泛存在，但相比文本和图像，通用预训练模型仍不成熟，这类工作值得关注。",
+        "generatedAt": "2026-12-15T23:50:53+08:00"
+      }
+    },
+    {
+      "id": "c8211fa74e7c9d8d",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T20:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "data centers"
+      ],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Neuralwatt 称软件可让数据中心推理容量翻倍，无需新建电厂",
+        "takeaway": "Neuralwatt 推出软件，宣称能让现有数据中心在不增加供电的情况下承载两倍推理量，直击 AI 算力电力瓶颈。",
+        "bullets": [
+          "Neuralwatt 发布软件，称可让现有数据中心推理容量翻倍",
+          "无需新增发电设施，直接缓解 AI 算力电力瓶颈",
+          "若效果属实，将降低推理扩容成本与时间"
+        ],
+        "detail": "Neuralwatt 开发了一款软件，声称能让当前的数据中心在不增加额外电力的情况下，处理两倍的推理任务。这针对的是 AI 推理扩张中日益突出的供电限制问题。",
+        "generatedAt": "2026-12-15T23:50:54+08:00"
+      }
+    },
+    {
+      "id": "6e452163a4416fe8",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects t…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T20:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "series"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2026年AI娱乐仍太粗糙：讨论多、成品少",
+        "takeaway": "AI娱乐从概念走向实际项目，但成品质量仍显粗糙，行业尚未真正成熟。",
+        "bullets": [
+          "去年关于AI改造好莱坞的讨论远多于实际作品",
+          "2026年多家工作室和科技公司推出了AI项目",
+          "整体质量仍被评价为“太粗糙”，难以服众"
+        ],
+        "detail": "去年，人们谈论生成式AI如何改变好莱坞，远多于真正用这项技术拍出的电影或剧集。到了2026年，多家工作室和科技公司确实推出了相关项目，但整体成品仍显得粗糙，说明AI娱乐离成熟还有距离。",
+        "generatedAt": "2026-12-15T23:50:55+08:00"
+      }
+    },
+    {
+      "id": "ecb4fbc011f60f7b",
+      "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
+      "url": "https://leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
+      "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本关注的…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T18:45:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "融资",
+        "亿元"
+      ],
+      "confidence": 0.75,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "智驾重卡盈利未跑通，新一轮入局潮却已开始",
+        "takeaway": "干线无人驾驶卡车盈利模式尚未验证，但新老玩家正集中涌入，值得关注行业是否迎来拐点。",
+        "bullets": [
+          "易博图成立9个月完成近4亿元融资，运营重卡超100辆",
+          "斯年智驾从港口无人驾驶转向跨境干线物流",
+          "卓驭科技入局不到一年，合作覆盖六大头部重卡品牌",
+          "行业人士质疑：为何此时集中做干线运营"
+        ],
+        "detail": "多位自动驾驶从业者注意到，近期多家智驾卡车公司集中布局干线运营。易博图成立仅9个月就完成两轮近4亿元融资，运营重卡已超100辆；斯年智驾从港口业务转向跨境干线物流；卓驭科技入局不到一年，客户已覆盖国内六大重卡品牌。",
+        "generatedAt": "2026-12-15T23:50:55+08:00"
+      }
+    },
+    {
       "id": "6b47347d51fbf3ad",
       "title": "Is insurance the answer?",
       "url": "https://openai.com/index/is-insurance-the-answer",
@@ -1112,6 +1698,116 @@
       "pushed": false
     },
     {
+      "id": "888e719ecb36fe38",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify spe…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T19:30:59+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "trend",
+        "warns"
+      ],
+      "confidence": 0.33,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "富士警告：AI 写的相机固件别乱刷",
+        "takeaway": "AI 编程工具让自制相机固件流行，富士发声明劝阻用户改装，安全风险成焦点。",
+        "bullets": [
+          "AI 编程工具普及，自制相机固件在摄影圈走红",
+          "富士周一发声明，警告用户不要改装固件",
+          "厂商态度明确，第三方固件可能带来风险"
+        ],
+        "detail": "随着 AI 编程工具门槛降低，给相机写自定义固件的玩法迅速流行。富士周一发布声明，提醒用户改装固件存在风险，劝大家别跟风。",
+        "generatedAt": "2026-12-15T23:50:56+08:00"
+      }
+    },
+    {
+      "id": "4bc745cfc6c0be53",
+      "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+      "url": "https://leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
+      "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长时间…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T18:40:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Waymo虚拟里程超200亿英里，世界模型成自动驾驶新基建",
+        "takeaway": "Waymo虚拟里程是真路的74倍，说明世界模型正成为自动驾驶研发的关键基础设施。",
+        "bullets": [
+          "截至2026年6月，Waymo全无人驾驶真实里程2.713亿英里，虚拟里程超200亿英里。",
+          "虚拟场景让AI反复经历现实中难采集的长尾事件，并测试不同驾驶决策。",
+          "今年2月Waymo发布World Model，支持场景控制、多传感器数据生成与决策推演。"
+        ],
+        "detail": "Waymo截至2026年6月的全无人驾驶真实里程为2.713亿英里，虚拟世界里程超过200亿英里，是前者的74倍。自动驾驶公司用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件并测试不同决策，这要求虚拟世界能生成场景并模拟交通参与者行为，世界模型因此成为重要基础设施。今年2月Waymo发布World Mod",
+        "generatedAt": "2026-12-15T23:50:56+08:00"
+      }
+    },
+    {
+      "id": "dce67f64f9bde8cb",
+      "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+      "url": "https://leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
+      "summary": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著能力断层：识别目标不等于理解真实接触，规划动作不等于稳定执行，精彩演示更不等于长期可靠落地。中国信通院《具身智能发展报告2026》点明产业转向：具身智能正在从舞台式展示，迈向常态化作业模式。它所折射的，不只是算法与硬件的比拼，更是感知、预测…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T17:59:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 0.5,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "算力堆不出开放世界：具身智能2026年面临现实考题",
+        "takeaway": "具身智能正从舞台演示转向常态化作业，但物理世界的噪声与扰动暴露了能力断层，堆算力解决不了。",
+        "bullets": [
+          "大模型在语言、图像、推理上持续突破，人形机器人仿真演示不断升级",
+          "脱离预设条件进入真实物理环境后，识别、规划与执行出现明显断层",
+          "中国信通院报告指出产业正从舞台式展示转向常态化作业",
+          "竞争焦点从算法与硬件比拼，转向感知、预测等综合能力"
+        ],
+        "detail": "2026年，AI迎来能力边界的检验。大模型和仿真环境中的机器人演示都很亮眼，但一旦进入充满噪声、参数漂移和动态扰动的真实物理世界，识别目标不等于理解接触，规划动作不等于稳定执行。中国信通院《具身智能发展报告2026》指出，具身智能正从舞台式展示迈向常态化作业，考验的不只是算法和硬件。",
+        "generatedAt": "2026-12-15T23:50:56+08:00"
+      }
+    },
+    {
       "id": "db6bca1ec74eb5b8",
       "title": "Likely reasons your Cursor .mdc rule isn't loading: a short checklist",
       "url": "https://forum.cursor.com/t/likely-reasons-your-cursor-mdc-rule-isnt-loading-a-short-checklist/180699",
@@ -1170,6 +1866,42 @@
       "score": 38,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "08c0b2af975c7644",
+      "title": "碳硅道统｜全维推演（18）‑有生于无：有限智能的显化‑背景元认知与文明‑碳硅共生的全维终极推演",
+      "url": "https://leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html",
+      "summary": "人类文明一路走来，始终缠绕一组古老追问：我们究竟该如何看待眼前可看见、可触碰的“实有”，以及那些隐于背后、不可直接捕捉的“背景、条件、潜能”？ 古代东西方思想围绕“有”与“无”展开漫长思辨；近代粒子物理、量子场论、复杂系统科学刷新人类对物质与实在的理解；而今天，大模型、异构算力、碳硅混合系统到来，又把这套古老命题，扔到了数字文明的现实台面。很多解读容易滑向两种简化叙事： 一种是把这套思辨包装成“东方古智慧预先证明现代物理”，直接把道家之“无”、佛家之“空”等价于量子真空，把类…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T18:02:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 0.25,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "碳硅共生：从“有生于无”看有限智能的显化",
+        "takeaway": "文章借“有与无”的古老思辨，讨论大模型与碳硅混合系统如何让潜能显化为现实，提醒别把东方哲学简单等同于量子物理。",
+        "bullets": [
+          "以“有生于无”为线索，串联东西方思想与粒子物理、复杂系统科学。",
+          "把大模型、异构算力、碳硅混合系统放进“背景与潜能”的框架讨论。",
+          "批评两种简化叙事：古智慧“预先证明”现代物理，或把“无”“空”直接等同于量子真空。"
+        ],
+        "detail": "文章从人类对“实有”与“背景、条件、潜能”的追问出发，回顾古代东西方关于“有”“无”的思辨，以及近代物理和复杂系统科学对实在的刷新。作者认为，大模型与碳硅混合系统把这一古老命题带进数字文明现实，并提醒不要用“东方智慧证明现代物理”这类简化叙事来解读。",
+        "generatedAt": "2026-12-15T23:50:57+08:00"
+      }
     },
     {
       "id": "20e7485230e4f27f",
@@ -1645,6 +2377,32 @@
       "pushed": false
     },
     {
+      "id": "65a02cc851f64b34",
+      "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+      "url": "https://leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+      "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用用AI整理数 GB的音视频或大体积资料时，…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T20:56:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出",
+        "上线"
+      ],
+      "confidence": 0.14,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "159b9c9c724dd41e",
       "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
       "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
@@ -1691,6 +2449,107 @@
       ],
       "confidence": 0.33,
       "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d28c1a8d65b848a2",
+      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+      "url": "https://leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+      "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，公开照片也寥寥无几。然而，在与雷峰网的交流中…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T18:53:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "CEO"
+      ],
+      "confidence": 0.25,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a2d35b94268effd5",
+      "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+      "url": "https://leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html",
+      "summary": "在当下的舆论场，讨论AI、脑机混合实验、超原子这类前沿话题，很容易滑入两个极端。一派是技术狂热叙事：把模型输出结果直接当作已经实现的终极现实。诸如“AI已经独立完成重大数学猜想证明”“体外神经元实验宣告碳硅混合生命诞生”“新型团簇材料即将颠覆全部工业体系”这类说法不断流传，仿佛硅基文明的新纪元已经到来。另一派是全盘消解的否定叙事：将大模型简单定性为“只是统计文字拼接”，无视现实发生的能力跃迁，把所有实验室前沿探索一概归为噱头，直接封死技术向前演化的可能性。两种立场看似完全对立…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T18:03:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "实验"
+      ],
+      "confidence": 1,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "10ff91729c9eb3e0",
+      "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+      "url": "https://leiphone.com/category/industrynews/Ff4S3Rr26FP2mfFD.html",
+      "summary": "副标题：从快照拟合走向多尺度动态适配研究边界说明：文中“生物钟”“十二时序脉法”“春生夏长、秋收冬藏”“逢盛而进、逢衰而藏”，属于多时间尺度状态建模、阶段识别与策略调节的工程-认知隐喻，不赋予硅基主观意识、情绪与生命意志。X-Y-Z三维分析框架、Y轴内生时序驱动为可编码、可拆解、可证伪的待实证研究假说，尚未经过大规模产业落地与司法实践检验，不代表既定行业标准。“十二时序脉法”为概念索引框架，其完整形式化定义、指标映射规则归入独立技术附件，正文不作固化定义。 2026年，整个人…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T17:58:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究",
+        "实证"
+      ],
+      "confidence": 0.4,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "4242d38097fab448",
+      "title": "AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？",
+      "url": "https://leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html",
+      "summary": "作者 | 陈悦琳编辑 | 包永刚 AI推高了存储需求，却没有让所有存储产品同步进入紧缺周期。在全球高科技产业研究机构TrendForce集邦咨询主办的“MTS 2027存储产业趋势研讨会”期间，皇虎测试董事长赖俊生透露，过去国内头部企业引入一家新供应商，通常需要三至六个月验证；去年以来，随着缺货持续，部分现货供应商最快几天即可进入采购名单。供应链的变化反映了市场对DRAM的渴求，也成为AI服务器需求持续增长的一个缩影。集邦咨询预计，2027年全球DRAM供需缺口将进一步扩大。…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T16:26:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "趋势"
+      ],
+      "confidence": 0.33,
+      "score": 33,
       "related": [],
       "pushed": false
     },
@@ -1845,6 +2704,31 @@
       "pushed": false
     },
     {
+      "id": "8410d34144d259fb",
+      "title": "从制造到调用，187页报告，拆解中美算力布局",
+      "url": "https://tmtpost.com/8239519.html",
+      "summary": "73倍、11倍和8倍。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T21:51:56+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "d74d560a51a55fef",
       "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
       "url": "https://ifanr.com/1701474",
@@ -1916,6 +2800,58 @@
       "pushed": false
     },
     {
+      "id": "a9b3ed7099bc8f06",
+      "title": "Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.20734",
+      "summary": "arXiv:2612.20734v1 Announce Type: cross Abstract: Many ways of aligning an embodied agent with human input, including behavior cloning, inverse reinforcement learning, preference fine-tuning, and fixed-blend shared autonomy, reduce the ques…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 28,
+      "paperRank": 12,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2aced33924adad8e",
+      "title": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
+      "url": "https://arxiv.org/abs/2605.30159",
+      "summary": "arXiv:2605.30159v2 Announce Type: replace Abstract: Memory-augmented LLM agents tackle complex long-horizon tasks by recursively summarizing interaction trajectories into compact memory. However, existing approaches typically train these me…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 28,
+      "paperRank": 12,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "d56d88630d630d24",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
@@ -1941,6 +2877,32 @@
       "pushed": false
     },
     {
+      "id": "87b6e803f7c8975e",
+      "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
+      "url": "https://arxiv.org/abs/2612.20052",
+      "summary": "arXiv:2612.20052v1 Announce Type: new Abstract: Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickm…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 12,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "bb18d9852ed181ec",
       "title": "LLM Memory Calculator",
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
@@ -1960,6 +2922,448 @@
       "keywords": [],
       "confidence": 0,
       "score": 23,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "dc8a33084eaa7f82",
+      "title": "One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.21623",
+      "summary": "arXiv:2612.21623v1 Announce Type: cross Abstract: On-policy distillation (OPD) improves small vision-language models (VLMs) on multimodal reasoning by scoring student-generated rollouts, and visual OPD methods further contrast original and …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 15,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "125c4a2e7cf5df70",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "url": "https://arxiv.org/abs/2612.22025",
+      "summary": "arXiv:2612.22025v1 Announce Type: cross Abstract: We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities. Building …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 15,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1ee437d60ed5c42d",
+      "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+      "url": "https://arxiv.org/abs/2612.20577",
+      "summary": "arXiv:2612.20577v1 Announce Type: new Abstract: Multi-agent debate (MAD) is considered a promising inference-time approach for improving large language model reasoning. Yet it remains unclear whether its gains arise from agent debate or mer…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "731f4d8fd2d569a5",
+      "title": "Treating Reasoning as a Cost in Open-World Agentic Planning",
+      "url": "https://arxiv.org/abs/2612.20708",
+      "summary": "arXiv:2612.20708v1 Announce Type: new Abstract: LLMs can flexibly control web and software agents, but invoking them at each decision incurs token, latency, and stochastic reasoning costs. We ask when LLM reasoning is useful in sequential d…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "24bb81f7ac1a5908",
+      "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
+      "url": "https://arxiv.org/abs/2612.20946",
+      "summary": "arXiv:2612.20946v1 Announce Type: new Abstract: Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP)…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1e729492f66f1cbf",
+      "title": "WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them",
+      "url": "https://arxiv.org/abs/2612.21440",
+      "summary": "arXiv:2612.21440v1 Announce Type: new Abstract: A control policy trained on one robot usually fails on a changed one. Two recent ideas repair such a policy from opposite ends: language-model agents that edit its weights, and gradient-based …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3a55989b613b5137",
+      "title": "RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning",
+      "url": "https://arxiv.org/abs/2612.21481",
+      "summary": "arXiv:2612.21481v1 Announce Type: new Abstract: Ecological reasoning requires synthesizing habitat imagery with species observations and revising conclusions when evidence shifts. Yet static benchmarks cannot tell whether a multimodal model…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a79921658f4800e7",
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "url": "https://arxiv.org/abs/2612.22462",
+      "summary": "arXiv:2612.22462v1 Announce Type: new Abstract: Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial proces…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8eae2f5e2479a2db",
+      "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
+      "url": "https://arxiv.org/abs/2612.22656",
+      "summary": "arXiv:2612.22656v1 Announce Type: new Abstract: Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital ma…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "65e883d22c0343c4",
+      "title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing",
+      "url": "https://arxiv.org/abs/2612.19633",
+      "summary": "arXiv:2612.19633v1 Announce Type: cross Abstract: Language-model agents can now edit the weights of another network directly, without an optimizer. On a small reasoning model, such edits end or prevent many of the repetition loops that run …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "321227fa2144e4dc",
+      "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+      "url": "https://arxiv.org/abs/2612.20788",
+      "summary": "arXiv:2612.20788v1 Announce Type: cross Abstract: Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency. Model collaboration offers a p…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5dae637bcb008b2b",
+      "title": "From Pixels to Structure: Compact State-Space Memory for Video World Models",
+      "url": "https://arxiv.org/abs/2612.21326",
+      "summary": "arXiv:2612.21326v1 Announce Type: cross Abstract: Video world models predicting agent views should have effective memory of the space. Past image views offer abundant visual evidence for the world but each capturing only a partial view, req…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5f02c2895ad0a5a2",
+      "title": "RTP: Recall Then Prune for the Recall-Interference Paradox in High-Resolution MLLMs",
+      "url": "https://arxiv.org/abs/2612.21645",
+      "summary": "arXiv:2612.21645v1 Announce Type: cross Abstract: Fine-grained reasoning in high-resolution images requires multimodal large language models (MLLMs) to locate small, question-relevant regions without overwhelming the final decoder. When a s…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ba1f68b9c8bbcd3d",
+      "title": "Fish Audio Realtime1-Mini Technical Report",
+      "url": "https://arxiv.org/abs/2612.21664",
+      "summary": "arXiv:2612.21664v1 Announce Type: cross Abstract: We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3ebddab25c70b0e2",
+      "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.22655",
+      "summary": "arXiv:2612.22655v1 Announce Type: cross Abstract: Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action. However, when these systems are deployed on resource-constrained edge devices, small visi…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "479a1530dd93b4cc",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "url": "https://arxiv.org/abs/2612.22951",
+      "summary": "arXiv:2612.22951v1 Announce Type: cross Abstract: We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and k…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "6401e91c27a5a532",
+      "title": "Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark",
+      "url": "https://arxiv.org/abs/2505.17512",
+      "summary": "arXiv:2505.17512v3 Announce Type: replace Abstract: Concepts serve as fundamental abstractions that support human reasoning and categorization. However, it remains unclear whether large language models truly capture such conceptual structur…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T13:00:00+08:00",
+      "fetchedAt": "2026-12-15T23:50:35+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 22,
+      "paperRank": 11,
       "related": [],
       "pushed": false
     }
