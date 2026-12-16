@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T14:15:02+08:00",
+  "updatedAt": "2026-12-16T17:39:19+08:00",
   "items": [
     {
       "id": "bbfca3f0a17d9ced",
@@ -183,6 +183,44 @@
         ],
         "detail": "OpenAI 推出了一套由 AI 驱动的性能工厂，用来保障 ChatGPT 的高速与稳定运行。这意味着 AI 不仅服务用户，也开始参与自身基础设施的性能调优。",
         "generatedAt": "2026-12-16T14:14:49+08:00"
+      }
+    },
+    {
+      "id": "26df73c11894da1c",
+      "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
+      "url": "https://leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+      "summary": "要闻提示 1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户 3.充电宝登机新规征求意见：明年仅有3C认证或不能登机 4.红果短剧试推“付费免广告”：优惠价1.9元1天 5.DeepSeek近15天内5次故障，网友：能不能支棱起来 6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理 7.存储涨价波及手持云台！影石Luna系列正式涨价，最高上涨200元 8.曝英伟达罕见允…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:57:00+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线",
+        "DeepSeek"
+      ],
+      "confidence": 0.33,
+      "score": 54,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "深圳公司全面转型AI全员协商解约；国行Apple智能上线",
+        "takeaway": "一家深圳公司为全面转型AI与全员协商解除劳动关系，同时国行Apple智能正式上线，AI落地与组织调整同步加速。",
+        "bullets": [
+          "深圳某公司宣布全面转型AI，全员协商解除劳动关系，网友称太激进",
+          "国行Apple智能正式上线，CEO特努斯称很高兴把首批核心功能带给中国用户",
+          "充电宝登机新规征求意见，明年仅有3C认证或不能登机",
+          "DeepSeek近15天内5次故障，网友喊话“能不能支棱起来”"
+        ],
+        "detail": "深圳一家公司宣布全面转型AI，并与全体员工协商解除劳动关系，引发“太激进”的讨论。苹果Apple智能在中国正式上线，CEO特努斯回应称很高兴把首批核心功能带给中国用户。此外，充电宝登机新规征求意见，明年仅有3C认证或不能登机；DeepSeek近15天内出现5次故障。",
+        "generatedAt": "2026-12-16T17:39:15+08:00"
       }
     },
     {
@@ -444,6 +482,44 @@
       }
     },
     {
+      "id": "8ef3924ed41294e4",
+      "title": "Offline voice dictation into Cursor / Grok Build on Mac (MIT, Parakeet + Whisper, remappable hotkey)",
+      "url": "https://forum.cursor.com/t/offline-voice-dictation-into-cursor-grok-build-on-mac-mit-parakeet-whisper-remappable-hotkey/180839",
+      "summary": "For anyone prompting Cursor / Grok Build by voice on macOS without a monthly subscription or sending proprietary code context to cloud speech servers, here is a local workflow I use with Purr (MIT open source, GitHub ). Setup for coding pro…",
+      "source": {
+        "id": "cursor-guides",
+        "name": "Cursor 论坛指南",
+        "weight": 2,
+        "type": "cursor"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T14:34:47+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "Cursor",
+      "keywords": [
+        "Cursor"
+      ],
+      "confidence": 1,
+      "score": 46,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Mac 本地语音听写进 Cursor：开源 Purr 方案",
+        "takeaway": "用 MIT 开源的 Purr 在 Mac 上本地语音输入 Cursor 提示词，免订阅、不上传代码上下文。",
+        "bullets": [
+          "Purr 开源（MIT），可在 macOS 本地运行语音听写",
+          "支持 Parakeet 与 Whisper 两种语音识别模型",
+          "热键可自定义，面向 Cursor / Grok Build 的提示词输入",
+          "无需月费，也不把专有代码上下文发给云端语音服务"
+        ],
+        "detail": "这是 Cursor 论坛指南里分享的一套本地工作流：在 macOS 上用开源项目 Purr 做语音听写，把口述内容直接输入 Cursor 或 Grok Build。它结合 Parakeet 和 Whisper 做本地识别，热键可重新映射，适合不想付订阅费、也不愿把代码上下文交给云端语音服务的开发者。",
+        "generatedAt": "2026-12-16T17:39:15+08:00"
+      },
+      "pushedAt": "2026-12-16T17:39:19+08:00"
+    },
+    {
       "id": "8929de08e238cd1a",
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk",
@@ -513,6 +589,43 @@
         ],
         "detail": "英伟达 Kumo-Labs 推出了一款表格语言预测模型，核心是把表格上下文学习能力引入大语言模型。也就是说，模型可以像读文本一样在上下文中理解表格数据并做预测，而不必为每张表单独训练模型。",
         "generatedAt": "2026-12-16T14:14:57+08:00"
+      }
+    },
+    {
+      "id": "e12abfaae21d4119",
+      "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
+      "url": "https://leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html",
+      "summary": "12月16日，第二十八届哈尔滨冰雪大世界正式开园。在满园的冰雕雪景中，海尔大暖通打造的“温暖方舟”同步亮相。这是海尔大暖通连续第4年为冰雪大世界提供采暖保障，也是其家商全场景AI方案在极寒环境下的一次集中展示。海尔大暖通整合五大板块，形成“C端持续突破与B端开辟新增量”双轮驱动。C端依托整合提效持续突破，家用空调份额持续增长；B端商用磁悬浮全球8连冠，开辟数据中心新赛道并加速全球落地。C端稳底盘，B端拓增量，海尔大暖通正全面重塑海尔智家的增长逻辑。此次“温暖方舟”不仅带来了无…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T15:00:00+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "数据中心"
+      ],
+      "confidence": 0.25,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "海尔大暖通连续四年为哈尔滨冰雪大世界提供AI采暖",
+        "takeaway": "海尔大暖通在极寒场景展示家商全场景AI采暖方案，C端稳盘、B端拓增量。",
+        "bullets": [
+          "12月16日哈尔滨冰雪大世界开园，海尔“温暖方舟”同步亮相",
+          "连续第4年为冰雪大世界提供采暖保障，验证极寒环境能力",
+          "整合五大板块，家用空调份额增长，商用磁悬浮全球8连冠",
+          "B端开辟数据中心新赛道并加速全球落地"
+        ],
+        "detail": "第二十八届哈尔滨冰雪大世界12月16日开园，海尔大暖通“温暖方舟”同步亮相，这是其连续第四年为园区提供采暖保障，也是家商全场景AI方案在极寒环境下的集中展示。海尔大暖通整合五大板块，C端家用空调份额持续增长，B端商用磁悬浮全球八连冠并切入数据中心赛道。",
+        "generatedAt": "2026-12-16T17:39:15+08:00"
       }
     },
     {
@@ -802,6 +915,41 @@
       "pushed": false
     },
     {
+      "id": "1403d890c5216c71",
+      "title": "浙大博士生宣称攻克JEPA，杨立昆押注多年的AI路线迎来突破？",
+      "url": "https://tmtpost.com/8243079.html",
+      "summary": "AI能力的提升，或许不只依赖计算规模的扩张，也取决于能否以更高效的方式学习和利用信息。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T17:32:33+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "浙大博士生宣称攻克JEPA，杨立昆押注的AI路线要突破？",
+        "takeaway": "一名浙大博士生声称在JEPA上取得进展，若属实，或为不靠堆算力的AI学习路线提供新证据。",
+        "bullets": [
+          "浙大博士生宣称攻克JEPA，引发关注",
+          "JEPA是杨立昆押注多年的非生成式AI路线",
+          "核心主张：AI进步不只靠扩大计算规模",
+          "目前仅为个人宣称，尚待同行验证"
+        ],
+        "detail": "钛媒体报道，一名浙江大学博士生宣称攻克了JEPA。JEPA是杨立昆长期押注的AI路线，主张通过更高效地学习和利用信息来提升能力，而非单纯扩大计算规模。该说法目前仍属个人宣称，效果有待验证。",
+        "generatedAt": "2026-12-16T17:39:16+08:00"
+      }
+    },
+    {
       "id": "4444941c659e0b5a",
       "title": "Public’s new trading platform is built around AI",
       "url": "https://theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
@@ -909,6 +1057,45 @@
       "score": 40,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "4c3b46133ef6f6a4",
+      "title": "Anthropic 创始人深度访谈：AI 命运看人类选择",
+      "url": "https://tmtpost.com/8242868.html",
+      "summary": "近期 Anthropic 创始人、CEO 达里奥·阿莫代伊在做客《60 分钟》的深度专访，在访谈中，他直面递归自我改进、密码安全、AI 末日论、监管博弈等行业最议题。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T14:33:31+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "访谈",
+        "创始人",
+        "专访",
+        "CEO"
+      ],
+      "confidence": 0.75,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 创始人阿莫代伊谈 AI 命运：关键在人类选择",
+        "takeaway": "阿莫代伊在《60 分钟》专访中直面递归自我改进、密码安全与 AI 末日论，强调 AI 走向取决于人类决策。",
+        "bullets": [
+          "Anthropic CEO 阿莫代伊做客《60 分钟》深度专访",
+          "谈及递归自我改进、密码安全、AI 末日论等议题",
+          "监管博弈成为讨论焦点，AI 命运取决于人类选择"
+        ],
+        "detail": "Anthropic 创始人兼 CEO 达里奥·阿莫代伊近日接受《60 分钟》专访，讨论递归自我改进、密码安全、AI 末日论和监管博弈等热点。他认为 AI 的未来走向取决于人类如何选择。",
+        "generatedAt": "2026-12-16T17:39:16+08:00"
+      }
     },
     {
       "id": "26014f39c0a66ca3",
@@ -1712,6 +1899,112 @@
       "pushed": false
     },
     {
+      "id": "45d9c8eb5976d3bc",
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "url": "https://infoq.cn/article/vOkNcFG8lbkdHfploH26",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T22:17:37+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Kiro：从 AI IDE 走向 Agentic 工程系统",
+        "takeaway": "InfoQ 中国探讨 Kiro 如何从 AI IDE 演进为 Agentic 工程系统，拓展软件开发边界。",
+        "bullets": [
+          "Kiro 的定位从 AI IDE 扩展到 Agentic 工程系统",
+          "讨论聚焦软件开发边界的拓展方向",
+          "来源为 InfoQ 中国，属行业观察类内容"
+        ],
+        "detail": "InfoQ 中国的一篇文章以 Kiro 为例，讨论 AI 编程工具如何从 AI IDE 演进为 Agentic 工程系统。文章关注这一转变如何拓展软件开发的边界，但摘要未提供更多细节。",
+        "generatedAt": "2026-12-16T17:39:16+08:00"
+      }
+    },
+    {
+      "id": "9dfd0202045c75b0",
+      "title": "支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次",
+      "url": "https://leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html",
+      "summary": "从劳动者精准求职到企业高效用工，AI正加速渗透就业服务全链条。继外滩大会提出用AI助力3000万人次找到好工作之后，支付宝持续推进就业服务的AI化升级。12月16日，支付宝就业服务披露最新进展：已服务1.8亿用户，平台订阅用户超过1亿；AI智能体“晓叶”促就业人次增长至近1500万，蓝领岗位供给同比增长44%，同时帮助企业客户的人工招聘成本最高降低90%。随着灵活就业规模扩大、企业用工需求日趋复杂，传统就业服务模式也面临新的挑战。艾瑞咨询《智能用工时代的AI破局之道》报告指出…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T14:57:00+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "客户",
+        "订阅"
+      ],
+      "confidence": 0.6,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "支付宝就业服务覆盖1.8亿用户，AI智能体促就业近1500万人次",
+        "takeaway": "支付宝披露就业服务AI化进展，AI智能体“晓叶”促就业近1500万人次，蓝领岗位供给同比增长44%。",
+        "bullets": [
+          "支付宝就业服务已覆盖1.8亿用户，订阅用户超1亿。",
+          "AI智能体“晓叶”促就业人次增长至近1500万。",
+          "蓝领岗位供给同比增长44%，企业人工招聘成本最高降90%。",
+          "此前外滩大会提出用AI助力3000万人次找到好工作。"
+        ],
+        "detail": "支付宝就业服务12月16日公布最新进展：平台已服务1.8亿用户，订阅用户超1亿。AI智能体“晓叶”促就业人次增至近1500万，蓝领岗位供给同比增长44%，企业人工招聘成本最高降低90%。在灵活就业扩大、用工需求复杂的背景下，AI正加速渗透就业服务全链条。",
+        "generatedAt": "2026-12-16T17:39:18+08:00"
+      }
+    },
+    {
+      "id": "de4beaead9123ecd",
+      "title": "别盲目信任你的 Agent，它会不经意“泄露”大模型 API key",
+      "url": "https://oschina.net/news/504345",
+      "summary": "损失是 40 美元。代价是作者从此不再信任任何「在本地跑 Agent 很方便」的说法。博客作者 Andrei Sviridov 在 11 月 18 日写了这篇记录。开头是某天醒来收到 OpenAI 的异常活动提醒，登录后台一看，账户超出了限额，欠了 40 美元。他原本只在 100 美元的档位，而且只跑几个小项目，所以损失不大——这笔钱正好够让他意识...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T16:28:02+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Agent 本地跑很方便？作者因 API key 泄露被扣 40 美元",
+        "takeaway": "本地运行 Agent 并不等于安全，API key 可能被不经意泄露，导致账户被刷爆。",
+        "bullets": [
+          "博客作者 Andrei Sviridov 收到 OpenAI 异常活动提醒，账户超限欠 40 美元。",
+          "他原本只在 100 美元档位跑小项目，损失不大但足以警醒。",
+          "结论：别再轻信「在本地跑 Agent 很方便」的说法。"
+        ],
+        "detail": "作者某天醒来收到 OpenAI 异常活动提醒，登录后台发现账户超出限额、欠了 40 美元。他原本只在 100 美元档位跑几个小项目，损失虽不大，却让他从此不再信任「本地跑 Agent 很方便」的说法。",
+        "generatedAt": "2026-12-16T17:39:18+08:00"
+      }
+    },
+    {
       "id": "7a3737eff82b6487",
       "title": "Why your 400-line .cursorrules gets ignored, and how to split it into scoped rules",
       "url": "https://forum.cursor.com/t/why-your-400-line-cursorrules-gets-ignored-and-how-to-split-it-into-scoped-rules/180821",
@@ -1931,6 +2224,125 @@
       "pushed": false
     },
     {
+      "id": "b29150cbe14dc6ae",
+      "title": "6万家门店之后，蜜雪冰城5亿元押注AI",
+      "url": "https://tmtpost.com/8243256.html",
+      "summary": "转型做“金主”？",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T17:32:37+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "亿元"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3fb212d1ecbfbeb1",
+      "title": "小鹏的估值，卡在了汽车旧时代与机器人新时代之间",
+      "url": "https://tmtpost.com/8242735.html",
+      "summary": "汽车不愿给估值，机器人不敢给估值。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T17:26:36+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "估值"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e2658dd192f9efad",
+      "title": "《疍家风云》：跑通AI动画长片流程，但还没找到市场语法",
+      "url": "https://tmtpost.com/8242963.html",
+      "summary": "作为一部长达105分钟的长片动画而言，叙事表达很大程度上能够遮盖技术上的问题，反之则会放大技术问题——可惜的是，《疍家风云》的叙事效果更像是后者。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T14:44:48+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ba5bfb88147a091d",
+      "title": "当白领担心被AI取代，水管工已经用AI接单了",
+      "url": "https://tmtpost.com/8242938.html",
+      "summary": "美国水管工用AI接单，印度草编作坊接到1500万卢比海外订单，失业后的香皂制作者每月花20美元组建AI团队。那些看似与AI八竿子打不着的小生意，正在发生什么变化？",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T14:33:27+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c1c61fb148b6a5e0",
+      "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+      "url": "https://ifanr.com/1701064",
+      "summary": "AI 时代需要一朵安全云 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T17:31:35+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "9f04a7b7eb00a2b3",
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
@@ -1946,6 +2358,29 @@
       "topic": "ai",
       "publishedAt": "2026-12-16T05:57:34+08:00",
       "fetchedAt": "2026-12-16T14:14:23+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1137d186a2f031a3",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 133 # Comments: 61",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T09:42:12+08:00",
+      "fetchedAt": "2026-12-16T17:39:06+08:00",
       "category": "其他",
       "keywords": [],
       "confidence": 0,
