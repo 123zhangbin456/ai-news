@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T18:05:29+08:00",
+  "updatedAt": "2026-12-16T18:21:07+08:00",
   "items": [
     {
       "id": "bbfca3f0a17d9ced",
@@ -441,6 +441,40 @@
         ],
         "detail": "InfoQ 中国刊载了 AICon 北京站关于 CowAgent 的分享，主题是构建开放式 Personal Agent 的开源架构实践。原文摘要信息有限，具体架构细节需查看原文。",
         "generatedAt": "2026-12-16T14:14:54+08:00"
+      }
+    },
+    {
+      "id": "bab42aca1526c7eb",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T08:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "德国电信用 OpenAI 模型为通话加实时 AI 翻译",
+        "takeaway": "德国电信借助 OpenAI 模型与 Codex，把实时 AI 翻译嵌入电话通话，打破语言障碍。",
+        "bullets": [
+          "德国电信在电话通话中接入实时 AI 翻译",
+          "使用 OpenAI 模型和 Codex 加速开发",
+          "目标是消除通话中的语言壁垒"
+        ],
+        "detail": "德国电信把 OpenAI 的模型和 Codex 用于电话通话场景，实现实时 AI 翻译。这样不同语言的通话双方可以更顺畅地交流，同时借助 Codex 加快相关功能的开发与创新。",
+        "generatedAt": "2026-12-16T18:21:07+08:00"
       }
     },
     {
@@ -2576,6 +2610,448 @@
       "keywords": [],
       "confidence": 0,
       "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e844b18388ff3b30",
+      "title": "MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning",
+      "url": "https://arxiv.org/abs/2609.17180",
+      "summary": "arXiv:2609.17180v2 Announce Type: replace Abstract: Multimodal counselor response generation (MCRG) aims to generate an appropriate counselor response from multimodal dialogue histories. Progress is limited by two gaps: first, existing data…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 28,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "aa5c3a854e4c32f0",
+      "title": "In-Context Reinforcement Learning under Non-Stationarity: A Survey",
+      "url": "https://arxiv.org/abs/2607.11906",
+      "summary": "arXiv:2607.11906v2 Announce Type: replace Abstract: The development of decision-pretrained transformers, algorithm distillation, long-context meta-RL, and retrieval-augmented agents has renewed interest in in-context reinforcement learning …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 27,
+      "paperRank": 16,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d86d793c98fb173c",
+      "title": "Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents",
+      "url": "https://arxiv.org/abs/2607.22014",
+      "summary": "arXiv:2607.22014v2 Announce Type: replace Abstract: Multimodal Large Language Models (MLLMs) are emerging as core reasoning modules for embodied agents, yet it remains unclear how well general-purpose models can solve long-horizon embodied …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 16,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "cc4377134e9585e7",
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "url": "https://arxiv.org/abs/2612.23041",
+      "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generatin…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "05e9926c93e3c4b1",
+      "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
+      "url": "https://arxiv.org/abs/2612.23505",
+      "summary": "arXiv:2612.23505v1 Announce Type: new Abstract: Troubleshooting, the ability to identify and repair faults, is an essential capability of intelligent agents. Existing SoA computational approaches focus on single strategies selected to match…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9912243e4b0f9278",
+      "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+      "url": "https://arxiv.org/abs/2612.23640",
+      "summary": "arXiv:2612.23640v1 Announce Type: new Abstract: Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "efe92d5fded64c06",
+      "title": "Still a Gold Mine: Algorithm-Engineering Case Studies and Open Questions in Computational Statistics",
+      "url": "https://arxiv.org/abs/2612.23956",
+      "summary": "arXiv:2612.23956v1 Announce Type: new Abstract: Fifty years ago, Michael Ian Shamos described statistics as a \"gold mine\" for applied computational complexity. This perspective argues that AI-assisted mathematical reasoning and agentic rese…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d0a46d352a5fe2e4",
+      "title": "Reasoning Geometry Guides Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.24136",
+      "summary": "arXiv:2612.24136v1 Announce Type: new Abstract: Reinforcement learning with verifiable outcomes allows language models to learn from task success and failure. Sparse terminal rewards, however, give little indication of which intermediate de…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "24018da7d2be7f96",
+      "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+      "url": "https://arxiv.org/abs/2612.24283",
+      "summary": "arXiv:2612.24283v1 Announce Type: new Abstract: Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c2ae6bec0b24bc02",
+      "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
+      "url": "https://arxiv.org/abs/2612.24503",
+      "summary": "arXiv:2612.24503v1 Announce Type: new Abstract: Recent advances in Multimodal Large Language Models (MLLMs) have enabled increasingly sophisticated perception, reasoning, and embodied interaction. Yet whether these systems possess any funct…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7ac74c2c987a18df",
+      "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+      "url": "https://arxiv.org/abs/2612.24740",
+      "summary": "arXiv:2612.24740v1 Announce Type: new Abstract: We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal on…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "25b4fed030fc46f5",
+      "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+      "url": "https://arxiv.org/abs/2612.23406",
+      "summary": "arXiv:2612.23406v1 Announce Type: cross Abstract: Code-reasoning agents trained from rollouts rely on verifiers, such as expert annotation, hand-written unit tests, or learned reward models, each of which needs human effort for every new do…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a80b942460a44b7a",
+      "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
+      "url": "https://arxiv.org/abs/2612.23458",
+      "summary": "arXiv:2612.23458v1 Announce Type: cross Abstract: Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. Such teams traditionally follow plans buil…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b13c7c6b6d27c933",
+      "title": "The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.24328",
+      "summary": "arXiv:2612.24328v1 Announce Type: cross Abstract: Reinforcement learning for reasoning models and agents increasingly assigns credit at fine temporal resolutions, assuming denser feedback accelerates learning. We show that this advantage de…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2f54499e1906702d",
+      "title": "Rethinking the Text-Vision Reasoning Imbalance in MLLMs through the Lens of Training Recipes",
+      "url": "https://arxiv.org/abs/2510.22836",
+      "summary": "arXiv:2510.22836v3 Announce Type: replace Abstract: Multimodal large language models (MLLMs) have demonstrated strong capabilities on vision-and-language tasks. However, recent findings reveal an imbalance in their reasoning capabilities ac…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ac1dd2fe5c2b7237",
+      "title": "Code2World: A GUI World Model via Renderable Code Generation",
+      "url": "https://arxiv.org/abs/2602.09856",
+      "summary": "arXiv:2602.09856v2 Announce Type: replace-cross Abstract: GUI agents interact with environments by perceiving interfaces and executing actions. As a virtual sandbox, the GUI World model empowers agents with human-like foresight by enabling …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3ababb730950c1cd",
+      "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+      "url": "https://arxiv.org/abs/2612.23422",
+      "summary": "arXiv:2612.23422v1 Announce Type: new Abstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-16T13:00:00+08:00",
+      "fetchedAt": "2026-12-16T18:20:52+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 24,
+      "paperRank": 10,
       "related": [],
       "pushed": false
     }
