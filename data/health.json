@@ -24,10 +24,10 @@
     "lastOkDay": "2026-12-17"
   },
   "importai": {
-    "failDays": 2,
-    "lastFailDay": "2026-12-17",
-    "lastError": "HTTP 403",
-    "lastOkDay": "2026-12-16"
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
+    "lastOkDay": "2026-12-17"
   },
   "techcrunch-ai": {
     "failDays": 0,
@@ -84,9 +84,9 @@
     "lastOkDay": "2026-12-17"
   },
   "tmtpost": {
-    "failDays": 1,
-    "lastFailDay": "2026-12-17",
-    "lastError": "HTTP 502",
+    "failDays": 0,
+    "lastFailDay": null,
+    "lastError": null,
     "lastOkDay": "2026-12-17"
   },
   "ifanr": {
@@ -144,15 +144,15 @@
     "lastOkDay": "2026-12-17"
   },
   "cursor-announcements": {
-    "failDays": 0,
-    "lastFailDay": null,
-    "lastError": null,
+    "failDays": 1,
+    "lastFailDay": "2026-12-17",
+    "lastError": "HTTP 429",
     "lastOkDay": "2026-12-17"
   },
   "cursor-guides": {
-    "failDays": 0,
-    "lastFailDay": null,
-    "lastError": null,
+    "failDays": 1,
+    "lastFailDay": "2026-12-17",
+    "lastError": "HTTP 429",
     "lastOkDay": "2026-12-17"
   },
   "cursor-reddit": {
