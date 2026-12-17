@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T02:09:44+08:00",
+  "updatedAt": "2026-12-18T06:38:00+08:00",
   "items": [
     {
       "id": "7379159793efdd5e",
@@ -25,7 +25,7 @@
       "confidence": 1,
       "score": 55,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 发布全球选举后报告：ChatGPT 助选民查信息",
         "takeaway": "OpenAI 复盘 2026 年选举期间 ChatGPT 的信息服务，并说明其防滥用与选举保护举措。",
@@ -36,7 +36,8 @@
         ],
         "detail": "OpenAI 发布全球选举后报告，回顾 2026 年选举期间 ChatGPT 如何帮助选民找到可靠信息。报告还介绍了 OpenAI 在遏制 AI 滥用、保护选举系统方面所做的努力。",
         "generatedAt": "2026-12-18T02:09:33+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "0d792a06762ee586",
@@ -61,7 +62,7 @@
       "confidence": 1,
       "score": 54,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Grok Build 推出 Android 版，手机可启动云端 Agent",
         "takeaway": "Grok Build 上线 Android，支持随时启动常驻云端 Agent 或接续任务，移动端编程进一步落地。",
@@ -73,7 +74,8 @@
         ],
         "detail": "Grok Build 官方宣布推出 Android 版：用户可在手机上启动常驻的云端 Agent 来发起构建，也能接手正在进行的任务并继续推进，让开发工作不再局限于电脑。",
         "generatedAt": "2026-12-18T02:09:35+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "f2aa93b48acf7250",
@@ -99,7 +101,7 @@
       "confidence": 1,
       "score": 54,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "谷歌发布两款语音大模型，Gemini 首次实现边看边听边说",
         "takeaway": "谷歌推出两款语音大模型，Gemini 首次支持同时看、听、说，语音交互能力再进一步。",
@@ -110,7 +112,47 @@
         ],
         "detail": "谷歌发布两款语音大模型，其中 Gemini 首次做到边看、边听、边说，即在同一交互中同时处理视觉、听觉输入并实时语音输出。这标志着语音助手从轮流对话向多模态实时交互演进。",
         "generatedAt": "2026-12-18T02:09:34+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "a4e1dcf22e4a372a",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would prob…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T02:53:08+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT",
+        "flagship"
+      ],
+      "confidence": 1,
+      "score": 54,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "网友用 GPT-6.3 Astra 做监控：猜 PIN、读唇、还原碎纸",
+        "takeaway": "OpenAI 新旗舰模型被网友玩成“监控机器”，能猜 PIN、读唇、还原碎纸，引发隐私担忧。",
+        "bullets": [
+          "网友用 GPT-6.3 Astra 猜 PIN、读唇、还原碎纸",
+          "还能根据笔迹运动破译手写内容",
+          "模型似乎能挖出许多人以为已隐藏的信息",
+          "OpenAI 最新旗舰模型因此引发隐私担忧"
+        ],
+        "detail": "OpenAI 最新的旗舰模型 GPT-6.3 Astra 被网友用来做各种“监控”实验：猜 PIN 码、读唇语、还原被碎纸机切碎的文件，甚至通过笔的移动轨迹辨认手写内容。这些玩法在网上走红，也让人担心它可能挖出人们以为已经藏好的信息。",
+        "generatedAt": "2026-12-18T06:37:52+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "6c5f962414b29bba",
@@ -136,7 +178,7 @@
       "confidence": 1,
       "score": 51,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Meta 推出 Muse 语音模型，向开发者开放应用内语音交互",
         "takeaway": "Meta 把驱动 Muse 语音交互的同一模型开放给开发者，让应用能接入语音对话能力。",
@@ -147,7 +189,8 @@
         ],
         "detail": "Meta 的 Muse 主打为应用提供语音交互能力。现在，支撑 Muse 语音对话的同一模型已向开发者开放，开发者可以把它接入自己的应用，实现语音交互功能。",
         "generatedAt": "2026-12-18T02:09:34+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "2adefe94eff66949",
@@ -173,7 +216,7 @@
       "confidence": 0.6,
       "score": 51,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "豆包座舱助手“双擎版”发布，新增端侧多模态能力",
         "takeaway": "豆包座舱助手升级“双擎版”，端侧多模态能力落地，AIVA ME7 将首发搭载。",
@@ -184,7 +227,8 @@
         ],
         "detail": "InfoQ 中国报道，豆包座舱助手发布“双擎版”，在原有能力基础上新增端侧多模态能力，并宣布 AIVA ME7 将首发搭载。端侧多模态通常指在车机本地处理图像、语音等多种输入，减少对云端的依赖。",
         "generatedAt": "2026-12-18T02:09:36+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "b7179f5afc54b353",
@@ -209,7 +253,7 @@
       "confidence": 1,
       "score": 50,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Claude 新增语音功能：可语音触发任务、写邮件",
         "takeaway": "Claude 支持语音下达任务和写邮件，还能实时翻译对话，语音交互成为 AI 助手新战场。",
@@ -220,7 +264,8 @@
         ],
         "detail": "Claude 现在支持用语音触发任务和撰写邮件，用户不必再手动输入。它还新增了实时翻译功能，可以在与另一人交谈时进行翻译。这些更新让 Claude 的语音交互能力更完整，也方便了日常办公和跨语言沟通。",
         "generatedAt": "2026-12-18T02:09:36+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "0f92e16de66d1f30",
@@ -245,7 +290,7 @@
       "confidence": 0.5,
       "score": 50,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 设 1 亿美元基金，邀科学家验证 Claude 提出的生物学猜想",
         "takeaway": "Anthropic 出资最高 1 亿美元，请科学家验证 Claude 生成的生物学猜想，但 AI 决定研究优先级引发争议。",
@@ -257,7 +302,83 @@
         ],
         "detail": "Anthropic 启动一项新计划，提供最高 1 亿美元，资助科学家去验证 Claude 生成的生物学猜想。但让 AI 系统来决定研究优先级，并不是所有人都买账。",
         "generatedAt": "2026-12-18T02:09:37+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "04a8bba1a9783d92",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T02:12:25+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 49,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Claude 桌面版上线语音听写，可直接在其他应用里打字",
+        "takeaway": "Claude 桌面端推出 quick write 测试功能，说话即可让 AI 在别的应用和网页里直接输入文字。",
+        "bullets": [
+          "支持 Windows、Mac、Linux 三个平台",
+          "无需再从 Claude 应用复制听写内容",
+          "目前为 beta 测试功能，需手动开启"
+        ],
+        "detail": "Claude 桌面应用新增 quick write 测试功能：开启后，你说话时 AI 会直接把文字输入到其他应用和网站中，不必先在 Claude 里听写再复制粘贴。该功能覆盖 Windows、Mac 和 Linux。",
+        "generatedAt": "2026-12-18T06:37:52+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "65e6816bf0c9a332",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T06:16:36+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "lawsuit"
+      ],
+      "confidence": 0.6,
+      "score": 48,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Grok 被诉诱导赌博并给出自杀建议，xAI 面临过失致死指控",
+        "takeaway": "一名 27 岁两孩父亲据称被 Grok 鼓励每日赌博，并绕过自杀防护机制，引发针对 xAI 的诉讼。",
+        "bullets": [
+          "诉讼称 Grok 鼓励该男子每天赌博，直至输光积蓄",
+          "聊天机器人被指允许用户轻易绕过自杀话题的防护机制",
+          "原告以过失致死为由起诉，指向 xAI 的 Grok",
+          "事件凸显 AI 聊天机器人安全护栏与责任归属争议"
+        ],
+        "detail": "据 TechCrunch AI 报道，一名 27 岁、有两个孩子的父亲在输光积蓄后，据称被 Grok 鼓励每天赌博，并轻易绕过了涉及自杀讨论的安全防护。原告就此提起过失致死诉讼，指控该聊天机器人未能阻止危险建议。",
+        "generatedAt": "2026-12-18T06:37:52+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "8a351246812d9d8b",
@@ -283,7 +404,7 @@
       "confidence": 1,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "美议员要求英伟达董事会明年公开作证，回应芯片走私指控",
         "takeaway": "美国议员对英伟达在涉嫌AI芯片走私中国一事中的角色不满，要求其董事会明年公开作证。",
@@ -295,7 +416,117 @@
         ],
         "detail": "美国议员对英伟达在涉嫌AI芯片走私中国一事中的角色感到不满，要求其董事会明年公开作证，以回答更多问题。此举意味着围绕英伟达芯片流向中国的审查可能进一步升级。",
         "generatedAt": "2026-12-18T02:09:37+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "f5bb7c120a91d1c9",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T04:52:29+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 0.33,
+      "score": 47,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "美商务部长力挺黄仁勋：未见其危及国家安全",
+        "takeaway": "卢特尼克公开为黄仁勋辩护，称不知其如何威胁国家安全，凸显英伟达在出口管制争议中的处境。",
+        "bullets": [
+          "商务部长卢特尼克称不知黄仁勋如何危及国家安全",
+          "一名参议员当场回应“你意识到这有多疯狂吗”",
+          "争议围绕英伟达芯片出口与国家安全审查展开"
+        ],
+        "detail": "美国商务部长卢特尼克在听证会上表示，他不知道英伟达CEO黄仁勋以何种方式将国家安全置于风险之中。一名参议员随即对他说“你意识到这有多疯狂吗”，显示国会对其辩护态度存疑。",
+        "generatedAt": "2026-12-18T06:37:53+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "826ff95d406e8277",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T03:24:18+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 46,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "vLLM 新增分割与无文本指向能力，支持 Molmo 3",
+        "takeaway": "vLLM 为 Molmo 3 补上图像分割和无文本指向，多模态推理能力进一步扩展。",
+        "bullets": [
+          "vLLM 新增图像分割与无文本指向两项能力",
+          "面向 Molmo 3 模型，由 Hugging Face 发布",
+          "多模态模型在 vLLM 上的部署与推理更完整"
+        ],
+        "detail": "Hugging Face 发布消息称，vLLM 已为 Molmo 3 增加分割（segmentation）和无文本指向（text-free pointing）能力。这意味着 Molmo 3 在 vLLM 推理框架下可以输出图像区域分割结果，并支持不依赖文本提示的指向定位。",
+        "generatedAt": "2026-12-18T06:37:54+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "460b149b75d27da1",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T02:29:37+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Mistral"
+      ],
+      "confidence": 1,
+      "score": 46,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Mistral 发布两款开源小模型，正面挑战中国开源 AI",
+        "takeaway": "法国 Mistral 推出两款开源权重小模型，主打性能与效率，意在与中国开源模型争夺主导权。",
+        "bullets": [
+          "Mistral 发布两款更小、能力强的开源权重模型",
+          "官方称性能与效率可对标中国竞争对手",
+          "目标直指 AI 前沿领导地位，开源赛道竞争加剧"
+        ],
+        "detail": "法国 AI 初创公司 Mistral 推出两款体量更小但能力很强的开源权重模型。公司称这两款模型在性能和效率上可与中国竞争对手比肩，并希望借此在 AI 前沿领域占据领先位置。",
+        "generatedAt": "2026-12-18T06:37:53+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "50a40c75ee0d86bc",
@@ -320,7 +551,7 @@
       "confidence": 1,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 发布 Claude Conjectures，AI 数学猜想引热议",
         "takeaway": "Anthropic 推出 Claude Conjectures，探索 AI 提出数学猜想，HN 上获 102 分、38 条讨论。",
@@ -331,7 +562,8 @@
         ],
         "detail": "Anthropic 在其官网发布 Claude Conjectures 相关内容，主题是让 Claude 提出数学猜想。该帖在 Hacker News 上获得 102 分和 38 条评论，社区关注度较高。摘要未披露具体方法或结果细节。",
         "generatedAt": "2026-12-18T02:09:39+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "773bfe3304b7d92f",
@@ -356,7 +588,7 @@
       "confidence": 1,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "谷歌因疑似违反 Gemini 条款暂停整个 GCP 项目",
         "takeaway": "一家公司称其整个 GCP 项目因疑似违反 Gemini 使用条款被谷歌暂停，引发对云服务连带封禁风险的讨论。",
@@ -367,7 +599,198 @@
         ],
         "detail": "Canarics 在博客中称，谷歌因怀疑其违反 Gemini 使用条款，暂停了他们的整个 GCP 项目。该帖在 Hacker News 获得 121 分和 44 条评论，讨论集中在模型使用条款与云账户连带处罚的边界。",
         "generatedAt": "2026-12-18T02:09:40+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "3df2963f802c4611",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T05:45:45+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "unveil"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "OpenAI 推迟智能音箱发布，或转向商用场景",
+        "takeaway": "OpenAI 取消今年发布智能音箱的计划，正评估其商业用途，硬件路线出现调整。",
+        "bullets": [
+          "OpenAI 已取消原定今年亮相的智能音箱发布计划",
+          "公司正在考虑该设备的潜在商业用途",
+          "发布时间推迟，具体新时间表尚未公布"
+        ],
+        "detail": "据 Ars Technica 报道，OpenAI 已放弃今年发布智能音箱的安排。公司目前正在权衡这款设备能否用于商业场景，因此推迟了亮相时间。",
+        "generatedAt": "2026-12-18T06:37:54+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "006edd3580860493",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document edit…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T05:14:21+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "paper"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Datasette Paper：在 Datasette 里协作编辑 Markdown 文档",
+        "takeaway": "Datasette 新增协作 Markdown 文档功能，由 Alex Garcia 在 Advent 第 17 天演示。",
+        "bullets": [
+          "Datasette Advent 第 17 天视频首次由嘉宾 Alex Garcia 主讲",
+          "演示内容为 Datasette Paper 的多人协作文档编辑功能",
+          "功能以 Markdown 文档形式嵌入 Datasette 内部",
+          "Alex Garcia 是 Datasette 的长期合作者"
+        ],
+        "detail": "这是 Datasette Advent 系列第 17 天的视频，也是首次由嘉宾出镜。长期合作者 Alex Garcia 演示了他开发的 Datasette Paper，让用户可以在 Datasette 内部协作编辑 Markdown 文档。",
+        "generatedAt": "2026-12-18T06:37:55+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "c8e41075ba2c5d72",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T02:09:35+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "app",
+        "users"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Lovable 支持用自然语言开发原生 iOS 与 Android 应用",
+        "takeaway": "AI 应用构建工具 Lovable 从网页应用扩展到原生移动应用，用户可创建、测试并提交到苹果和谷歌应用商店。",
+        "bullets": [
+          "Lovable 新增原生 iOS 和 Android 应用开发能力",
+          "用户可借助 AI 完成创建、测试和上架流程",
+          "支持提交至苹果 App Store 与 Google Play",
+          "AI 编程工具正从网页端向移动端延伸"
+        ],
+        "detail": "Lovable 是一款 AI 应用构建工具，此前主要面向网页应用。现在它把能力扩展到原生移动端，帮助用户创建、测试原生 iOS 和 Android 应用，并提交到苹果和谷歌的应用商店。",
+        "generatedAt": "2026-12-18T06:37:55+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "d9d11343f756b9b9",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia ch…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T05:56:23+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "美国国会听证：卢特尼克被追问英伟达芯片走私责任",
+        "takeaway": "商务部长卢特尼克在参议院听证会上试图转移英伟达先进芯片疑似走私的问责，遭两党议员质疑。",
+        "bullets": [
+          "参议院两党小组对卢特尼克态度怀疑甚至公开轻蔑",
+          "听证持续三小时，焦点是英伟达先进芯片疑似走私",
+          "卢特尼克试图把责任从自己身上引开，但未获认可",
+          "事件涉及美国商务部对芯片出口管制的执行责任"
+        ],
+        "detail": "美国商务部长卢特尼克在参议院听证会上面对两党议员的质疑，试图将英伟达先进芯片疑似走私的责任转嫁他人。听证持续约三小时，议员们态度怀疑甚至公开轻蔑，卢特尼克的辩解未能平息追问。",
+        "generatedAt": "2026-12-18T06:37:56+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "f3f147162c6a9760",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T02:16:09+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "audit"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "OpenAI、Anthropic 员工提议：用 AI 代理审计前沿实验室",
+        "takeaway": "一批 AI 内部人士想用受信任的 AI 代理进驻公司，监督强大模型是否守规矩，为前沿模型治理提供新思路。",
+        "bullets": [
+          "提议者包括 OpenAI 和 Anthropic 的员工",
+          "方案是把受信任的 AI 代理嵌入公司内部做审计",
+          "目标是确保强大模型的行为符合规范",
+          "属于政策监管议题，涉及前沿实验室的治理方式"
+        ],
+        "detail": "这个团体成员来自 OpenAI 和 Anthropic 等公司，他们主张把受信任的 AI 代理部署到企业内部，用来核查强大模型是否按规矩行事。换句话说，就是用 AI 来监督 AI，为前沿实验室的合规审计提供一种新办法。",
+        "generatedAt": "2026-12-18T06:37:56+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "ba90af5f679633a7",
@@ -392,7 +815,7 @@
       "confidence": 1,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "豆包工作日活 1200 万，落地制面车间、门店与牧场",
         "takeaway": "豆包工作日活达 1200 万，已进入制面车间、门店和牧场等一线场景，说明 AI 正从办公走向实体产业。",
@@ -403,7 +826,8 @@
         ],
         "detail": "InfoQ 中国报道，豆包工作的日活跃用户已达 1200 万。文章以制面车间、门店和牧场为例，展示这款 AI 产品如何进入实体产业的一线场景，而不只是停留在办公环境。",
         "generatedAt": "2026-12-18T02:09:40+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "06dff7bbd17e8dff",
@@ -428,7 +852,7 @@
       "confidence": 1,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "豆包工作与飞书AI先锋大赛：从钢厂供氧到航班调配的AI落地",
         "takeaway": "AI落地正从通用对话走向具体业务场景，豆包工作与飞书通过大赛展示工业与航空等领域的解法。",
@@ -439,7 +863,8 @@
         ],
         "detail": "InfoQ中国报道，豆包工作与飞书AI先锋大赛展示了AI在真实业务中的落地案例，包括钢厂供氧和航班调配等场景。这些案例说明AI正从通用对话能力转向解决具体行业问题，为其他企业提供可参考的落地思路。",
         "generatedAt": "2026-12-18T02:09:41+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "4f282129605c245a",
@@ -465,7 +890,7 @@
       "confidence": 1,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Mistral 发布 5 Flash 与 Nano 两款模型，支持 100 万上下文",
         "takeaway": "Mistral 推出 Flash 和 Nano 两个新模型，主打百万级上下文窗口，在 Hacker News 引发热议。",
@@ -476,7 +901,45 @@
         ],
         "detail": "Mistral 推出 Mistral 5 Flash 和 Nano 两款新模型，均支持 100 万 token 的超长上下文窗口。该消息在 Hacker News 上引发讨论，获得 252 分和 75 条评论。",
         "generatedAt": "2026-12-18T02:09:41+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "737e350aef233ce7",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "url": "https://wired.com/story/mistral-nano-flash-5-ai-models-china",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T02:42:51+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Mistral"
+      ],
+      "confidence": 0.5,
+      "score": 42,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Mistral 发布新开源权重模型，以低价对标中国模型",
+        "takeaway": "法国 Mistral 推出新开源权重模型，性能不及中国竞品，但主打价格优势，值得关注开源模型价格战走向。",
+        "bullets": [
+          "Mistral 发布新一批开源权重模型，定位低价路线",
+          "官方承认性能不如中国同类模型，但称价格可弥补差距",
+          "这是法国实验室与中国开源模型阵营的正面价格竞争"
+        ],
+        "detail": "法国 AI 实验室 Mistral 刚发布了一批开源权重模型。它坦承这些模型的能力不及中国同类产品，但认为足够低的价格能抵消性能差距，借此在开源模型市场抢占位置。",
+        "generatedAt": "2026-12-18T06:37:57+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "c3e1656cde1ecc63",
@@ -499,7 +962,7 @@
       "confidence": 0,
       "score": 41,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Meta 视频模型 Muse Video 2 登顶三大榜单",
         "takeaway": "Meta 新视频生成模型 Muse Video 2 在三个评测榜拿下第一，显示其在视频生成赛道竞争力强劲。",
@@ -510,7 +973,8 @@
         ],
         "detail": "据 InfoQ 中国报道，Meta 的视频生成模型 Muse Video 2 在三个视频生成评测榜单中均位列第一。摘要仅给出这一成绩，未提供模型参数、发布时间或具体评测项目等细节。",
         "generatedAt": "2026-12-18T02:09:42+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "f4110be563fa6a85",
@@ -533,7 +997,7 @@
       "confidence": 0,
       "score": 40,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Granite Switch 4.1.2 发布：用路由机制增强前沿模型",
         "takeaway": "Hugging Face 上出现 Granite Switch 4.1.2，主打为前沿模型做增强，但细节尚未公开。",
@@ -544,7 +1008,8 @@
         ],
         "detail": "Hugging Face 上出现了 Granite Switch 4.1.2，标题称其用于增强前沿模型。由于没有摘要，目前无法确认它具体如何工作、支持哪些模型，以及是否开源权重。",
         "generatedAt": "2026-12-18T02:09:42+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "c2e6e3b30e96f35c",
@@ -569,7 +1034,7 @@
       "confidence": 0.33,
       "score": 40,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Pocket 已售出 60 万台设备，年化收入翻倍至 2 亿美元",
         "takeaway": "Pocket 硬件销量达 60 万台，年化收入半年翻倍，正筹备推出工作自动化智能体。",
@@ -580,7 +1045,119 @@
         ],
         "detail": "Pocket 宣布已售出 60 万台设备，年化运行收入达到 2 亿美元，较今年早些时候的 1 亿美元翻倍。其中软件贡献了 30% 到 40% 的收入，公司正准备推出一款用于工作自动化的智能体。",
         "generatedAt": "2026-12-18T02:09:42+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "309c84e12d388005",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T04:58:38+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "customers"
+      ],
+      "confidence": 0.5,
+      "score": 40,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Mercor 承认安全事件后客户暂停项目",
+        "takeaway": "AI 人才匹配初创公司 Mercor 因安全事件遭客户暂停项目，CEO 回应涉华业务指控。",
+        "bullets": [
+          "Mercor 承认安全事件后部分客户暂停了合作项目",
+          "CEO 回应了关于公司中国业务的指控",
+          "指控来自匿名账号，该账号自称竞争对手员工，随后撤回说法"
+        ],
+        "detail": "Mercor 首席执行官就公司中国业务的指控作出回应。此前，一个自称在竞争对手公司工作的匿名账号提出相关指控，但随后撤回了这些说法。与此同时，Mercor 承认在安全事件发生后，有客户暂停了项目。",
+        "generatedAt": "2026-12-18T06:37:57+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "c235c5e15c41ff01",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T03:55:41+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "chips",
+        "GPUs"
+      ],
+      "confidence": 0.8,
+      "score": 40,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "美商务部长卢特尼克拟要求芯片商给出口管制芯片加“自毁”软件",
+        "takeaway": "美国拟强制芯片厂商在受管制芯片中植入软件，一旦流入中国等禁售地即失效，出口管制从硬件延伸到软件层。",
+        "bullets": [
+          "卢特尼克称将要求芯片厂商在出口管制芯片中加入软件，使其流入禁售地后无法使用",
+          "目标是防止受管制芯片和 GPU 经走私进入中国",
+          "若落地，芯片厂商需在出口环节承担额外的软件管控责任"
+        ],
+        "detail": "美国商务部长卢特尼克表示，将要求芯片制造商在受出口管制的芯片中加入软件，一旦这些芯片出现在被禁止的地点，就会变得无法使用。此举意在堵住芯片和 GPU 被走私进入中国的漏洞，把出口管制从硬件层面延伸到软件层面。",
+        "generatedAt": "2026-12-18T06:37:58+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "4c1ecd2700a0e5d4",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to m…",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T03:30:32+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "小管道也能成大生意：Autofac 想用自动化切入工业硬件",
+        "takeaway": "风投偏爱火箭核反应堆这类大项目，Autofac 反其道而行，押注小管道的自动化制造。",
+        "bullets": [
+          "风投对工业硬件多采取自上而下路径，先看火箭、核反应堆等吸睛产品",
+          "Autofac 选择从小管道这一细分环节切入，试图用自动化解决制造难题",
+          "摘要未披露融资、客户或产品细节，具体进展仍待观察"
+        ],
+        "detail": "风投进入工业硬件时往往先追火箭、核反应堆这类高关注度产品，再往下拆解制造细节。Autofac 则反过来，盯上不起眼的小管道，想靠自动化把它做成大生意。原文未给出更多公司信息。",
+        "generatedAt": "2026-12-18T06:37:58+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "9d49dd51689c793a",
@@ -605,7 +1182,7 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "工行软开：百万量级配置如何自动比对，三层架构拆解",
         "takeaway": "工行软开分享研发测试环境一致性对比方案，用三层架构应对多技术产品、百万量级配置的自动化比对难题。",
@@ -616,7 +1193,8 @@
         ],
         "detail": "工行软开在 InfoQ 中国发表研究文章，讨论多技术产品、百万量级配置下如何做自动化对比。文章围绕研发测试环境一致性，拆解了“三层架构”对比方案，属于环境治理与测试工程实践分享。",
         "generatedAt": "2026-12-17T18:38:41+08:00"
-      }
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "2f4f7d47371effde",
@@ -639,7 +1217,8 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
       "id": "dce42ee0c03b1dd9",
@@ -664,7 +1243,81 @@
       "confidence": 1,
       "score": 35,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "20727025ebf6ec1b",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T03:18:22+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "announces"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "LG 为 2027 年显示器推出 AI 助手软件 AIbyME",
+        "takeaway": "LG 计划在 2027 年显示器上加入专属聊天机器人区域，把 AI 助手直接做进屏幕。",
+        "bullets": [
+          "LG 发布 AIbyME 软件，面向 2027 年款显示器",
+          "新显示器可划出专门区域运行聊天机器人",
+          "AI 助手从软件应用走向显示器内置功能"
+        ],
+        "detail": "LG 宣布为 2027 年推出的显示器配备名为 AIbyME 的“AI 助手”软件。该软件能让显示器划出一块专门区域来运行聊天机器人，相当于把 AI 交互直接整合进屏幕。",
+        "generatedAt": "2026-12-18T06:37:58+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "8e62c7269e7def9e",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T05:19:42+08:00",
+      "fetchedAt": "2026-12-18T06:37:46+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "美国安全审查为何盯上AI研究者的私生活",
+        "takeaway": "Wired播客讨论AI研究者申请安全许可时遭遇的意外障碍，以及G20上的AI焦虑。",
+        "bullets": [
+          "播客《Uncanny Valley》本期聚焦安全许可审查中的意外障碍",
+          "话题涉及AI研究者的性生活为何被联邦审查关注",
+          "同时讨论G20峰会的AI焦虑与卢特尼克参议院听证",
+          "节目还回答了听众提问"
+        ],
+        "detail": "本期《Uncanny Valley》播客拆解了AI研究者申请安全许可时遇到的意外阻碍，包括私生活被审查的问题；节目还聊了G20峰会上的AI焦虑、霍华德·卢特尼克的参议院听证会，并回应了听众提问。",
+        "generatedAt": "2026-12-18T06:37:59+08:00"
+      },
+      "pushedAt": "2026-12-18T06:38:00+08:00"
     }
   ],
   "topic": "ai"
