@@ -1,7 +1,44 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T23:27:00+08:00",
+  "updatedAt": "2026-12-19T01:57:05+08:00",
   "items": [
+    {
+      "id": "3aeade938fbaf241",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T16:00:00+08:00",
+      "fetchedAt": "2026-12-19T01:56:44+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "introducing",
+        "GPT"
+      ],
+      "confidence": 0.83,
+      "score": 72,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 发布 GPT-Live-1.2：支持全双工视频",
+        "takeaway": "OpenAI 推出 GPT-Live-1.2，可在 ChatGPT 和 API 中实时看视频并同步对话，交互更自然。",
+        "bullets": [
+          "GPT-Live-1.2 支持全双工视频，可边看边听边回应",
+          "该能力同时上线 ChatGPT 与 OpenAI API",
+          "面向需要实时视觉交互的开发者与应用场景"
+        ],
+        "detail": "OpenAI 发布 GPT-Live-1.2，把全双工视频能力带入 ChatGPT 和 OpenAI API。模型能在你共享画面时实时观看，同时听取并回应你的话，实现边看边说的同步交互。",
+        "generatedAt": "2026-12-19T01:56:59+08:00"
+      }
+    },
     {
       "id": "7e95224e1d951b34",
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -111,6 +148,40 @@
         ],
         "detail": "Thinking Machines 在首次展示实时 AI 模型约七个月后，正式推出限量预览。这家由 Murati 创立的公司在经历起伏的一年之后，终于兑现了此前预告的模型，被视为一次虽小但真实的进展。",
         "generatedAt": "2026-12-18T09:37:01+08:00"
+      }
+    },
+    {
+      "id": "d7e1ba763c15f50e",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T16:00:00+08:00",
+      "fetchedAt": "2026-12-19T01:56:44+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 56,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 揭秘 ChatGPT 智能界面：新响应格式加服务端编译器",
+        "takeaway": "OpenAI 公开 ChatGPT 智能界面的技术架构，展示如何让模型输出直接驱动原生界面渲染。",
+        "bullets": [
+          "采用新的响应格式，让模型输出可被界面系统解析",
+          "服务端编译器与客户端运行时配合，完成渲染链路",
+          "最终由平台原生渲染器呈现，而非简单文本输出"
+        ],
+        "detail": "OpenAI 介绍了 ChatGPT 中智能界面的构建方式：模型使用一种新的响应格式，经服务端编译器处理后，由客户端运行时解析，并交给平台原生渲染器展示。这套链路让回复不再只是纯文本，而是能呈现为更丰富的界面元素。",
+        "generatedAt": "2026-12-19T01:56:59+08:00"
       }
     },
     {
@@ -565,6 +636,43 @@
         "generatedAt": "2026-12-18T06:37:52+08:00"
       },
       "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "75dcf071e3ca634a",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 228 # Comments: 108",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T13:30:04+08:00",
+      "fetchedAt": "2026-12-19T01:56:44+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "open-source",
+        "github"
+      ],
+      "confidence": 1,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "开源 30MB Go 工具对标 OpenAI Skydive，登上 HN 热榜",
+        "takeaway": "一个约 30MB 的 Go 开源项目自称可替代 OpenAI Skydive，在 Hacker News 获 228 分、108 条讨论。",
+        "bullets": [
+          "项目名为 divemakeup，托管在 GitHub，用 Go 编写",
+          "体积约 30MB，主打轻量，对标 OpenAI Skydive",
+          "HN 上获 228 分、108 条评论，讨论热度较高"
+        ],
+        "detail": "Hacker News 上出现一个名为 divemakeup 的开源项目，作者称它是 OpenAI Skydive 的 Go 语言替代方案，体积约 30MB。该帖获得 228 分和 108 条评论，引发社区关注。",
+        "generatedAt": "2026-12-19T01:57:02+08:00"
+      }
     },
     {
       "id": "8a351246812d9d8b",
@@ -1413,6 +1521,42 @@
         ],
         "detail": "Anthropic 表示，其 Claude 智能体团队分析公开基因组数据，仅用两个月就提出数万个新生物学假说。公司从中挑出数百条组成 Claude Conjectures 猜想集，并拿出最高 1 亿美元资助独立研究者做实验验证。获批项目先拿 12 万美元和 10 万美元 Claude 使用额度，六个月内公开进展还能申请",
         "generatedAt": "2026-12-18T23:26:58+08:00"
+      }
+    },
+    {
+      "id": "73dd2a7b8870ab58",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T08:00:00+08:00",
+      "fetchedAt": "2026-12-19T01:56:44+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "ads"
+      ],
+      "confidence": 0.67,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 推出 Marketing 插件，ChatGPT 可一键生成营销物料",
+        "takeaway": "ChatGPT 新增营销插件，把客户调研直接转成广告、邮件和视频，营销内容生产门槛进一步降低。",
+        "bullets": [
+          "OpenAI 发布 Marketing 插件，面向营销场景",
+          "可从客户调研生成活动简报、品牌邮件、广告和视频",
+          "营销团队的内容生产流程有望被压缩"
+        ],
+        "detail": "OpenAI 为 ChatGPT 推出 Marketing 插件，用户可把客户调研结果转化为活动简报，并生成符合品牌调性的邮件、广告和视频。该插件意在把营销内容制作集中到 ChatGPT 内完成。",
+        "generatedAt": "2026-12-19T01:57:04+08:00"
       }
     },
     {
