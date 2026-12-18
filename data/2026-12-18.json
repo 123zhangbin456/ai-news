@@ -1,7 +1,45 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T10:49:18+08:00",
+  "updatedAt": "2026-12-18T16:55:23+08:00",
   "items": [
+    {
+      "id": "e73420fba4ba7636",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags:…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T15:10:13+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release",
+        "releases"
+      ],
+      "confidence": 0.5,
+      "score": 59,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "llm-openai-via-codex 0.1a1 发布：用 Codex 会话调用模型",
+        "takeaway": "Simon Willison 修复插件以兼容新版 LLM，可复用 Codex/ChatGPT 会话调用模型并计入现有订阅。",
+        "bullets": [
+          "插件 llm-openai-via-codex 发布 0.1a1 版本",
+          "修复与最新 LLM 版本的兼容性问题",
+          "复用现有 Codex/ChatGPT 会话访问模型",
+          "模型调用费用计入已有订阅"
+        ],
+        "detail": "Simon Willison 发布了 llm-openai-via-codex 0.1a1，修复了该插件与最新 LLM 版本的兼容性。插件会使用你现有的 OpenAI Codex/ChatGPT 会话，从而访问相关模型，产生的费用计入你已有的订阅。",
+        "generatedAt": "2026-12-18T16:55:17+08:00"
+      }
+    },
     {
       "id": "34127d6aefbdcf02",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -268,6 +306,44 @@
       "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
+      "id": "645675401c5f2ff0",
+      "title": "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展",
+      "url": "https://oschina.net/news/504390",
+      "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 30+ 种协议与 50+ 种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.2 最重要的更新：数据库 JDBC 插件——数据库类型从此可自由扩展；终端内置命令补全与密...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T15:42:01+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源",
+        "插件"
+      ],
+      "confidence": 0.63,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "开源终端 uniTerm v2.2 发布：新增 JDBC 插件，数据库类型可自由扩展",
+        "takeaway": "轻量开源终端 uniTerm 推出 v2.2，数据库支持从固定列表变为可扩展，用户可自行接入任意数据库。",
+        "bullets": [
+          "新增数据库 JDBC 插件，数据库类型可自由扩展",
+          "整合终端、文件传输、远程桌面、数据库、容器五大类协议",
+          "覆盖 30+ 协议与 50+ 数据库，安装包仅 20MB",
+          "内置 AI Agent，可规划并执行多轮 Shell 命令"
+        ],
+        "detail": "uniTerm 是一款轻量级一站式开源终端软件，把终端、文件传输、远程桌面、数据库客户端和容器等能力集成在一起，安装包只有 20MB。v2.2 最重要的更新是数据库 JDBC 插件，让数据库类型可以自由扩展；此外还加入了终端内置命令补全等功能。",
+        "generatedAt": "2026-12-18T16:55:17+08:00"
+      }
+    },
+    {
       "id": "b7179f5afc54b353",
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
@@ -341,6 +417,43 @@
         "generatedAt": "2026-12-18T02:09:37+08:00"
       },
       "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "2dbe068c3973855a",
+      "title": "Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能",
+      "url": "https://infoq.cn/article/XaMvsNI5w0wlSpg6XtCo",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T22:00:00+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "升级"
+      ],
+      "confidence": 0.6,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Quarkus 4.0 正式发布：升级 Vert.x 5 与 Hibernate ORM 8，新增 Quarkus Data",
+        "takeaway": "Quarkus 4.0 带来核心依赖大版本升级和新数据功能，Java 云原生开发者值得关注迁移成本。",
+        "bullets": [
+          "Quarkus 4.0 正式发布，升级 Vert.x 5 和 Hibernate ORM 8",
+          "引入 Quarkus Data 等新功能，扩展数据访问能力",
+          "面向 Java 云原生开发，升级需评估兼容性与迁移"
+        ],
+        "detail": "Quarkus 4.0 正式发布，核心依赖升级到 Vert.x 5 和 Hibernate ORM 8，并新增 Quarkus Data 等功能。对使用该框架的 Java 开发者来说，这是一次涉及底层组件的大版本更新，升级前需关注兼容性。",
+        "generatedAt": "2026-12-18T16:55:17+08:00"
+      }
     },
     {
       "id": "04a8bba1a9783d92",
@@ -531,6 +644,42 @@
       }
     },
     {
+      "id": "e86c773126ef292a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T13:00:13+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "阿拉伯语语音识别：提示词语言为何影响效果",
+        "takeaway": "Hugging Face 分享用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR 的经验，提示词语言会明显影响识别结果。",
+        "bullets": [
+          "案例来自 Hugging Face，使用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音识别",
+          "核心发现：提示词用什么语言写，会直接影响转写效果",
+          "对多语种 ASR 落地有参考价值，提示词设计不能照搬英文"
+        ],
+        "detail": "原文没有摘要，只给出标题。标题表明这是一篇关于阿拉伯语自动语音识别的实践分享：用 NVIDIA Nemotron 3.5 Transcribe 模型时，提示词的语言选择会影响识别表现，因此提示词语言值得单独讨论。",
+        "generatedAt": "2026-12-18T16:55:19+08:00"
+      }
+    },
+    {
       "id": "826ff95d406e8277",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -637,6 +786,40 @@
         ],
         "detail": "为给 Meta 在路易斯安那州农村规划的数据中心供电，当地公用事业公司 Entergy 希望新建七座燃气发电厂。这被视为一个突出案例：AI 的庞大能耗可能让附近居民承担更高的电费，同时也让美国国会新出台的许可法面临现实考验。",
         "generatedAt": "2026-12-18T10:49:18+08:00"
+      }
+    },
+    {
+      "id": "01bacdf31765e0d9",
+      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+      "url": "https://infoq.cn/article/9l0UJw58NipkLM7vjAMU",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T22:31:16+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "openJiuwen DataSwarm 以 49.43 分登顶 BIRD-Interact",
+        "takeaway": "openJiuwen DataSwarm 在 BIRD-Interact 榜单拿到 49.43 分登顶，展示 AI 理解企业数据的新进展。",
+        "bullets": [
+          "openJiuwen DataSwarm 在 BIRD-Interact 榜单以 49.43 分登顶",
+          "BIRD-Interact 是评估 AI 理解企业数据能力的基准",
+          "目标是让 AI 更准确地读懂企业数据"
+        ],
+        "detail": "InfoQ 中国报道，openJiuwen DataSwarm 在 BIRD-Interact 评测中以 49.43 分登顶。该榜单用于衡量 AI 理解企业数据的能力，这一成绩体现了其在企业数据场景下的表现。",
+        "generatedAt": "2026-12-18T16:55:18+08:00"
       }
     },
     {
@@ -1012,6 +1195,42 @@
       }
     },
     {
+      "id": "8555768d3c6826c0",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, desi…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T16:03:51+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "tools"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 设计工具先做复杂再简化，设计师角色被改写",
+        "takeaway": "AI 设计工具从复杂起步，设计师需主动做减法，而非决定做什么。",
+        "bullets": [
+          "AI 设计工具先产出宽泛复杂方案，与传统 MVP 路径相反",
+          "设计师工作从“决定做什么”转为“主动收敛简化”",
+          "可能改变产品设计流程与设计师核心技能要求"
+        ],
+        "detail": "Hang Xu 指出，过去做产品是从简单 MVP 逐步扩展到复杂大产品，而 AI 设计工具反其道而行，先给出宽泛复杂的方案，需要设计师主动把它缩减下来。设计师的职责因此从决定要做什么，转向在复杂产出中做取舍。",
+        "generatedAt": "2026-12-18T16:55:19+08:00"
+      }
+    },
+    {
       "id": "ba90af5f679633a7",
       "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
       "url": "https://infoq.cn/article/4soYkKwRXz5vOjCYZQ5m",
@@ -1161,6 +1380,81 @@
       "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
+      "id": "8d8732ea20c0682a",
+      "title": "DeepSeek 上线“语音助手”，支持四种音色切换",
+      "url": "https://oschina.net/news/504393",
+      "summary": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：贝壳、白浪、海星、暗潮。官方给的描述分别是百变活泼、明朗坚定、俏皮甜美、低沉浑厚——跟它那头鲸鱼标识是对得上的。这件事不算突然。2026 年 9 月 12 日就已经开了灰度测试，当时拿到资格的用户能...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T16:40:21+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "上线",
+        "DeepSeek"
+      ],
+      "confidence": 0.25,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek 上线语音助手，四种海洋系音色可选",
+        "takeaway": "DeepSeek 正式推出语音助手，支持陪聊、问答、查信息、帮写帮分析，并提供四种音色。",
+        "bullets": [
+          "功能覆盖陪聊、回答问题、查信息、帮写、帮分析",
+          "提供贝壳、白浪、海星、暗潮四种音色",
+          "音色命名呼应鲸鱼标识，官方描述为活泼、坚定、甜美、浑厚",
+          "此前已进行灰度测试，如今正式上线"
+        ],
+        "detail": "DeepSeek 正式上线语音助手，可用于陪聊、回答问题、查信息、帮写和帮分析。它提供贝壳、白浪、海星、暗潮四种音色，官方分别形容为百变活泼、明朗坚定、俏皮甜美、低沉浑厚，与鲸鱼标识相呼应。该功能此前已开启灰度测试。",
+        "generatedAt": "2026-12-18T16:55:20+08:00"
+      }
+    },
+    {
+      "id": "c37d96cdca3cc6a7",
+      "title": "Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理",
+      "url": "https://oschina.net/news/504388/mojolang-1-3-0",
+      "summary": "今年 8 月，Mojo 正式发布 1.0 稳定版。这门曾被宣传为\"Python 的超集，C 的速度\"的编程语言，在 AI 时代明确了自己的定位： GPU 编程、高性能计算和 AI 推理 —— 这些 Python 靠 C 扩展才能触及的领域。近日，Mojo 编程语言发布了 v1.3.0 更新，该版本里包含两项重要改动，放在一起看能看出这个语言的处境。一、添加...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T14:54:42+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "GPU"
+      ],
+      "confidence": 0.25,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Mojo 1.3.0 发布：主打 GPU 编程与 AI 推理",
+        "takeaway": "Mojo 1.0 稳定版后首次重要更新，继续强化 GPU 编程、高性能计算和 AI 推理定位。",
+        "bullets": [
+          "Mojo 1.3.0 发布，距 1.0 稳定版约数月",
+          "官方定位为 GPU 编程、高性能计算与 AI 推理",
+          "目标是覆盖 Python 需靠 C 扩展才能触及的领域",
+          "摘要提及两项重要改动，但具体内容未展开"
+        ],
+        "detail": "Mojo 今年 8 月发布 1.0 稳定版，曾被宣传为“Python 的超集，C 的速度”。在 AI 时代，它把定位明确为 GPU 编程、高性能计算和 AI 推理。近日发布的 v1.3.0 包含两项重要改动，摘要未给出细节。",
+        "generatedAt": "2026-12-18T16:55:20+08:00"
+      }
+    },
+    {
       "id": "c3e1656cde1ecc63",
       "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
       "url": "https://infoq.cn/article/ETLLqQ71SbDg9tDUNoF5",
@@ -1194,6 +1488,78 @@
         "generatedAt": "2026-12-18T02:09:42+08:00"
       },
       "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "432e667e9dd2e507",
+      "title": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
+      "url": "https://infoq.cn/article/BBjKBqGSCQms4GKH83Hp",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T23:22:28+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "榜单"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "InfoQ 2026 中国技术力量年度榜单揭晓：八大方向 120 项成果上榜",
+        "takeaway": "InfoQ 中国公布年度技术力量榜单，覆盖八大方向共 120 项成果，可作为观察国内技术趋势的参考。",
+        "bullets": [
+          "InfoQ 中国发布 2026 年度技术力量榜单",
+          "榜单覆盖八大方向，共 120 项成果上榜",
+          "原文未披露具体方向与上榜项目名单"
+        ],
+        "detail": "InfoQ 中国正式揭晓 2026 中国技术力量年度榜单，共有 120 项成果入选，分布在八个方向上。摘要未给出各方向的具体名称和上榜项目，需查看原文了解详情。",
+        "generatedAt": "2026-12-18T16:55:20+08:00"
+      }
+    },
+    {
+      "id": "f0d5102e5d5dde2d",
+      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "url": "https://infoq.cn/article/ofixbeYa8lkBqSaSxvZB",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T19:00:00+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Hugging Face 上线容器仓库，可托管 OCI 镜像与模型",
+        "takeaway": "Hugging Face 把模型托管扩展到容器镜像，让模型分发和部署更贴近生产环境。",
+        "bullets": [
+          "Hugging Face 推出容器仓库，支持托管 OCI 镜像",
+          "模型与镜像可在同一平台管理，简化分发",
+          "面向需要容器化部署模型的开发者与团队"
+        ],
+        "detail": "Hugging Face 新增容器仓库功能，可托管 OCI 镜像和模型。这意味着模型不再只以权重文件形式分发，还能打包成容器镜像统一管理，方便开发者直接用于部署。",
+        "generatedAt": "2026-12-18T16:55:21+08:00"
+      }
     },
     {
       "id": "f4110be563fa6a85",
@@ -1611,6 +1977,137 @@
       }
     },
     {
+      "id": "37899a6d09e278ba",
+      "title": "软件开发人员如何通过夯实基础来提升自我并保持高效",
+      "url": "https://infoq.cn/article/TMfgGYwhhaUDdyxeTmW7",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T21:00:00+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "开发者如何打牢基础，提升自我并保持高效",
+        "takeaway": "InfoQ 中国刊文讨论开发者夯实基础以提升自我、保持高效，但摘要未给出具体做法。",
+        "bullets": [
+          "来源为 InfoQ 中国，属开发者成长类内容",
+          "主题是夯实基础与保持高效之间的关系",
+          "摘要仅给出原文链接，未披露具体方法"
+        ],
+        "detail": "InfoQ 中国发布了一篇面向软件开发人员的文章，讨论如何通过夯实基础来提升自我并保持高效。目前摘要只提供了原文链接，没有展开具体观点或案例，读者需点击原文查看完整内容。",
+        "generatedAt": "2026-12-18T16:55:21+08:00"
+      }
+    },
+    {
+      "id": "38e25a44d1e18dca",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "url": "https://infoq.cn/article/VPXYELcGucNQp7TeU5EG",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T20:00:00+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Cloudflare 推出新功能：网站可为 AI 代理开放搜索端点",
+        "takeaway": "Cloudflare 让网站主动向 AI 代理提供搜索入口，内容方与 AI 抓取方的关系从被动拦截转向可控开放。",
+        "bullets": [
+          "Cloudflare 新增功能，允许网站为 AI 代理提供专用搜索端点",
+          "网站可自主决定向哪些 AI 代理开放内容，而非被动被抓取",
+          "对内容方而言，是在拦截与开放之间多了一个可控选项"
+        ],
+        "detail": "Cloudflare 宣布，网站可以为 AI 代理提供专门的搜索端点。这意味着站点能主动、可控地向 AI 代理开放内容，而不只是被动应对抓取或直接封禁。对内容发布方来说，这是在“拦截”和“全开放”之间新增的一种折中方案。",
+        "generatedAt": "2026-12-18T16:55:21+08:00"
+      }
+    },
+    {
+      "id": "15028352ef0cba80",
+      "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
+      "url": "https://leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+      "summary": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么变成算得过账的交付。这个专场的前身，是 2018 年 GAIR 大会首设的计算机视觉专场。此后八年里，Demetri Te…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T14:12:00+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "多模态"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GAIR 2026 设空间智能与多模态分论坛，MMLab 四代同台",
+        "takeaway": "多模态理解如何落地到空间表示与真机执行，是这场论坛要回答的核心问题。",
+        "bullets": [
+          "第九届 GAIR 大会 12 月 18 至 19 日在深圳前海举行，设五个分论坛",
+          "空间智能与多模态专场前身为 2018 年首设的计算机视觉专场",
+          "MMLab 首次四代同台，十位产学研嘉宾参与讨论",
+          "议题聚焦多模态能力如何接入空间表示、真机执行与商业交付"
+        ],
+        "detail": "第九届 GAIR 全球人工智能与机器人大会将于 12 月 18 至 19 日在深圳前海华侨城 JW 万豪酒店举办，除主论坛外设五个分论坛，空间智能与多模态是其中之一。该专场由 2018 年 GAIR 首设的计算机视觉专场演变而来，今年 MMLab 四代同台，十位产学研人士将讨论多模态理解如何对接空间表示与真机执行，并转",
+        "generatedAt": "2026-12-18T16:55:22+08:00"
+      }
+    },
+    {
+      "id": "41552c390ef53342",
+      "title": "2026 年，还在用 CMS 建站的开发者有多少拥抱 AI？",
+      "url": "https://oschina.net/news/504383/survey-finds-92-of-web-developers-now-use-ai",
+      "summary": "State of CMS 2026 是一份关于建站工具的调查，组织者是挪威的网页设计师 Bernt Roalkvam。调查问卷于 11 月 2 日上线，截至 12 月 2 日结束，任何人只要在建站、维护站点都能填。最后收到 291 份回答。数据已经以 CC BY 4.0 发布，原始 CSV 和 JSON 放在 GitHub 上。先把这份调查样本的分布情况说清楚，因为它决定了下...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T11:00:00+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "上线"
+      ],
+      "confidence": 0.2,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "7d06e1c4a44c54a8",
       "title": "AI巨头买空旧书：一道正在消失的护城河",
       "url": "https://tmtpost.com/8245169.html",
@@ -1630,6 +2127,75 @@
       "keywords": [],
       "confidence": 0,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e99e780bd0320f54",
+      "title": "英国手语新增 100 个 AI 相关词汇",
+      "url": "https://solidot.org/story?sid=86201",
+      "summary": "英国手语新增 100 个 AI 相关词汇和短语，其中包括 Deepfake,、AI slop、machine learning、AI psychosis、disinformation、guardrails、data bias 和 anthropomorphism。此前英国手语使用者表达这些术语只能通过逐个拼写字母的方式。聋人教师、手语语言学家和计算机专家组成的团队在英国皇家学会和爱丁堡大学的支持下共同开发了新的手语表达方式。自 2007 年以来英国手语新增了 7000 个新词…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T14:04:08+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "4463ef19f1b78682",
+      "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "url": "https://ifanr.com/1701933",
+      "summary": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T11:07:10+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "e53e44bb0348b2c5",
+      "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "url": "https://ifanr.com/1702137",
+      "summary": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T11:00:11+08:00",
+      "fetchedAt": "2026-12-18T16:55:10+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
       "related": [],
       "pushed": false
     }
