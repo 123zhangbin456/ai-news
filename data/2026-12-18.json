@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T06:38:00+08:00",
+  "updatedAt": "2026-12-18T09:03:54+08:00",
   "items": [
     {
       "id": "7379159793efdd5e",
@@ -457,6 +457,43 @@
       "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
+      "id": "59f1bf3e6f68d026",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary": "",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T06:51:03+08:00",
+      "fetchedAt": "2026-12-18T09:03:29+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Hugging Face 发布微调 NVIDIA Nemotron 3.5 Decision 教程，用于 Agent 模型交接",
+        "takeaway": "Hugging Face 给出微调 Nemotron 3.5 Decision 的实践路径，让 Agent 在任务间交接模型时更可控。",
+        "bullets": [
+          "Hugging Face 发布针对 NVIDIA Nemotron 3.5 Decision 的微调内容",
+          "主题聚焦 Agent 场景中的模型交接（Model Handoff）",
+          "面向需要多模型协作、任务转交的 Agent 开发者",
+          "属于算力芯片相关模型的应用侧实践，非新硬件发布"
+        ],
+        "detail": "Hugging Face 发布了一篇关于微调 NVIDIA Nemotron 3.5 Decision 的内容，目标是解决 Agent 中的模型交接问题。原文未提供摘要，具体方法、数据集和效果尚不明确，需查看原文确认。",
+        "generatedAt": "2026-12-18T09:03:52+08:00"
+      }
+    },
+    {
       "id": "826ff95d406e8277",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -640,6 +677,42 @@
       "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
+      "id": "88e497dece50bf7d",
+      "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "url": "https://tmtpost.com/8245032.html",
+      "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》制定支撑外向型企业产品绿色声明，应对国际碳关税等贸易壁垒；市场监管总局公开征集2027年国家计量技术规范制修订项目；国家太空领域“两个中心”挂牌运行；机器人将有数字身份，《机器人产品标识码》国标正式发…",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T07:20:00+08:00",
+      "fetchedAt": "2026-12-18T09:03:29+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片"
+      ],
+      "confidence": 0.38,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "马斯克否认SpaceX与博通合作研发AI芯片",
+        "takeaway": "马斯克公开否认SpaceX与博通合作开发AI芯片，相关传闻被澄清，但SpaceX自研芯片动向仍受关注。",
+        "bullets": [
+          "马斯克否认SpaceX与博通合作研发AI芯片",
+          "传闻涉及博通为SpaceX定制AI芯片，遭本人否认",
+          "SpaceX是否自研AI芯片仍无官方确认"
+        ],
+        "detail": "马斯克否认了SpaceX与博通合作研发AI芯片的传闻。此前有消息称双方将联合开发定制AI芯片，但马斯克本人出面澄清，目前SpaceX在AI芯片上的具体计划仍不明确。",
+        "generatedAt": "2026-12-18T09:03:51+08:00"
+      }
+    },
+    {
       "id": "006edd3580860493",
       "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
       "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
@@ -791,6 +864,78 @@
         "generatedAt": "2026-12-18T06:37:56+08:00"
       },
       "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "e36f0f7013ab99be",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near whe…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T06:32:19+08:00",
+      "fetchedAt": "2026-12-18T09:03:29+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "tool"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "把英国山脉“搬进”大峡谷：一个趣味地理对比工具",
+        "takeaway": "Simon Willison 做了个工具，把英国山脉叠进美国大峡谷，直观感受两地地形尺度差异。",
+        "bullets": [
+          "作者游览大峡谷时好奇：威尔士布雷肯比肯斯山脉能否塞进峡谷",
+          "工具将英国山脉与大峡谷进行尺度对比，展示地形落差",
+          "属于个人趣味项目，体现用工具回答日常好奇心的思路"
+        ],
+        "detail": "Simon Willison 回忆几年前在亚利桑那州大峡谷南缘俯瞰时，想到威尔士最大的布雷肯比肯斯山脉能否放进峡谷里。为此他做了这个工具，把英国山脉“搬”进大峡谷做直观对比，帮助理解两地地形的尺度差异。",
+        "generatedAt": "2026-12-18T09:03:51+08:00"
+      }
+    },
+    {
+      "id": "c58dc2e61b8f4a01",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T09:02:00+08:00",
+      "fetchedAt": "2026-12-18T09:03:29+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "investment"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "印度深科技雄心遇冷：首次融资初创公司数量下降53%",
+        "takeaway": "印度深科技创业公司融资难，Copperhead的困境折射出风投风险偏好与深科技野心之间的落差。",
+        "bullets": [
+          "Copperhead融资受挫，反映印度深科技公司募资困境",
+          "2026年获得首轮投资的印度深科技初创公司数量下降53%",
+          "风投风险偏好与印度深科技发展雄心出现错位"
+        ],
+        "detail": "印度深科技创业公司正面临融资寒冬。Copperhead的募资困境并非个例：2026年拿到首轮投资的印度深科技初创公司数量同比减少53%，显示风投机构对高风险、长周期的深科技项目趋于谨慎。",
+        "generatedAt": "2026-12-18T09:03:53+08:00"
+      }
     },
     {
       "id": "ba90af5f679633a7",
@@ -1158,6 +1303,40 @@
         "generatedAt": "2026-12-18T06:37:58+08:00"
       },
       "pushedAt": "2026-12-18T06:38:00+08:00"
+    },
+    {
+      "id": "bd65a0cba885228e",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T08:27:27+08:00",
+      "fetchedAt": "2026-12-18T09:03:29+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "写作的代价：不靠AI的人为何最受伤",
+        "takeaway": "Gilad Edelman 指出，AI 写作泛滥下，坚持自己动笔的人承受了最真实的情感成本。",
+        "bullets": [
+          "Edelman 认为受害者是那些不靠 AI 作弊的写作者",
+          "他们按老办法选词，逐字写下，情感代价极大",
+          "AI 写作普及可能让这种坚持显得更吃亏"
+        ],
+        "detail": "这段话把矛头指向写作领域：真正吃亏的是那些不肯用 AI 代笔的人。他们坚持自己选词、逐字落笔，过程痛苦，却可能最终才勉强写出点东西。",
+        "generatedAt": "2026-12-18T09:03:54+08:00"
+      }
     },
     {
       "id": "9d49dd51689c793a",
