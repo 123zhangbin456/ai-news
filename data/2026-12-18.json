@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-19T01:57:05+08:00",
+  "updatedAt": "2026-12-19T06:34:35+08:00",
   "items": [
     {
       "id": "3aeade938fbaf241",
@@ -26,7 +26,7 @@
       "confidence": 0.83,
       "score": 72,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 发布 GPT-Live-1.2：支持全双工视频",
         "takeaway": "OpenAI 推出 GPT-Live-1.2，可在 ChatGPT 和 API 中实时看视频并同步对话，交互更自然。",
@@ -37,7 +37,8 @@
         ],
         "detail": "OpenAI 发布 GPT-Live-1.2，把全双工视频能力带入 ChatGPT 和 OpenAI API。模型能在你共享画面时实时观看，同时听取并回应你的话，实现边看边说的同步交互。",
         "generatedAt": "2026-12-19T01:56:59+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "7e95224e1d951b34",
@@ -62,7 +63,7 @@
       "confidence": 0.5,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 请科学家验证 Claude 的数千项生物学“发现”",
         "takeaway": "Claude 智能体生成数万条生物学猜想，Anthropic 出资最高 1 亿美元请科学家在现实中验证。",
@@ -73,7 +74,8 @@
         ],
         "detail": "Anthropic 表示，其 Claude 智能体在生物学领域生成了“数万条”潜在发现。现在公司需要人类科学家在现实世界中检验这些“猜想”，并为此提供最高 1 亿美元的资金。",
         "generatedAt": "2026-12-18T23:26:57+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "e73420fba4ba7636",
@@ -99,7 +101,7 @@
       "confidence": 0.5,
       "score": 59,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "llm-openai-via-codex 0.1a1 发布：用 Codex 会话调用模型",
         "takeaway": "Simon Willison 修复插件以兼容新版 LLM，可复用 Codex/ChatGPT 会话调用模型并计入现有订阅。",
@@ -111,7 +113,8 @@
         ],
         "detail": "Simon Willison 发布了 llm-openai-via-codex 0.1a1，修复了该插件与最新 LLM 版本的兼容性。插件会使用你现有的 OpenAI Codex/ChatGPT 会话，从而访问相关模型，产生的费用计入你已有的订阅。",
         "generatedAt": "2026-12-18T16:55:17+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "34127d6aefbdcf02",
@@ -137,7 +140,7 @@
       "confidence": 1,
       "score": 58,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Thinking Machines 实时 AI 模型开启限量预览",
         "takeaway": "Murati 的 Thinking Machines 兑现承诺，实时 AI 模型进入限量预览，是动荡一年后的实质进展。",
@@ -148,7 +151,8 @@
         ],
         "detail": "Thinking Machines 在首次展示实时 AI 模型约七个月后，正式推出限量预览。这家由 Murati 创立的公司在经历起伏的一年之后，终于兑现了此前预告的模型，被视为一次虽小但真实的进展。",
         "generatedAt": "2026-12-18T09:37:01+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "d7e1ba763c15f50e",
@@ -171,7 +175,7 @@
       "confidence": 0,
       "score": 56,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 揭秘 ChatGPT 智能界面：新响应格式加服务端编译器",
         "takeaway": "OpenAI 公开 ChatGPT 智能界面的技术架构，展示如何让模型输出直接驱动原生界面渲染。",
@@ -182,7 +186,8 @@
         ],
         "detail": "OpenAI 介绍了 ChatGPT 中智能界面的构建方式：模型使用一种新的响应格式，经服务端编译器处理后，由客户端运行时解析，并交给平台原生渲染器展示。这套链路让回复不再只是纯文本，而是能呈现为更丰富的界面元素。",
         "generatedAt": "2026-12-19T01:56:59+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "7379159793efdd5e",
@@ -337,6 +342,43 @@
       "pushedAt": "2026-12-18T06:38:00+08:00"
     },
     {
+      "id": "ca0309f5641389a0",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://qbitai.com/2026/12/517972.html",
+      "summary": "大Bench理论是对的",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T21:33:17+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 52,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "MiniMax 发布金融 AI 评测集，40 位专家联手共创",
+        "takeaway": "MiniMax 推出金融领域 AI 评测基准，由 40 位专家共同打造，意在检验模型在金融场景的真实能力。",
+        "bullets": [
+          "MiniMax 发布金融 AI 评测集，由 40 位专家共同参与构建",
+          "定位为金融领域的「终极考卷」，用于评估模型专业表现",
+          "摘要称「大Bench理论是对的」，强调大规模基准的价值"
+        ],
+        "detail": "MiniMax 推出了一套面向金融领域的 AI 评测基准，由 40 位专家联手共创，被形容为金融 AI 的「终极考卷」。摘要提到「大Bench理论是对的」，即认为大规模评测集对衡量模型能力是有效的。",
+        "generatedAt": "2026-12-19T06:34:29+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
       "id": "6c5f962414b29bba",
       "title": "Meta’s Muse wants to be the voice of your app",
       "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
@@ -436,7 +478,7 @@
       "confidence": 0.63,
       "score": 51,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "开源终端 uniTerm v2.2 发布：新增 JDBC 插件，数据库类型可自由扩展",
         "takeaway": "轻量开源终端 uniTerm 推出 v2.2，数据库支持从固定列表变为可扩展，用户可自行接入任意数据库。",
@@ -448,7 +490,8 @@
         ],
         "detail": "uniTerm 是一款轻量级一站式开源终端软件，把终端、文件传输、远程桌面、数据库客户端和容器等能力集成在一起，安装包只有 20MB。v2.2 最重要的更新是数据库 JDBC 插件，让数据库类型可以自由扩展；此外还加入了终端内置命令补全等功能。",
         "generatedAt": "2026-12-18T16:55:17+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "b7179f5afc54b353",
@@ -549,7 +592,7 @@
       "confidence": 0.6,
       "score": 50,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Quarkus 4.0 正式发布：升级 Vert.x 5 与 Hibernate ORM 8，新增 Quarkus Data",
         "takeaway": "Quarkus 4.0 带来核心依赖大版本升级和新数据功能，Java 云原生开发者值得关注迁移成本。",
@@ -560,7 +603,8 @@
         ],
         "detail": "Quarkus 4.0 正式发布，核心依赖升级到 Vert.x 5 和 Hibernate ORM 8，并新增 Quarkus Data 等功能。对使用该框架的 Java 开发者来说，这是一次涉及底层组件的大版本更新，升级前需关注兼容性。",
         "generatedAt": "2026-12-18T16:55:17+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "04a8bba1a9783d92",
@@ -661,7 +705,7 @@
       "confidence": 1,
       "score": 48,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "开源 30MB Go 工具对标 OpenAI Skydive，登上 HN 热榜",
         "takeaway": "一个约 30MB 的 Go 开源项目自称可替代 OpenAI Skydive，在 Hacker News 获 228 分、108 条讨论。",
@@ -672,7 +716,8 @@
         ],
         "detail": "Hacker News 上出现一个名为 divemakeup 的开源项目，作者称它是 OpenAI Skydive 的 Go 语言替代方案，体积约 30MB。该帖获得 228 分和 108 条评论，引发社区关注。",
         "generatedAt": "2026-12-19T01:57:02+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "8a351246812d9d8b",
@@ -773,7 +818,7 @@
       "confidence": 1,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Hugging Face 发布微调 NVIDIA Nemotron 3.5 Decision 教程，用于 Agent 模型交接",
         "takeaway": "Hugging Face 给出微调 Nemotron 3.5 Decision 的实践路径，让 Agent 在任务间交接模型时更可控。",
@@ -785,7 +830,8 @@
         ],
         "detail": "Hugging Face 发布了一篇关于微调 NVIDIA Nemotron 3.5 Decision 的内容，目标是解决 Agent 中的模型交接问题。原文未提供摘要，具体方法、数据集和效果尚不明确，需查看原文确认。",
         "generatedAt": "2026-12-18T09:03:52+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "e86c773126ef292a",
@@ -810,7 +856,7 @@
       "confidence": 1,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "阿拉伯语语音识别：提示词语言为何影响效果",
         "takeaway": "Hugging Face 分享用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR 的经验，提示词语言会明显影响识别结果。",
@@ -821,7 +867,8 @@
         ],
         "detail": "原文没有摘要，只给出标题。标题表明这是一篇关于阿拉伯语自动语音识别的实践分享：用 NVIDIA Nemotron 3.5 Transcribe 模型时，提示词的语言选择会影响识别表现，因此提示词语言值得单独讨论。",
         "generatedAt": "2026-12-18T16:55:19+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "826ff95d406e8277",
@@ -918,7 +965,7 @@
       "confidence": 1,
       "score": 46,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Meta 路易斯安那 AI 数据中心：七座燃气电厂考验美国新许可法",
         "takeaway": "Meta 巨型数据中心需新建七座燃气电厂，暴露 AI 能耗与居民电费、审批流程的冲突。",
@@ -930,7 +977,8 @@
         ],
         "detail": "为给 Meta 在路易斯安那州农村规划的数据中心供电，当地公用事业公司 Entergy 希望新建七座燃气发电厂。这被视为一个突出案例：AI 的庞大能耗可能让附近居民承担更高的电费，同时也让美国国会新出台的许可法面临现实考验。",
         "generatedAt": "2026-12-18T10:49:18+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "01bacdf31765e0d9",
@@ -953,7 +1001,7 @@
       "confidence": 0,
       "score": 46,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "openJiuwen DataSwarm 以 49.43 分登顶 BIRD-Interact",
         "takeaway": "openJiuwen DataSwarm 在 BIRD-Interact 榜单拿到 49.43 分登顶，展示 AI 理解企业数据的新进展。",
@@ -964,7 +1012,8 @@
         ],
         "detail": "InfoQ 中国报道，openJiuwen DataSwarm 在 BIRD-Interact 评测中以 49.43 分登顶。该榜单用于衡量 AI 理解企业数据的能力，这一成绩体现了其在企业数据场景下的表现。",
         "generatedAt": "2026-12-18T16:55:18+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "bfc8ed9ba3f6a3a5",
@@ -990,7 +1039,7 @@
       "confidence": 0,
       "score": 46,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "特朗普称中国芯片将崛起；酒企因AI全员涨薪；阿维塔股权转让暂缓",
         "takeaway": "特朗普表态支持放松对华芯片管制，同时AI正改变企业用工与薪酬，阿维塔股权交易生变。",
@@ -1002,7 +1051,46 @@
         ],
         "detail": "特朗普表示支持放松对华芯片管制，认为美国不卖中国也能造出好芯片。一家知名酒企宣布因AI应用，员工每周只上4.5天班且全员年涨薪6000元。长安汽车暂缓阿维塔10%股权转让，欧盟则对TikTok开出137亿元罚单。",
         "generatedAt": "2026-12-18T23:26:57+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "7937d54a3be5daec",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T19:30:00+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "research"
+      ],
+      "confidence": 1,
+      "score": 46,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "OpenAI 量化人类对 AI 研究代理的监督能力",
+        "takeaway": "OpenAI 测量研究人员能否识别 Codex 在实验设计中的决策，以评估人类监督是否有效。",
+        "bullets": [
+          "OpenAI 发布研究，测量人类对 AI 研究代理的监督",
+          "追踪 Codex 设计实验时做出的决策",
+          "统计研究人员能识别这些决策的频率",
+          "关注代理介入研究后人类是否仍能保持知情"
+        ],
+        "detail": "OpenAI 对 AI 研究中的“人类监督”做了量化测量：记录 Codex 在设计实验时做出的决策，并统计研究人员能识别出这些决策的比例。这项研究关注的是，当 AI 代理参与研究流程后，人类是否还能跟上并有效把关。",
+        "generatedAt": "2026-12-19T06:34:31+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "50a40c75ee0d86bc",
@@ -1138,7 +1226,7 @@
       "confidence": 0.38,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "马斯克否认SpaceX与博通合作研发AI芯片",
         "takeaway": "马斯克公开否认SpaceX与博通合作开发AI芯片，相关传闻被澄清，但SpaceX自研芯片动向仍受关注。",
@@ -1149,7 +1237,8 @@
         ],
         "detail": "马斯克否认了SpaceX与博通合作研发AI芯片的传闻。此前有消息称双方将联合开发定制AI芯片，但马斯克本人出面澄清，目前SpaceX在AI芯片上的具体计划仍不明确。",
         "generatedAt": "2026-12-18T09:03:51+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "401d609c06fa1dca",
@@ -1174,7 +1263,7 @@
       "confidence": 1,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "AI竞争下大厂收权：字节、阿里、腾讯的三种集中逻辑",
         "takeaway": "AI同时要求资源集中与场景分散，大厂权力分配逻辑被迫重构，架构调整难度上升。",
@@ -1185,7 +1274,8 @@
         ],
         "detail": "文章指出，大厂以往按业务成熟度分配权力：成熟业务放权，新业务收权。但AI竞争同时要求资源高度集中和场景高度分散，两股力量方向相反，使架构调整面临更复杂考验，字节、阿里、腾讯由此形成三种集中逻辑。",
         "generatedAt": "2026-12-18T23:26:57+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "66f4ddbcb29e7cfe",
@@ -1211,7 +1301,7 @@
       "confidence": 0.38,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "MDSS v0.5.0 发布：AI 可照内部后台生成 Vue 与 AntD 代码",
         "takeaway": "OSCHINA 开源的设计引擎 MDSS 升级，支持带登录态抓取内部后台并自动脱敏，让 AI 直接产出前端代码。",
@@ -1223,7 +1313,46 @@
         ],
         "detail": "OSCHINA 团队开源的设计引擎 MDSS 发布 v0.5.0。新版本可带登录态抓取企业 SaaS 控制台和内部管理系统页面，生成本地产品档案并在保存前自动脱敏；代码输出扩展到 7 种主流前端技术栈，还提供后台版本提醒和一键安全升级。",
         "generatedAt": "2026-12-18T23:26:58+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "d89c0cd582d77935",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T08:00:00+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chips"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "OpenAI 模型在 Etched 芯片上跑通，28 小时优化出 Kimi-K3 内核",
+        "takeaway": "OpenAI 模型在 Etched 芯片上实现推理加速，28 小时即优化出接近性能上限的内核，显示新芯片适配效率。",
+        "bullets": [
+          "OpenAI 模型在 Etched 芯片上完成推理加速验证",
+          "团队用 28 小时构建并优化 Kimi-K3 内核",
+          "该内核达到预估性能上限的 97%",
+          "体现新芯片软件栈适配速度与潜力"
+        ],
+        "detail": "OpenAI 表示，其模型在 Etched 芯片上的推理速度得到提升。团队在 28 小时内完成并优化了一个 Kimi-K3 内核，性能达到预估上限的 97%，说明该芯片的软件适配效率较高。",
+        "generatedAt": "2026-12-19T06:34:31+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "006edd3580860493",
@@ -1401,7 +1530,7 @@
       "confidence": 1,
       "score": 44,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "把英国山脉“搬进”大峡谷：一个趣味地理对比工具",
         "takeaway": "Simon Willison 做了个工具，把英国山脉叠进美国大峡谷，直观感受两地地形尺度差异。",
@@ -1412,7 +1541,8 @@
         ],
         "detail": "Simon Willison 回忆几年前在亚利桑那州大峡谷南缘俯瞰时，想到威尔士最大的布雷肯比肯斯山脉能否放进峡谷里。为此他做了这个工具，把英国山脉“搬”进大峡谷做直观对比，帮助理解两地地形的尺度差异。",
         "generatedAt": "2026-12-18T09:03:51+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "c58dc2e61b8f4a01",
@@ -1437,7 +1567,7 @@
       "confidence": 1,
       "score": 44,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "印度深科技雄心遇冷：首次融资初创公司数量下降53%",
         "takeaway": "印度深科技创业公司融资难，Copperhead的困境折射出风投风险偏好与深科技野心之间的落差。",
@@ -1448,7 +1578,8 @@
         ],
         "detail": "印度深科技创业公司正面临融资寒冬。Copperhead的募资困境并非个例：2026年拿到首轮投资的印度深科技初创公司数量同比减少53%，显示风投机构对高风险、长周期的深科技项目趋于谨慎。",
         "generatedAt": "2026-12-18T09:03:53+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "8555768d3c6826c0",
@@ -1473,7 +1604,7 @@
       "confidence": 1,
       "score": 44,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "AI 设计工具先做复杂再简化，设计师角色被改写",
         "takeaway": "AI 设计工具从复杂起步，设计师需主动做减法，而非决定做什么。",
@@ -1484,7 +1615,8 @@
         ],
         "detail": "Hang Xu 指出，过去做产品是从简单 MVP 逐步扩展到复杂大产品，而 AI 设计工具反其道而行，先给出宽泛复杂的方案，需要设计师主动把它缩减下来。设计师的职责因此从决定要做什么，转向在复杂产出中做取舍。",
         "generatedAt": "2026-12-18T16:55:19+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "a3df51a2db2d7bf2",
@@ -1509,7 +1641,7 @@
       "confidence": 0.33,
       "score": 43,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 出资 1 亿美元，验证 Claude 生成的生物学假说",
         "takeaway": "Claude 智能体两个月产出数万条生物学假说，Anthropic 悬赏 1 亿美元请独立研究者做实验验证。",
@@ -1521,7 +1653,8 @@
         ],
         "detail": "Anthropic 表示，其 Claude 智能体团队分析公开基因组数据，仅用两个月就提出数万个新生物学假说。公司从中挑出数百条组成 Claude Conjectures 猜想集，并拿出最高 1 亿美元资助独立研究者做实验验证。获批项目先拿 12 万美元和 10 万美元 Claude 使用额度，六个月内公开进展还能申请",
         "generatedAt": "2026-12-18T23:26:58+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "73dd2a7b8870ab58",
@@ -1546,7 +1679,7 @@
       "confidence": 0.67,
       "score": 43,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 推出 Marketing 插件，ChatGPT 可一键生成营销物料",
         "takeaway": "ChatGPT 新增营销插件，把客户调研直接转成广告、邮件和视频，营销内容生产门槛进一步降低。",
@@ -1557,7 +1690,8 @@
         ],
         "detail": "OpenAI 为 ChatGPT 推出 Marketing 插件，用户可把客户调研结果转化为活动简报，并生成符合品牌调性的邮件、广告和视频。该插件意在把营销内容制作集中到 ChatGPT 内完成。",
         "generatedAt": "2026-12-19T01:57:04+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "ba90af5f679633a7",
@@ -1732,7 +1866,7 @@
       "confidence": 0.25,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "DeepSeek 上线语音助手，四种海洋系音色可选",
         "takeaway": "DeepSeek 正式推出语音助手，支持陪聊、问答、查信息、帮写帮分析，并提供四种音色。",
@@ -1744,7 +1878,8 @@
         ],
         "detail": "DeepSeek 正式上线语音助手，可用于陪聊、回答问题、查信息、帮写和帮分析。它提供贝壳、白浪、海星、暗潮四种音色，官方分别形容为百变活泼、明朗坚定、俏皮甜美、低沉浑厚，与鲸鱼标识相呼应。该功能此前已开启灰度测试。",
         "generatedAt": "2026-12-18T16:55:20+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "c37d96cdca3cc6a7",
@@ -1769,7 +1904,7 @@
       "confidence": 0.25,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Mojo 1.3.0 发布：主打 GPU 编程与 AI 推理",
         "takeaway": "Mojo 1.0 稳定版后首次重要更新，继续强化 GPU 编程、高性能计算和 AI 推理定位。",
@@ -1781,7 +1916,8 @@
         ],
         "detail": "Mojo 今年 8 月发布 1.0 稳定版，曾被宣传为“Python 的超集，C 的速度”。在 AI 时代，它把定位明确为 GPU 编程、高性能计算和 AI 推理。近日发布的 v1.3.0 包含两项重要改动，摘要未给出细节。",
         "generatedAt": "2026-12-18T16:55:20+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "74d040e89206b9d4",
@@ -1807,7 +1943,7 @@
       "confidence": 1,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "多邻国全面转向AI，部分老用户愤而弃用",
         "takeaway": "多邻国押注AI并加入强制小游戏，引发资深用户不满，但日活仍在增长。",
@@ -1818,7 +1954,43 @@
         ],
         "detail": "语言学习应用多邻国大力押注AI，还加入了更多必须玩的小游戏。一些铁杆用户因此抱怨内容出错、支线任务浪费时间，甚至愤而卸载；不过该应用的日活跃用户规模仍在继续扩大。",
         "generatedAt": "2026-12-18T23:26:58+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "394fa7cb902f1c67",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://qbitai.com/2026/12/517873.html",
+      "summary": "",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T17:38:37+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 42,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "两位Meta华人研究员创业做仿真RSI，机器人弹《献给爱丽丝》获上万点赞",
+        "takeaway": "两位前Meta华人研究员投身机器人仿真RSI创业，用机器人弹钢琴的视频展示技术，引发关注。",
+        "bullets": [
+          "两位前Meta华人研究员创业，方向是机器人仿真RSI",
+          "演示视频中机器人弹奏《献给爱丽丝》，获上万点赞",
+          "仿真RSI指在仿真环境中训练机器人，降低真机试错成本"
+        ],
+        "detail": "据量子位报道，两位曾在Meta任职的华人研究员创业，方向是机器人仿真RSI。他们发布的演示视频里，机器人弹奏《献给爱丽丝》，获得上万点赞。仿真RSI指在仿真环境中训练机器人，以降低真机试错成本。",
+        "generatedAt": "2026-12-19T06:34:32+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "c3e1656cde1ecc63",
@@ -1878,7 +2050,7 @@
       "confidence": 1,
       "score": 41,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "InfoQ 2026 中国技术力量年度榜单揭晓：八大方向 120 项成果上榜",
         "takeaway": "InfoQ 中国公布年度技术力量榜单，覆盖八大方向共 120 项成果，可作为观察国内技术趋势的参考。",
@@ -1889,7 +2061,8 @@
         ],
         "detail": "InfoQ 中国正式揭晓 2026 中国技术力量年度榜单，共有 120 项成果入选，分布在八个方向上。摘要未给出各方向的具体名称和上榜项目，需查看原文了解详情。",
         "generatedAt": "2026-12-18T16:55:20+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "f0d5102e5d5dde2d",
@@ -1914,7 +2087,7 @@
       "confidence": 1,
       "score": 41,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Hugging Face 上线容器仓库，可托管 OCI 镜像与模型",
         "takeaway": "Hugging Face 把模型托管扩展到容器镜像，让模型分发和部署更贴近生产环境。",
@@ -1925,7 +2098,8 @@
         ],
         "detail": "Hugging Face 新增容器仓库功能，可托管 OCI 镜像和模型。这意味着模型不再只以权重文件形式分发，还能打包成容器镜像统一管理，方便开发者直接用于部署。",
         "generatedAt": "2026-12-18T16:55:21+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "6cb65b8c7e9c0224",
@@ -1951,7 +2125,7 @@
       "confidence": 0,
       "score": 41,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "豆包换图标、梁汝波谈算力分配，AI 新闻速览",
         "takeaway": "字节跳动豆包 App 更新图标，CEO 梁汝波称高性能算力几乎全给大语言模型，AI 投入持续加码。",
@@ -1963,7 +2137,8 @@
         ],
         "detail": "字节跳动豆包 App 更换图标，引发网友讨论；CEO 梁汝波表示高性能算力目前几乎全部投入大语言模型。同期宇树回应研发投入不足 3 亿、用 35 亿闲置募集资金理财的质疑，三星则冻结 DX 部门 600 余名高管 2027 年年薪。",
         "generatedAt": "2026-12-18T23:26:59+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "f4110be563fa6a85",
@@ -2169,7 +2344,7 @@
       "confidence": 0,
       "score": 40,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "写作的代价：不靠AI的人为何最受伤",
         "takeaway": "Gilad Edelman 指出，AI 写作泛滥下，坚持自己动笔的人承受了最真实的情感成本。",
@@ -2180,7 +2355,44 @@
         ],
         "detail": "这段话把矛头指向写作领域：真正吃亏的是那些不肯用 AI 代笔的人。他们坚持自己选词、逐字落笔，过程痛苦，却可能最终才勉强写出点东西。",
         "generatedAt": "2026-12-18T09:03:54+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "18bb02ec90c158bd",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "url": "https://qbitai.com/2026/12/517852.html",
+      "summary": "还能兼容92号汽油",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T08:55:23+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "智己新旗舰31.98万起，L3级硬件标配、智驾与Token终身免费",
+        "takeaway": "智己把L3级硬件做成全系标配，并承诺智驾和Token终身免费，意在用配置与权益拉高旗舰性价比。",
+        "bullets": [
+          "智己最新旗舰起售价31.98万元",
+          "L3级硬件成为全系标配，而非选装",
+          "智驾功能与Token终身免费",
+          "车辆还能兼容92号汽油"
+        ],
+        "detail": "智己发布最新旗舰车型，起售价31.98万元。该车把L3级硬件做成标配，同时提供智驾和Token终身免费权益，并支持加92号汽油，主打配置与用车成本。",
+        "generatedAt": "2026-12-19T06:34:32+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "f77257d6cb75380d",
@@ -2203,7 +2415,7 @@
       "confidence": 0,
       "score": 38,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "博主教你学 AI，ChatGPT 却说这会毁掉你？",
         "takeaway": "AI 学习内容鱼龙混杂，连 ChatGPT 都提醒要警惕，值得思考如何与不确定性共处。",
@@ -2214,7 +2426,43 @@
         ],
         "detail": "文章讲的是博主教人学 AI，ChatGPT 却给出“这会毁掉你”的回应，由此引出与不确定性共处的话题。它提醒读者，面对网上大量 AI 学习内容，要保持自己的判断，别把工具或教程当成绝对答案。",
         "generatedAt": "2026-12-18T23:27:00+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "efc0c1c2038ed066",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://qbitai.com/2026/12/517984.html",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T22:40:25+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "腾势Z Racing纽北量产电车圈速登顶",
+        "takeaway": "腾势Z Racing以量产交付规格跑完纽北完整圈速，拿下量产电车圈速第一，值得关注。",
+        "bullets": [
+          "腾势Z Racing赛道版完成纽北完整圈速挑战",
+          "以量产交付规格参赛，非改装原型车",
+          "夺得量产电车纽北圈速第一"
+        ],
+        "detail": "腾势Z Racing赛道版在纽北赛道完成完整圈速挑战，并以量产交付规格参赛，最终夺得量产电车纽北圈速第一。",
+        "generatedAt": "2026-12-19T06:34:33+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "5e1c2569aed727fe",
@@ -2237,7 +2485,7 @@
       "confidence": 0,
       "score": 36,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "云图知行张凡：放弃地面采集，用AI生成全球地图",
         "takeaway": "地图行业老将创业，绕开传统采集重资产模式，押注大模型生成地图，瞄准全球市场。",
@@ -2249,7 +2497,80 @@
         ],
         "detail": "张凡在地图行业深耕十余年，先后任职高德和腾讯。2025年7月他离职创业，与两位高德时期的老同事成立云图知行。团队放弃大规模地面采集的传统路径，转而用大模型生成地图，并把目标市场定在全球而非中国。",
         "generatedAt": "2026-12-18T23:27:00+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "4bd47703c42fbe29",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://qbitai.com/2026/12/517876.html",
+      "summary": "Livo要做仿生大脑。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T17:38:27+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 36,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "陈安妮：就算破产也要做仿生Agent，Livo瞄准仿生大脑",
+        "takeaway": "快看漫画创始人陈安妮转向AI，称即使破产也要做仿生Agent，Livo要造仿生大脑。",
+        "bullets": [
+          "陈安妮在对话中表态：搞破产了也要做仿生Agent",
+          "Livo的目标是打造仿生大脑",
+          "从内容创业转向AI，押注仿生Agent方向"
+        ],
+        "detail": "量子位对话陈安妮，她表示即便搞到破产也要做仿生Agent。她提到的Livo要做仿生大脑，即围绕仿生思路构建Agent。",
+        "generatedAt": "2026-12-19T06:34:34+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "7a7690f841b01340",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://qbitai.com/2026/12/517864.html",
+      "summary": "还是算力的问题",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T17:32:41+08:00",
+      "fetchedAt": "2026-12-19T06:34:22+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "离职"
+      ],
+      "confidence": 0.5,
+      "score": 36,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+        "takeaway": "Jeff Dean 离职背后是算力之争，布林重回权力中心，谷歌 AI 组织格局或将生变。",
+        "bullets": [
+          "Jeff Dean 离职内幕被曝光，核心矛盾指向算力资源分配",
+          "联合创始人谢尔盖·布林重新掌权，介入谷歌 AI 决策",
+          "高层权力变动可能影响谷歌 AI 团队的资源与路线走向"
+        ],
+        "detail": "报道称，谷歌 Jeff Dean 离职的内幕与算力问题有关，矛盾焦点在资源分配上。与此同时，联合创始人谢尔盖·布林重新掌权，回到谷歌 AI 决策的核心位置。",
+        "generatedAt": "2026-12-19T06:34:34+08:00"
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "9d49dd51689c793a",
@@ -2435,7 +2756,7 @@
       "confidence": 1,
       "score": 35,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Laravel for Rust 开启公测：引入异步运行时与编译期安全保障",
         "takeaway": "Rust 生态迎来类 Laravel 的 Web 框架，异步运行时与编译期安全保障是最大卖点。",
@@ -2447,7 +2768,8 @@
         ],
         "detail": "Laravel for Rust 现已开放公测，主打异步运行时和编译期安全保障。它试图把 Laravel 的开发体验带到 Rust 生态，让开发者兼顾开发效率与性能、安全。",
         "generatedAt": "2026-12-18T10:49:17+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "37899a6d09e278ba",
@@ -2470,7 +2792,7 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "开发者如何打牢基础，提升自我并保持高效",
         "takeaway": "InfoQ 中国刊文讨论开发者夯实基础以提升自我、保持高效，但摘要未给出具体做法。",
@@ -2481,7 +2803,8 @@
         ],
         "detail": "InfoQ 中国发布了一篇面向软件开发人员的文章，讨论如何通过夯实基础来提升自我并保持高效。目前摘要只提供了原文链接，没有展开具体观点或案例，读者需点击原文查看完整内容。",
         "generatedAt": "2026-12-18T16:55:21+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "38e25a44d1e18dca",
@@ -2504,7 +2827,7 @@
       "confidence": 0,
       "score": 35,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Cloudflare 推出新功能：网站可为 AI 代理开放搜索端点",
         "takeaway": "Cloudflare 让网站主动向 AI 代理提供搜索入口，内容方与 AI 抓取方的关系从被动拦截转向可控开放。",
@@ -2515,7 +2838,8 @@
         ],
         "detail": "Cloudflare 宣布，网站可以为 AI 代理提供专门的搜索端点。这意味着站点能主动、可控地向 AI 代理开放内容，而不只是被动应对抓取或直接封禁。对内容发布方来说，这是在“拦截”和“全开放”之间新增的一种折中方案。",
         "generatedAt": "2026-12-18T16:55:21+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "15028352ef0cba80",
@@ -2540,7 +2864,7 @@
       "confidence": 1,
       "score": 35,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "GAIR 2026 设空间智能与多模态分论坛，MMLab 四代同台",
         "takeaway": "多模态理解如何落地到空间表示与真机执行，是这场论坛要回答的核心问题。",
@@ -2552,7 +2876,8 @@
         ],
         "detail": "第九届 GAIR 全球人工智能与机器人大会将于 12 月 18 至 19 日在深圳前海华侨城 JW 万豪酒店举办，除主论坛外设五个分论坛，空间智能与多模态是其中之一。该专场由 2018 年 GAIR 首设的计算机视觉专场演变而来，今年 MMLab 四代同台，十位产学研人士将讨论多模态理解如何对接空间表示与真机执行，并转",
         "generatedAt": "2026-12-18T16:55:22+08:00"
-      }
+      },
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "2bce7c1a02278a90",
@@ -2575,7 +2900,8 @@
       "confidence": 0,
       "score": 34,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "77279c3702141670",
@@ -2598,7 +2924,8 @@
       "confidence": 0,
       "score": 34,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "0c6972bbafa1bc11",
@@ -2621,7 +2948,8 @@
       "confidence": 0,
       "score": 34,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "c947ef0e30df8055",
@@ -2647,7 +2975,8 @@
       "confidence": 1,
       "score": 34,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "d993cfbe0c837619",
@@ -2670,7 +2999,8 @@
       "confidence": 0,
       "score": 34,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "41552c390ef53342",
@@ -2696,7 +3026,8 @@
       "confidence": 0.2,
       "score": 33,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "13cbaf8d88f8a49b",
@@ -2721,7 +3052,8 @@
       "confidence": 0,
       "score": 32,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "ebf192ae69bbb12e",
@@ -2747,7 +3079,8 @@
       "score": 32,
       "paperRank": 15,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "e83c47ed9ee4dbe3",
@@ -2773,7 +3106,8 @@
       "score": 31,
       "paperRank": 21,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "7d06e1c4a44c54a8",
@@ -2796,7 +3130,8 @@
       "confidence": 0,
       "score": 30,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "e99e780bd0320f54",
@@ -2819,7 +3154,8 @@
       "confidence": 0,
       "score": 30,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "29233d5b2f8814bc",
@@ -2844,7 +3180,8 @@
       "confidence": 1,
       "score": 30,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "5f6cb7d56ab16c77",
@@ -2869,7 +3206,8 @@
       "confidence": 0.33,
       "score": 30,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "4463ef19f1b78682",
@@ -2892,7 +3230,8 @@
       "confidence": 0,
       "score": 29,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "e53e44bb0348b2c5",
@@ -2915,7 +3254,8 @@
       "confidence": 0,
       "score": 29,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "00e95ee5a3e9cf78",
@@ -2938,7 +3278,8 @@
       "confidence": 0,
       "score": 29,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "2a6fee7ff4b98c04",
@@ -2963,7 +3304,8 @@
       "confidence": 1,
       "score": 29,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "1ac17e5a29e6c465",
@@ -2988,7 +3330,8 @@
       "confidence": 1,
       "score": 28,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "3f850181c4a09d86",
@@ -3014,7 +3357,8 @@
       "score": 25,
       "paperRank": 16,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "3a7cdd63e924a725",
@@ -3040,7 +3384,8 @@
       "score": 22,
       "paperRank": 16,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "85610b489214ab0a",
@@ -3066,7 +3411,8 @@
       "score": 22,
       "paperRank": 12,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "2e65fb6fb43ebd83",
@@ -3092,7 +3438,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "742d02b4f461da3a",
@@ -3118,7 +3465,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "6cb94dcd5b1d35a3",
@@ -3144,7 +3492,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "8e78fc8c05f9753c",
@@ -3170,7 +3519,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "e3247567cf46fc4f",
@@ -3196,7 +3546,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "39a0e17b53a0e134",
@@ -3222,7 +3573,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "040779f44339b35f",
@@ -3248,7 +3600,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "02857e2f08cfd3a2",
@@ -3274,7 +3627,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "90bb09138ffacc21",
@@ -3300,7 +3654,8 @@
       "score": 22,
       "paperRank": 11,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "47744bb49e2e2ed9",
@@ -3326,7 +3681,8 @@
       "score": 22,
       "paperRank": 10,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
       "id": "fb780cca4d71df94",
@@ -3352,7 +3708,8 @@
       "score": 22,
       "paperRank": 10,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "pushedAt": "2026-12-19T06:34:35+08:00"
     }
   ],
   "topic": "ai"
