@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-19T01:57:05+08:00",
+  "updatedAt": "2026-12-20T01:25:07+08:00",
   "items": [
     {
       "id": "d714817ae2f94085",
@@ -40,6 +40,42 @@
       }
     },
     {
+      "id": "d608a5b0482f64b6",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 281 # Comments: 92",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-20T24:14:51+08:00",
+      "fetchedAt": "2026-12-20T01:25:00+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "github"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Mitnc：除 Anthropic 外人人可用的 MIT 许可",
+        "takeaway": "一款开源工具把 MIT 许可改成“唯独排除 Anthropic”，在 Hacker News 引发热议，折射 AI 厂商与开源社区的关系张力。",
+        "bullets": [
+          "项目名为 Mitnc，托管在 GitHub，许可条款对 Anthropic 单独设限",
+          "Hacker News 上获得 281 分、92 条评论，讨论热度不低",
+          "做法本质是许可歧视，可能引发开源合规与法律争议"
+        ],
+        "detail": "Mitnc 是一个开源项目，其许可基本沿用 MIT，但明确把 Anthropic 排除在外，即除 Anthropic 之外的所有人都可按 MIT 条款使用。该帖在 Hacker News 上获得 281 分和 92 条评论，引发关于开源许可能否针对特定公司设限的讨论。",
+        "generatedAt": "2026-12-20T01:25:06+08:00"
+      }
+    },
+    {
       "id": "2e360d138e172f4c",
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "url": "https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
@@ -75,6 +111,43 @@
         ],
         "detail": "美国政府正在评估一项强制要求：让AI芯片在流入黑名单地区时自动失效。安全专家和英伟达都反对这一想法，认为这种“自毁开关”本身可能成为新的安全噩梦。",
         "generatedAt": "2026-12-19T01:57:04+08:00"
+      }
+    },
+    {
+      "id": "fc0348d59d93c83b",
+      "title": "Code-Blind Domain Expert Evaluation: Automated Manual Testing in Grok Bot (Client → Consultant)",
+      "url": "https://forum.cursor.com/t/code-blind-domain-expert-evaluation-automated-manual-testing-in-grok-bot-client-consultant/181056",
+      "summary": "Most AI testing setups read your codebase and generate unit or Playwright scripts. The catch is implementation bias : when an agent reads your code, it writes tautological tests that verify what the code currently does rather than what a re…",
+      "source": {
+        "id": "cursor-guides",
+        "name": "Cursor 论坛指南",
+        "weight": 2,
+        "type": "cursor"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-20T24:12:21+08:00",
+      "fetchedAt": "2026-12-20T01:25:00+08:00",
+      "category": "Cursor",
+      "keywords": [
+        "Cursor"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Cursor 论坛：不看代码的领域专家评测，Grok Bot 自动手动测试",
+        "takeaway": "让 AI 不读代码、只按需求做黑盒测试，避免测试只验证现有实现而漏掉真实缺陷。",
+        "bullets": [
+          "多数 AI 测试会读代码库再生成单元测试或 Playwright 脚本",
+          "读代码会带来实现偏差，测试变成对现有行为的同义反复",
+          "Grok Bot 提出“客户端→顾问”流程，用领域专家视角做自动手动测试",
+          "目标是验证需求本身，而非代码当前做了什么"
+        ],
+        "detail": "常见 AI 测试方案会先读代码再写单元测试或 Playwright 脚本，问题在于实现偏差：代理看过实现后，容易写出只验证代码当前行为的同义反复测试，而不是验证真实需求。Grok Bot 的“客户端→顾问”流程让领域专家在不看代码的情况下做自动化手动测试，以黑盒方式检验产品是否满足需求。",
+        "generatedAt": "2026-12-20T01:25:07+08:00"
       }
     }
   ],
