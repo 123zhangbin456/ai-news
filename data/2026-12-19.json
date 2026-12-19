@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T16:43:13+08:00",
+  "updatedAt": "2026-12-19T22:45:51+08:00",
   "items": [
     {
       "id": "94c4a016716c7c6e",
@@ -106,6 +106,42 @@
       "score": 59,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "0d3211cc7bf8d34d",
+      "title": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+      "url": "https://tmtpost.com/8246526.html",
+      "summary": "程序员最后一道防线，Anthropic也准备拆了",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T17:20:12+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 开源新语言 Rattle，程序员连代码都不用看了？",
+        "takeaway": "Anthropic 开源名为 Rattle 的新语言，被解读为要拆掉程序员“看代码”的最后一道防线，值得关注。",
+        "bullets": [
+          "Anthropic 开源新语言 Rattle，归类为开源工具",
+          "钛媒体称其意在拆掉程序员“最后一道防线”",
+          "摘要未披露 Rattle 的具体功能与实现细节"
+        ],
+        "detail": "钛媒体报道，Anthropic 开源了一门名为 Rattle 的新语言，并将其定位为开源工具。文章用“程序员最后一道防线，Anthropic 也准备拆了”来形容这一动作，暗示它可能改变程序员查看和编写代码的方式。不过摘要未给出 Rattle 的具体功能、技术细节或发布时间。",
+        "generatedAt": "2026-12-19T22:45:49+08:00"
+      }
     },
     {
       "id": "3b7112032653616a",
@@ -368,6 +404,40 @@
       "pushedAt": "2026-12-19T06:34:35+08:00"
     },
     {
+      "id": "24624bed3da2ed7b",
+      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "url": "https://tmtpost.com/8245322.html",
+      "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T17:23:08+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "阿里腾讯字节拟缩减多年内存采购合同并压价",
+        "takeaway": "AI三巨头正与三星、SK海力士重谈多年期内存合同，寻求减量压价，反映算力扩张节奏放缓。",
+        "bullets": [
+          "阿里、腾讯、字节正与三星、SK海力士重新谈判",
+          "寻求缩减已签多年期合同中的采购数量",
+          "同时压价，可能影响存储厂商长期订单预期"
+        ],
+        "detail": "阿里、腾讯、字节三家正与三星、SK海力士重新谈判，希望减少此前已签多年期合同中的内存采购量，并压低价格。此举意味着头部云厂商对内存需求的预期正在调整。",
+        "generatedAt": "2026-12-19T22:45:48+08:00"
+      }
+    },
+    {
       "id": "5a77f8cdd42ca010",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
@@ -547,6 +617,43 @@
         ],
         "detail": "12月18日，2026地平线技术生态大会在深圳开幕，主题为“新征程共远征”。大会汇聚生态与供应链伙伴，以及整车、具身智能领域的产业决策者和专家，围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开讨论。地平线创始人兼CEO余凯发表开场主旨演讲，探讨物理AI从技术突破走向产业应用的新阶段。",
         "generatedAt": "2026-12-19T16:43:09+08:00"
+      }
+    },
+    {
+      "id": "065abf3331e19344",
+      "title": "zblogMCP服务管家发布，让 AI 读懂你的网站",
+      "url": "https://oschina.net/news/504404",
+      "summary": "MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火基于这一协议做了 zblogMCP服务管家：装上它，支持 MCP 的 AI 客户端就能在 ApiKey 授权范围内读写博客的文章、分类、标签、媒体和评论。给 AI 一把有边界的钥匙，而不是把后台账号交出去。一起来看看呗~ 要求 Z-BlogPHP 1.7.0 Tenet 以上、P...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T21:07:30+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0.67,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "zblogMCP服务管家发布：让 AI 客户端按权限读写博客",
+        "takeaway": "开发者基于 MCP 协议做了 Z-BlogPHP 插件，AI 客户端可在 ApiKey 授权范围内读写博客内容，不必交出后台账号。",
+        "bullets": [
+          "开发者 @玄火 发布 zblogMCP服务管家，基于 MCP 协议",
+          "支持 MCP 的 AI 客户端可读写文章、分类、标签、媒体和评论",
+          "权限由 ApiKey 限定，而非直接交出后台账号",
+          "要求 Z-BlogPHP 1.7.0 Tenet 及以上版本"
+        ],
+        "detail": "MCP 协议让 AI 客户端能连接外部系统。开发者 @玄火 据此做了 zblogMCP服务管家插件：安装后，支持 MCP 的 AI 客户端可在 ApiKey 授权范围内读写博客的文章、分类、标签、媒体和评论。相当于给 AI 一把有边界的钥匙，而不是把后台账号交出去。",
+        "generatedAt": "2026-12-19T22:45:48+08:00"
       }
     },
     {
@@ -801,6 +908,79 @@
       }
     },
     {
+      "id": "037eb6fe043c7ae2",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T21:00:00+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "privacy"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "边境管控数据泄露：多国已调查，受影响者却未获通知",
+        "takeaway": "WIRED曝光边境旅行数据泄露后多国启动调查，但受影响个人至今未收到隐私风险通知。",
+        "bullets": [
+          "WIRED此前披露边境管控旅行数据存在广泛泄露问题",
+          "多个国家已就相关漏洞展开调查",
+          "受影响个人尚未被告知可能面临的隐私风险",
+          "报道指出名人并非此次数据泄露最严重的部分"
+        ],
+        "detail": "WIRED此前曝光边境管控旅行数据存在大范围泄露，随后多个国家已对相关漏洞启动调查。但报道指出，受影响的个人至今没有收到任何关于潜在隐私风险的通知，而名人并非这次泄露中最糟糕的部分。",
+        "generatedAt": "2026-12-19T22:45:51+08:00"
+      }
+    },
+    {
+      "id": "155416ba6d6dff3d",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://wired.com/story/dune-ai-weapons-warfare",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T19:00:00+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "banned"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "《沙丘》宇宙禁止思考机器，作者呼吁现实世界也该警惕AI武器",
+        "takeaway": "Wired AI 借《沙丘》设定发问：当科幻里的禁令照进现实，人类是否该重新审视AI武器。",
+        "bullets": [
+          "《沙丘》原著设定中“思考机器”被全面禁止",
+          "文章认为21世纪人类应重视这一虚构警示",
+          "讨论焦点指向AI武器化带来的现实风险"
+        ],
+        "detail": "弗兰克·赫伯特的《沙丘》系列描绘了一个禁止“思考机器”的宇宙。Wired AI 的文章认为，21世纪的人类或许该认真对待这一设定，反思AI武器可能带来的后果。",
+        "generatedAt": "2026-12-19T22:45:50+08:00"
+      }
+    },
+    {
       "id": "0f252200e3f7321a",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
@@ -918,6 +1098,77 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "6f2cd88644e813ce",
+      "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+      "url": "https://tmtpost.com/8246373.html",
+      "summary": "这条路没有捷径，却走得扎实、走得长远。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T18:09:39+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "4f7e79e4556e672a",
+      "title": "具身公司的城墙会被大模型“冲垮”吗？",
+      "url": "https://tmtpost.com/8246190.html",
+      "summary": "具身智能提前开始“大逃杀”？",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T17:20:11+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "dd322b8f08ed22cf",
+      "title": "人形机器人跑一场马拉松，能改进技术上千项",
+      "url": "https://tmtpost.com/8246636.html",
+      "summary": "人形机器人跑一场马拉松，能改进技术上千项",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-19T15:55:38+08:00",
+      "fetchedAt": "2026-12-19T22:45:37+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 28,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"
