@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T09:14:31+08:00",
+  "updatedAt": "2026-12-20T10:27:57+08:00",
   "items": [
     {
       "id": "d714817ae2f94085",
@@ -73,6 +73,42 @@
         ],
         "detail": "Anthropic 表示，预计这一做法不会受欢迎。TechCrunch 由此发问：这究竟是为了安全而限制 AI 研究，还是为了削弱竞争对手。",
         "generatedAt": "2026-12-20T05:48:18+08:00"
+      }
+    },
+    {
+      "id": "362fb6bcea27872a",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "url": "https://infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-20T18:00:00+08:00",
+      "fetchedAt": "2026-12-20T10:27:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "e2e：用你自己的 Claude Code 或 Codex 登录，经 ACP 运行代理测试步骤",
+        "takeaway": "e2e 让端到端测试直接复用个人 Claude Code 或 Codex 登录，通过 ACP 驱动代理执行测试步骤。",
+        "bullets": [
+          "e2e 支持复用 Claude Code 或 Codex 的登录态",
+          "测试步骤由代理经 ACP 协议执行",
+          "面向需要代理参与端到端测试的开发者"
+        ],
+        "detail": "e2e 是一个新工具，允许你使用自己已有的 Claude Code 或 Codex 登录，通过 ACP 协议运行代理测试步骤。也就是说，端到端测试中的部分步骤可以交给代理来完成，而不必另配一套凭证。",
+        "generatedAt": "2026-12-20T10:27:57+08:00"
       }
     },
     {
