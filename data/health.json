@@ -108,9 +108,9 @@
     "lastOkDay": "2026-12-20"
   },
   "hackernews": {
-    "failDays": 0,
-    "lastFailDay": null,
-    "lastError": null,
+    "failDays": 1,
+    "lastFailDay": "2026-12-20",
+    "lastError": "网络请求失败",
     "lastOkDay": "2026-12-20"
   },
   "localllama": {
@@ -128,7 +128,7 @@
   "arxiv-cl": {
     "failDays": 2,
     "lastFailDay": "2026-12-20",
-    "lastError": "订阅源为空或格式无法解析",
+    "lastError": "HTTP 403",
     "lastOkDay": "2026-12-19"
   },
   "cursor-changelog": {
