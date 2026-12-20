@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-19T08:57:04+08:00",
+  "updatedAt": "2026-12-20T08:14:21+08:00",
   "items": [
     {
       "id": "3aeade938fbaf241",
@@ -3405,6 +3405,31 @@
       "related": [],
       "pushed": true,
       "pushedAt": "2026-12-19T06:34:35+08:00"
+    },
+    {
+      "id": "acb691f532d071f9",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T23:33:37+08:00",
+      "fetchedAt": "2026-12-20T08:14:14+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release"
+      ],
+      "confidence": 1,
+      "score": 27,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "3f850181c4a09d86",
