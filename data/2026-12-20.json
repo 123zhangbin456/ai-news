@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T08:14:21+08:00",
+  "updatedAt": "2026-12-20T09:14:31+08:00",
   "items": [
     {
       "id": "d714817ae2f94085",
@@ -253,6 +253,40 @@
         ],
         "detail": "这是 Hacker News 上的一篇博客文章，标题为《别按 Claude API 费率付费》，链接指向作者 lukasschwab 的个人博客。帖子获得 215 分和 90 条评论，说明开发者对 Claude API 成本问题关注度不低。摘要未给出具体省钱方法，需阅读原文。",
         "generatedAt": "2026-12-20T08:14:20+08:00"
+      }
+    },
+    {
+      "id": "b34e890b7dde0a76",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-20T07:56:01+08:00",
+      "fetchedAt": "2026-12-20T09:14:25+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Datasette 官网与圣诞倒数日历如何用 Datasette 自举",
+        "takeaway": "Simon Willison 揭秘 datasette.io 与圣诞倒数日历的搭建方式，展示 Datasette 的自举能力。",
+        "bullets": [
+          "datasette.io 网站本身运行在 Datasette 之上",
+          "新推出的圣诞倒数日历也基于 Datasette 构建",
+          "视频文字稿页面同样由 Datasette 驱动"
+        ],
+        "detail": "Simon Willison 在 Advent Day 19 中带读者幕后探访 datasette.io 的搭建方式，介绍新圣诞倒数日历的实现，以及视频文字稿页面如何运行在 Datasette 之上。",
+        "generatedAt": "2026-12-20T09:14:31+08:00"
       }
     },
     {
