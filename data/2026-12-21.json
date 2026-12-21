@@ -1,7 +1,44 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T17:48:56+08:00",
+  "updatedAt": "2026-12-22T03:34:42+08:00",
   "items": [
+    {
+      "id": "6c6bf9729b708b2e",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "introducing"
+      ],
+      "confidence": 1,
+      "score": 66,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 推出 Voyager 计划，向企业和研究者开放下一代 AI 能力",
+        "takeaway": "OpenAI 新计划让企业和研究者提前用上下一代 AI 能力，用于攻克长期难题。",
+        "bullets": [
+          "OpenAI 发布新计划 Voyager，面向企业和研究者开放",
+          "目标是让用户获得 AI 能力的下一次重大跃升",
+          "用于解决长期难题、实现此前不可能的结果",
+          "具体开放方式与时间表尚未在摘要中说明"
+        ],
+        "detail": "OpenAI 宣布推出 Voyager 计划，让企业和研究者能够用上 AI 能力的下一次重大突破。该计划面向解决长期存在的问题，并实现过去无法达成的结果。摘要未披露具体能力内容、申请方式或时间安排。",
+        "generatedAt": "2026-12-22T03:34:32+08:00"
+      }
+    },
     {
       "id": "f6cd6655a213e48d",
       "title": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率",
@@ -193,6 +230,40 @@
       }
     },
     {
+      "id": "bc70442d24cc56c0",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:34:10+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 想用“困惑度”给 AI 设限，研究者指出盲区",
+        "takeaway": "OpenAI 提出用困惑度衡量前沿模型能力，但研究者认为该方法存在盲区，未必可靠。",
+        "bullets": [
+          "OpenAI 认为困惑度可准确衡量前沿 AI 模型的能力",
+          "研究者指出该方法并非像听起来那么简单，存在盲区",
+          "若被用于给 AI 设“限速”，测量偏差可能影响监管判断"
+        ],
+        "detail": "OpenAI 提出，困惑度（perplexity）可以用来准确衡量前沿 AI 模型的能力，进而为 AI 发展设置“限速”。但研究者提醒，这一方法并不像听起来那么简单，仍存在盲区，可能影响其作为监管依据的可靠性。",
+        "generatedAt": "2026-12-22T03:34:34+08:00"
+      }
+    },
+    {
       "id": "a7b4b6878ad881f0",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "url": "https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -304,6 +375,81 @@
       }
     },
     {
+      "id": "f63c4d8b71c53fa6",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:44:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 用 GPT-Ada 两周做出两款游戏",
+        "takeaway": "OpenAI 展示 GPT-Ada 的游戏开发能力，两周内完成两款游戏，值得关注 AI 辅助游戏制作的进展。",
+        "bullets": [
+          "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏",
+          "与电影制作人合作改编了 CRITTERZ",
+          "从零开始打造了 Bite Size Town",
+          "展示 AI 在游戏开发中的快速原型能力"
+        ],
+        "detail": "OpenAI 宣布用 GPT-Ada 在两周内开发了两款游戏：与电影制作人合作改编了 CRITTERZ，并从零构建了 Bite Size Town。这展示了 AI 在游戏开发中的快速原型制作潜力。",
+        "generatedAt": "2026-12-22T03:34:34+08:00"
+      }
+    },
+    {
+      "id": "b720688acb97e81a",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "product",
+        "integration",
+        "assistant"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Instinct 成首个获准接入亚马逊商品数据的 AI 助手",
+        "takeaway": "Instinct 与亚马逊达成合作，AI 代理可在推荐中直接展示亚马逊商品，第三方助手首次获官方购物集成。",
+        "bullets": [
+          "Instinct 与亚马逊建立合作，AI 代理可调用亚马逊商品列表",
+          "它是首个获亚马逊批准的第三方个人 AI 购物集成",
+          "用户可在 AI 推荐中直接看到亚马逊商品，购物入口前移"
+        ],
+        "detail": "Instinct 与亚马逊达成合作，其 AI 代理在给出商品推荐时可以纳入亚马逊的商品列表。这使 Instinct 成为首个获得亚马逊官方批准的第三方个人 AI 助手购物集成。",
+        "generatedAt": "2026-12-22T03:34:36+08:00"
+      }
+    },
+    {
       "id": "81e9af1b5d750b59",
       "title": "程序员集体掀桌，“拒绝Claude”一天破万星",
       "url": "https://tmtpost.com/8247824.html",
@@ -374,6 +520,42 @@
         ],
         "detail": "qOntology 本体工程平台 v1.1.7 正式发布，本次更新围绕 AI 辅助建模、智能问答和项目版本管理展开。平台优化了属性映射与模型采纳流程，增强了业务意图识别和多条件查询能力，并新增知识图谱抽取消息提醒，以提升核心功能的完整性与使用体验。",
         "generatedAt": "2026-12-21T17:48:45+08:00"
+      }
+    },
+    {
+      "id": "161319e6b534ba7a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T14:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 发布 GPT-Ada，助物理学家攻克数十年难题",
+        "takeaway": "GPT-Ada 在加速宇宙建模与标准模型实时模拟上取得进展，显示 AI 正进入基础物理研究。",
+        "bullets": [
+          "两篇预印本论文描述 GPT-Ada 的物理研究应用",
+          "帮助物理学家建模加速膨胀的宇宙",
+          "推进标准模型的实时模拟，向数十年难题靠近"
+        ],
+        "detail": "两篇预印本论文中，物理学家介绍了 GPT-Ada 如何协助他们为加速膨胀的宇宙建立模型，并在实时模拟标准模型方面取得更接近目标的进展。",
+        "generatedAt": "2026-12-22T03:34:37+08:00"
       }
     },
     {
@@ -448,6 +630,46 @@
         ],
         "detail": "DHH 在公开场合批评微信和支付宝的使用体验，认为它们做得“太糟糕”。同时他力挺开源模型，并直接质问 Dario 和 Altman 在担心什么，把矛头指向闭源 AI 路线。",
         "generatedAt": "2026-12-21T09:51:16+08:00"
+      }
+    },
+    {
+      "id": "e7dd521d36ebfc30",
+      "title": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
+      "url": "https://oschina.net/news/504439/openai-gpt-live-1-2",
+      "summary": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，GPT 边看你边回答。 12 月 18 日，OpenAI 发布 GPT-Live-1.2。它在 GPT-Live-1 的全双工音频架构上增加了原生实时视频：对话过程中，模型持续处理来自摄像头或共享屏幕的语音和视频帧，同时判断什么时候该开...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T19:03:40+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "上线",
+        "升级",
+        "语音模型",
+        "GPT"
+      ],
+      "confidence": 0.89,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 发布 GPT-Live-1.2：语音模型升级为边听边说边看",
+        "takeaway": "GPT-Live-1.2 在上一代全双工音频基础上加入原生实时视频，模型可同时处理语音与画面并判断何时开口。",
+        "bullets": [
+          "12 月 18 日 OpenAI 发布 GPT-Live-1.2，主打全双工视频能力",
+          "摄像头或共享屏幕保持开启，模型持续处理语音与视频帧",
+          "由「边听边说」升级为「边听、边说、边看」，可自主判断何时回应"
+        ],
+        "detail": "上一代 GPT-Live 语音模型已能边听边说，GPT-Live-1.2 在此基础上加入原生实时视频。对话时摄像头或共享屏幕持续开启，模型同步处理语音和视频帧，并自行判断何时开口回答。",
+        "generatedAt": "2026-12-22T03:34:37+08:00"
       }
     },
     {
@@ -667,6 +889,115 @@
       }
     },
     {
+      "id": "239a2d3d90de44f3",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:52:36+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 代理 Instinct 可逛亚马逊，结账仍需 Alexa 把关",
+        "takeaway": "亚马逊与 Instinct 合作做代理式购物，但结账环节仍由 Alexa 介入，显示平台对交易入口的掌控。",
+        "bullets": [
+          "Instinct 代理现在能帮用户浏览亚马逊商品",
+          "结账必须通过 Alexa 完成，亚马逊保留交易入口",
+          "双方合作属于代理式购物（agentic commerce）方向",
+          "其他 AI 代理想接入亚马逊，可能面临类似限制"
+        ],
+        "detail": "亚马逊与 AI 代理 Instinct 达成合作，让后者可以代用户浏览亚马逊商品。但结账环节仍要回到 Alexa，亚马逊借此把最终交易留在自家生态内。这反映出平台在代理式购物中既想借力 AI，又不愿放弃交易控制权。",
+        "generatedAt": "2026-12-22T03:34:39+08:00"
+      }
+    },
+    {
+      "id": "497d4497e8cb11f5",
+      "title": "九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”",
+      "url": "https://leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html",
+      "summary": "12月19日，雷峰网在深圳举行的第九届全球人工智能与机器人大会（GAIR 2026）上揭晓AIR 50强榜单。九章云极DataCanvas获评“最佳基础设施奖”类别下的“年度AI Infra计算优化突破奖”。 GAIR 2026大会现场，九章云极获颁“年度AI Infra计算优化突破奖” 自2016年创立以来，GAIR汇聚了图灵奖和诺贝尔奖得主、院士、人工智能国际顶会主席及众多科技企业领袖，持续关注人工智能的前沿突破与产业实践。雷峰网在“最佳基础设施奖”的评选说明中写道：“每…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T19:11:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "榜单"
+      ],
+      "confidence": 1,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "九章云极获雷峰网年度AI Infra计算优化突破奖",
+        "takeaway": "九章云极在GAIR 2026上获AI基础设施计算优化奖，反映其算力优化能力获行业认可。",
+        "bullets": [
+          "雷峰网在GAIR 2026揭晓AIR 50强榜单",
+          "九章云极DataCanvas获最佳基础设施奖类别奖项",
+          "奖项聚焦AI Infra计算优化突破"
+        ],
+        "detail": "12月19日，雷峰网在深圳举行的第九届全球人工智能与机器人大会（GAIR 2026）上公布AIR 50强榜单。九章云极DataCanvas获评“最佳基础设施奖”类别下的“年度AI Infra计算优化突破奖”。GAIR自2016年创办，持续关注AI前沿突破与产业实践。",
+        "generatedAt": "2026-12-22T03:34:39+08:00"
+      }
+    },
+    {
+      "id": "e28ac064dbc40cc5",
+      "title": "cc4g v0.4.0 发布，Web图形化AI工作台",
+      "url": "https://oschina.net/news/504440",
+      "summary": "cc4g v0.4.0 更新说明 cc4g是一个图形化工作台，本身不提供AI模型服务——AI能力来自Claude Code / Codex / OpenCode 这些AI编程引擎，需要你已有的账号或第三方模型供应商。支持在线安装Node.js、Claude Code、Codex、OpenCode，新手也能操作，简化AI引擎集成/部署。 ✨ 新功能使用统计设置菜单新增「使用统计」： ...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:16:34+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Claude"
+      ],
+      "confidence": 0.38,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "cc4g v0.4.0 发布：Web 图形化 AI 工作台，新增使用统计",
+        "takeaway": "cc4g 本身不提供模型，而是把 Claude Code、Codex 等 AI 编程引擎做成图形化工作台，新版加入使用统计。",
+        "bullets": [
+          "cc4g 是 Web 图形化工作台，AI 能力来自 Claude Code、Codex、OpenCode 等引擎",
+          "需自备账号或第三方模型供应商，平台本身不提供模型服务",
+          "支持在线安装 Node.js 及各 AI 引擎，降低新手集成部署门槛",
+          "v0.4.0 在设置菜单新增「使用统计」功能"
+        ],
+        "detail": "cc4g v0.4.0 发布。它本身不提供 AI 模型服务，AI 能力来自 Claude Code、Codex、OpenCode 等编程引擎，用户需使用已有账号或第三方模型供应商。新版支持在线安装 Node.js 和这些引擎，方便新手部署，并在设置菜单新增「使用统计」。",
+        "generatedAt": "2026-12-22T03:34:39+08:00"
+      }
+    },
+    {
       "id": "1b3b06bef88b4ab8",
       "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
       "url": "https://leiphone.com/category/industrynews/9Pipd1fMME3bOoSq.html",
@@ -701,6 +1032,80 @@
         ],
         "detail": "稀土掘金公布了2026 JueJinXLab年度大会议程。大会12月26日（周六）在深圳大中华希尔顿酒店举办，主题是“AI带来的新生意”。上午主论坛从产业变化谈起，下午四个分会场分别讨论智能体如何参与日常工作、开发者如何找到第一个用户、产品如何打开国内外市场。现场还有展区体验和四场播客开放麦，线下观众可免费报名。",
         "generatedAt": "2026-12-21T17:48:49+08:00"
+      }
+    },
+    {
+      "id": "170ba5429b3cb1a3",
+      "title": "Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力",
+      "url": "https://oschina.net/news/504437",
+      "summary": "Apache Doris 4.2.0 正式发布。面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，Apache Doris 4.2 进一步拓展统一 SQL 引擎的能力边界。新版本集成 Lance 数据访问与搜索能力，支持在多模态数据湖上灵活开展向量搜索、全文搜索与即席分析；引入 S3 原生倒排索引 SNII，提升海量 Agent 日志的检索效率，降低长...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T18:24:47+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "多模态"
+      ],
+      "confidence": 0.25,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Apache Doris 4.2 发布：强化 AI 搜索与 Agent 可观测性",
+        "takeaway": "Doris 4.2 把向量、全文搜索和湖仓分析统一到 SQL 引擎，面向 AI 搜索与 Agent 日志场景。",
+        "bullets": [
+          "集成 Lance 数据访问与搜索，支持多模态湖仓上的向量、全文与即席分析",
+          "新增 S3 原生倒排索引 SNII，提升海量 Agent 日志检索效率",
+          "统一 SQL 引擎能力边界进一步扩展，覆盖实时分析与湖仓场景"
+        ],
+        "detail": "Apache Doris 4.2.0 正式发布，面向 AI 搜索、Agent 可观测性、多模态湖仓和实时分析。新版本集成 Lance 数据访问与搜索能力，可在多模态数据湖上做向量搜索、全文搜索和即席分析；同时引入 S3 原生倒排索引 SNII，用于提升海量 Agent 日志的检索效率。",
+        "generatedAt": "2026-12-22T03:34:40+08:00"
+      }
+    },
+    {
+      "id": "9f6436a280112473",
+      "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "url": "https://leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "summary": "要闻提示 1.特朗普：芯片是中国制造的，不卖中国很荒唐 2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器 3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣” 4.辞任岚图汽车董事长仅一周！卢放新职务曝光：出任东风本田董事长 5.苹果：正研发新一代AI智能体 6.Anthropic：将限制下一代Opus模型参与大模型预训练研究今日头条特朗普：芯片是中国制造的，不卖中国很荒唐 12 月 20 日消息，据媒体报道，当地时间 18 日，美国总统特朗普在被问及美国先…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T19:15:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片"
+      ],
+      "confidence": 0.75,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "特朗普称不卖中国芯片很荒唐，苹果研发新一代AI智能体",
+        "takeaway": "芯片出口政策与AI智能体研发同时成为焦点，反映算力与AI竞争的新动向。",
+        "bullets": [
+          "特朗普称芯片是中国制造的，不卖中国很荒唐",
+          "存储涨价压力下，更多手机厂商考虑取消充电器",
+          "苹果正研发新一代AI智能体",
+          "Anthropic将限制下一代Opus模型参与预训练研究"
+        ],
+        "detail": "特朗普就芯片出口表态，认为不卖给中国很荒唐。存储涨价压力下，更多手机厂商考虑取消充电器以降低成本。苹果确认正研发新一代AI智能体，Anthropic则限制下一代Opus模型参与大模型预训练研究。",
+        "generatedAt": "2026-12-22T03:34:40+08:00"
       }
     },
     {
@@ -1029,6 +1434,79 @@
       }
     },
     {
+      "id": "5d71df48acc76e06",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt,…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T23:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "interview"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c475bf42f1f47c6d",
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T18:45:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "72623fe1941334da",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 796 # Comments: 403",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:47:45+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "41e76ec964d733e2",
       "title": "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期",
       "url": "https://leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html",
@@ -1066,6 +1544,54 @@
       }
     },
     {
+      "id": "c016ceb69a44b18d",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T20:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "032333f020c5dd41",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers",
+      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T20:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "CEO"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "59400c2402d9135a",
       "title": "模型是概率性、工厂要确定性，工业AI不能只靠“会说话”的模型",
       "url": "https://tmtpost.com/8247725.html",
@@ -1100,6 +1626,31 @@
         "detail": "工业场景需要稳定可预期的结果，而大模型本质是概率性的，仅靠“会说话”的模型难以满足工厂要求。中国开源模型走向全球工业AI生态的同时，数据获取与治理仍是阻碍工业创新提速的核心难题。",
         "generatedAt": "2026-12-21T17:48:50+08:00"
       }
+    },
+    {
+      "id": "b0c5efe1796043e7",
+      "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+      "url": "https://ifanr.com/1703201",
+      "summary": "AI 正在让越来越多人有能力参与三维世界的创造 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T18:17:46+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 36,
+      "related": [],
+      "pushed": false
     },
     {
       "id": "340d421dd20f8383",
@@ -1397,6 +1948,106 @@
       "pushedAt": "2026-12-21T06:02:17+08:00"
     },
     {
+      "id": "b5bc40303c4ee0f6",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T09:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "app"
+      ],
+      "confidence": 1,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5ac83c0881b5a6c2",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T20:00:51+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "data centers"
+      ],
+      "confidence": 1,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f648afe645dd967c",
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T19:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "data centers"
+      ],
+      "confidence": 1,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "aa108a617c539aa3",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T19:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "CEO"
+      ],
+      "confidence": 1,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "1cdcc8fd3a4bc4b6",
       "title": "Unexpected goal drift during use of an internal model",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
@@ -1539,6 +2190,34 @@
       "pushed": false
     },
     {
+      "id": "5bc042d2c9622302",
+      "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
+      "url": "https://solidot.org/story?sid=86224",
+      "summary": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使用 AI 辅助完成论文的作者则越来越多。",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T22:38:31+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文",
+        "研究",
+        "预印本",
+        "arxiv"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "0bd5b6e3d3ee7fd2",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
       "url": "https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -1564,6 +2243,127 @@
       "pushed": false
     },
     {
+      "id": "d69b205c89a5ebfd",
+      "title": "The Halt Vector: Internalizing a Causal Steering Intervention for Efficient Reasoning",
+      "url": "https://arxiv.org/abs/2608.28859",
+      "summary": "arXiv:2608.28859v2 Announce Type: replace-cross Abstract: Reasoning models do not stop when they know the answer. On DeepSeek-R1-Distill-Qwen-7B the chain of thought runs about twice as long as the model's own answer probability takes to se…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 28,
+      "paperRank": 12,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "222416337a4ea7d6",
+      "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+      "url": "https://tmtpost.com/8248224.html",
+      "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T18:49:41+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 27,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b66082c884a33637",
+      "title": "低价大模型，正在吃掉批量任务市场",
+      "url": "https://tmtpost.com/8247605.html",
+      "summary": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T18:27:11+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 27,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "effbdc53692f85df",
+      "title": "AI让大学文凭变废纸？马克思100年前就说透了真相",
+      "url": "https://tmtpost.com/8247167.html",
+      "summary": "马克思的含金量还在上升。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T18:18:37+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 27,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b8cbc89d036bb328",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 27,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "0701b6365593a13f",
       "title": "Mixture-of-Loops Transformer",
       "url": "https://arxiv.org/abs/2611.34923",
@@ -1585,6 +2385,344 @@
       ],
       "confidence": 1,
       "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "bbbefb5bc785faf8",
+      "title": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
+      "url": "https://arxiv.org/abs/2612.29847",
+      "summary": "arXiv:2612.29847v1 Announce Type: cross Abstract: The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demons…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 25,
+      "paperRank": 15,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "af81148ecf0640f8",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.31059",
+      "summary": "arXiv:2612.31059v1 Announce Type: cross Abstract: Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 16,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8fd971d5350e342a",
+      "title": "On-Policy Visual Evidence Distillation",
+      "url": "https://arxiv.org/abs/2609.36838",
+      "summary": "arXiv:2609.36838v3 Announce Type: replace-cross Abstract: Visual agents solve problems by interleaving reasoning with image operations, and on-policy distillation (OPD) provides guidance from a strong teacher on student-generated interactio…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 15,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "6146344f2efe71c4",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops t…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0e70cee2b3b9e8dc",
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "url": "https://arxiv.org/abs/2612.29823",
+      "summary": "arXiv:2612.29823v1 Announce Type: new Abstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this method…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "bd161da8d8d6a3c7",
+      "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30089",
+      "summary": "arXiv:2612.30089v1 Announce Type: new Abstract: For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is espec…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "604ae76e7219461a",
+      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+      "url": "https://arxiv.org/abs/2612.31169",
+      "summary": "arXiv:2612.31169v1 Announce Type: new Abstract: While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for train…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "02e15761ebf1f62e",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "url": "https://arxiv.org/abs/2612.31262",
+      "summary": "arXiv:2612.31262v1 Announce Type: new Abstract: While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require ag…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "175b3175211bf3e2",
+      "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+      "url": "https://arxiv.org/abs/2612.30006",
+      "summary": "arXiv:2612.30006v1 Announce Type: cross Abstract: Current long video agents ignore how long the user is willing to wait. Given a short time budget, they frequently fail to answer within the budget, and when forced to answer, they are much l…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "1813b1d9b4f0fe7e",
+      "title": "A site-resolved representation for language-model reasoning on large crystals",
+      "url": "https://arxiv.org/abs/2612.30272",
+      "summary": "arXiv:2612.30272v1 Announce Type: cross Abstract: Language-model agents can design materials, yet they struggle to interpret atomic arrangements in large crystals. Here we introduce Crystal Society, a site-resolved dual representation built…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c345b7ac826c9637",
+      "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+      "url": "https://arxiv.org/abs/2612.30423",
+      "summary": "arXiv:2612.30423v1 Announce Type: cross Abstract: Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam sear…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "be610dff2f8848ad",
+      "title": "RTSGameBench: Evaluating VLMs for Strategic Reasoning in Game Environments",
+      "url": "https://arxiv.org/abs/2606.18950",
+      "summary": "arXiv:2606.18950v5 Announce Type: replace Abstract: Vision-Language Models (VLMs) often struggle with strategic reasoning in a multi-agent setting, i.e., deciding under uncertainty while coordinating with and adapting to other agents. Real-…",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5936e2b31cfc0513",
+      "title": "DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs",
+      "url": "https://arxiv.org/abs/2609.28570",
+      "summary": "arXiv:2609.28570v2 Announce Type: replace Abstract: Reinforcement learning (RL) is widely used to sharpen reasoning in multimodal large language models (MLLMs), yet its effect on hallucination is uneven. We trace this to two weak points in …",
+      "source": {
+        "id": "arxiv-ai",
+        "name": "arXiv cs.AI",
+        "weight": 1,
+        "type": "paper"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T13:00:00+08:00",
+      "fetchedAt": "2026-12-22T03:34:12+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arXiv"
+      ],
+      "confidence": 1,
+      "score": 20,
+      "paperRank": 11,
       "related": [],
       "pushed": false
     }
