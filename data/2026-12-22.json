@@ -1,7 +1,85 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T05:23:48+08:00",
+  "updatedAt": "2026-12-22T10:56:38+08:00",
   "items": [
+    {
+      "id": "a0b22b1d6a72e845",
+      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+      "url": "https://ifanr.com/1703418",
+      "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T08:12:36+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT",
+        "Claude",
+        "DeepSeek"
+      ],
+      "confidence": 0.17,
+      "score": 73,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "GPT-Ada 与 Claude 5.6 同日发布，DeepSeek 传将首次收费",
+        "takeaway": "两大模型同日放大招，DeepSeek 商业化转向，AI 竞争进入新阶段。",
+        "bullets": [
+          "GPT-Ada 与 Claude 5.6 同日发布，正面交锋",
+          "曝 DeepSeek 将首次向用户收费，商业化提速",
+          "Counterpoint：Anthropic 用户月均营收约为 OpenAI 7 倍",
+          "比亚迪评估收购 F1 车队，跨界体育营销"
+        ],
+        "detail": "爱范儿早报汇总多条科技动态：GPT-Ada 与 Claude 5.6 同日发布；有消息称 DeepSeek 将首次向用户收费；Counterpoint 数据显示 2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍；比亚迪正评估收购 F1 车队。",
+        "generatedAt": "2026-12-22T10:56:20+08:00"
+      },
+      "pushedAt": "2026-12-22T10:56:38+08:00"
+    },
+    {
+      "id": "7f261ffd7950021b",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're acc…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T07:47:39+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "releases",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 64,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，能力大幅升级",
+        "takeaway": "两款新模型价格与前代持平，能力却明显提升，可能是圣诞节前最后一次发布。",
+        "bullets": [
+          "Anthropic 同日推出 Claude Sonnet 5.6 和 Opus 5.6 两款模型",
+          "定价与上一代相同，但能力被描述为大幅升级",
+          "被视为圣诞节前的最后一批发布，值得关注性价比"
+        ],
+        "detail": "Anthropic 今天发布了两款新模型 Claude Sonnet 5.6 和 Claude Opus 5.6，推测是圣诞节前的最后一批发布。两款模型定价与前代一致，但能力上有明显提升。",
+        "generatedAt": "2026-12-22T10:56:20+08:00"
+      },
+      "pushedAt": "2026-12-22T10:56:38+08:00"
+    },
     {
       "id": "9fc23ffe2d5d6cc7",
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -26,7 +104,7 @@
       "confidence": 0.6,
       "score": 60,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，附带争议性 AI 研究限制",
         "takeaway": "Anthropic 推出两款主打编程与专业工作的新模型，但更受关注的是其对 AI 研究的限制条款。",
@@ -37,7 +115,8 @@
         ],
         "detail": "Anthropic 周一推出 Claude Opus 5.6 与 Claude Sonnet 5.6，称其为面向日常编程和专业工作的更聪明模型。但这次发布最受关注的，是同时宣布的、针对 AI 研究的限制措施，具体内容在摘要中未展开。",
         "generatedAt": "2026-12-22T03:34:32+08:00"
-      }
+      },
+      "pushedAt": "2026-12-22T10:56:38+08:00"
     },
     {
       "id": "353ec62059fd87fd",
@@ -112,6 +191,43 @@
       }
     },
     {
+      "id": "ae8aeff411d31618",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "url": "https://qbitai.com/2026/12/518477.html",
+      "summary": "圣诞额度最高翻倍",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T08:34:48+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 59,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 5.6 连发两款模型，编程能力双超 GPT-6.3 Astra",
+        "takeaway": "Anthropic 一次发布两款 Claude 5.6 模型，编程评测均压过 GPT-6.3 Astra，重夺基础模型头名。",
+        "bullets": [
+          "Claude 5.6 连发两款模型，编程评测双超 GPT-6.3 Astra",
+          "Anthropic 借此重夺基础模型王座，与 OpenAI 竞争再升温",
+          "圣诞期间使用额度最高翻倍，对开发者是直接利好"
+        ],
+        "detail": "Anthropic 一口气推出两款 Claude 5.6 模型，在编程相关评测中双双超过 GPT-6.3 Astra，重新拿下基础模型第一的位置。同时圣诞期间额度最高翻倍，对重度使用编程能力的开发者更友好。",
+        "generatedAt": "2026-12-22T10:56:21+08:00"
+      }
+    },
+    {
       "id": "72e42f185c71ff84",
       "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
       "url": "https://ifanr.com/1703327",
@@ -149,6 +265,46 @@
       }
     },
     {
+      "id": "d73eed89e40a9977",
+      "title": "GPT-Ada 两天写出 37.5 万行代码，OpenAI 先向少数伙伴开放",
+      "url": "https://oschina.net/news/504442/openai-voyager-gpt-ada",
+      "summary": "OpenAI Voyager 官方主视觉 GPT-Ada 的官方发布页上，反复出现的入口是“Get in touch”和“Register your interest”。没有“立即试用”，也没有标价。OpenAI 在 12 月 21 日发布了这款新模型，先把它放进一个名为 Voyager 的计划：面向被选中的公司和研究组织，而不是所有 ChatGPT 用户。 GPT-Ada 的名字取自 Ada Love...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T10:48:23+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "开放",
+        "新模型",
+        "GPT"
+      ],
+      "confidence": 0.87,
+      "score": 58,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 发布 GPT-Ada：两天写出 37.5 万行代码，仅限受邀伙伴",
+        "takeaway": "OpenAI 推出代码能力突出的新模型 GPT-Ada，先通过 Voyager 计划向少数机构开放，普通用户暂不可用。",
+        "bullets": [
+          "GPT-Ada 两天可写出 37.5 万行代码，主打编程能力",
+          "官方页面只有“联系”和“登记意向”，没有试用入口和价格",
+          "仅面向被选中的公司和研究组织，非全体 ChatGPT 用户",
+          "12 月 21 日发布，归属名为 Voyager 的计划"
+        ],
+        "detail": "OpenAI 于 12 月 21 日发布新模型 GPT-Ada，官方称其两天内可写出 37.5 万行代码。该模型被纳入 Voyager 计划，只向受邀的公司和研究机构开放，发布页上只有“联系我们”和“登记意向”两个入口，既没有立即试用按钮，也没有标价。",
+        "generatedAt": "2026-12-22T10:56:22+08:00"
+      }
+    },
+    {
       "id": "2d694fa1cf99f9eb",
       "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
       "url": "https://infoq.cn/article/JEybc1fjWUhsmVKiNw7Z",
@@ -182,6 +338,42 @@
         ],
         "detail": "Anthropic 开源了一门名为 Rattle 的新编程语言，目标是摆脱“写给人看的代码”这一传统取向，追求更极致的机器执行效率。官方给出的性能目标是比 Rust 快 10 倍，这一说法目前仍属其宣称，实际表现有待社区验证。",
         "generatedAt": "2026-12-22T03:34:33+08:00"
+      }
+    },
+    {
+      "id": "f449aa352ae7686d",
+      "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+      "url": "https://infoq.cn/article/b7GIPYQW8Sf9I3szHBhA",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T15:00:00+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 1,
+      "score": 57,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 被指“吃完开源饭就掀桌子”",
+        "takeaway": "InfoQ 中国发文质疑 Anthropic 对开源社区的态度转变，值得关注开源与商业化的边界。",
+        "bullets": [
+          "InfoQ 中国发文批评 Anthropic 对开源社区态度转变",
+          "标题用“吃完开源饭掀桌子”比喻其从受益者变为限制者",
+          "文章指向开源生态与商业公司之间的利益冲突"
+        ],
+        "detail": "InfoQ 中国发布评论文章，标题直指 Anthropic 在享受开源生态红利后转而收紧规则，被形容为“吃完开源的饭，开始掀桌子”。原文摘要仅提供跳转链接，未披露具体事件细节，核心是对开源与商业化张力的质疑。",
+        "generatedAt": "2026-12-22T10:56:22+08:00"
       }
     },
     {
@@ -330,6 +522,81 @@
       }
     },
     {
+      "id": "cc61d6e21455428f",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelli…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T07:59:32+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "analysis"
+      ],
+      "confidence": 0.5,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 登顶智能指数",
+        "takeaway": "Opus 5.6 拿下 Artificial Analysis 智能指数第一，单任务成本不到 Fable 5.2 的一半。",
+        "bullets": [
+          "Anthropic 推出 Claude Opus 5.6 和 Claude Sonnet 5.6 两款新模型",
+          "Opus 5.6 在 Artificial Analysis 智能指数排名第一",
+          "其单任务成本不到 Fable 5.2 的一半，性价比突出",
+          "Opus 5.6（max）在该指数上得分为 65"
+        ],
+        "detail": "据 Artificial Analysis 数据，Anthropic 新发布的 Claude Opus 5.6 在智能指数上排名第一，单任务成本不到 Fable 5.2 的一半。其中 Opus 5.6 的 max 版本在该指数上得分为 65。同批发布的还有 Claude Sonnet 5.6。",
+        "generatedAt": "2026-12-22T10:56:22+08:00"
+      }
+    },
+    {
+      "id": "bcb99faa291f4f80",
+      "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
+      "url": "https://tmtpost.com/8248578.html",
+      "summary": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限，部分交易或达数亿美元；OpenAI被曝正为三星Galaxy手机开发“Hey ChatGPT”语音唤醒，拟打通5款原生应用；欧盟将审查英伟达130亿美元收购Hugging Face交易；证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用AI非法荐股等行为；12306辟谣积分年底清零",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T07:20:00+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "收购",
+        "亿美元"
+      ],
+      "confidence": 0,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI、Anthropic拟向企业出售未公开前沿模型访问权",
+        "takeaway": "两家AI巨头把未公开的前沿模型卖给企业，单笔交易或达数亿美元，AI商业化进入新阶段。",
+        "bullets": [
+          "OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限",
+          "部分交易金额可能达到数亿美元",
+          "OpenAI被曝为三星Galaxy手机开发“Hey ChatGPT”语音唤醒",
+          "欧盟将审查英伟达130亿美元收购Hugging Face交易"
+        ],
+        "detail": "据钛媒体晨报，OpenAI和Anthropic计划向企业客户出售尚未公开的前沿AI模型访问权限，部分交易规模或达数亿美元。同时，OpenAI被曝正为三星Galaxy手机开发“Hey ChatGPT”语音唤醒功能，并拟打通5款原生应用；欧盟将审查英伟达130亿美元收购Hugging Face的交易。",
+        "generatedAt": "2026-12-22T10:56:24+08:00"
+      }
+    },
+    {
       "id": "10f7e4f30134d3fe",
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
@@ -361,6 +628,117 @@
         ],
         "detail": "Anthropic上周四发布了250多条科学猜想，即尚未被证实的假设，涉及多个领域。MIT科技评论指出，生物学家由此预感AI将带来一场清算，科研中提出假设和验证假设的方式可能被重塑。",
         "generatedAt": "2026-12-22T05:23:44+08:00"
+      }
+    },
+    {
+      "id": "6d7f51d51a1dc086",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T05:35:40+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "enterprise"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 放宽模型限制，推出面向安全团队的新模型",
+        "takeaway": "OpenAI 回应企业抱怨，发布新网络安全模型，帮助防御方更快修补系统。",
+        "bullets": [
+          "OpenAI 放宽其模型在网络安全场景下的使用限制",
+          "新模型面向安全防御人员，目标是加快系统修补",
+          "此举源于企业客户对现有限制的抱怨"
+        ],
+        "detail": "面对企业客户的抱怨，OpenAI 推出了一款新的网络安全模型，并放宽了相关限制。该模型旨在帮助防御人员更快地修补系统漏洞。",
+        "generatedAt": "2026-12-22T10:56:23+08:00"
+      }
+    },
+    {
+      "id": "a0769e1deb02cf1c",
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "url": "https://ifanr.com/1703424",
+      "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T08:20:46+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude Opus 5.6 发布，力压 GPT-6.3 Astra 登顶榜单",
+        "takeaway": "Anthropic 新模型 Claude Opus 5.6 发布即霸榜，压过 GPT-6.3 Astra，AI 竞争再提速。",
+        "bullets": [
+          "Claude Opus 5.6 发布后登顶榜单，力压 GPT-6.3 Astra",
+          "爱范儿称 AI 圈进入「10 倍速」迭代节奏",
+          "文章提出：软件界面与学习成本或由 AI 承担"
+        ],
+        "detail": "爱范儿报道，Anthropic 的 Claude Opus 5.6 发布后霸榜，力压 OpenAI 的 GPT-6.3 Astra。文章还提出一个观点：未来软件界面可以依旧复杂、学习成本依旧高昂，因为需要掌握它的可能已经变成 AI。",
+        "generatedAt": "2026-12-22T10:56:24+08:00"
+      }
+    },
+    {
+      "id": "867d004a2846a0bb",
+      "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "url": "https://ifanr.com/1703472",
+      "summary": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T08:27:16+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "新模型",
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-Ada 新模型发布，奥特曼称“非常非常强大”",
+        "takeaway": "OpenAI 发布新模型 GPT-Ada，奥特曼罕见高调评价，AI 圈反应热烈。",
+        "bullets": [
+          "OpenAI 推出新模型 GPT-Ada，属于模型发布类消息。",
+          "奥特曼评价其“非常非常强大”，引发 AI 圈关注。",
+          "报道称 AI 圈“一夜未眠”，暗示业界反响强烈。"
+        ],
+        "detail": "据爱范儿报道，OpenAI 发布了名为 GPT-Ada 的新模型，奥特曼称其“非常非常强大”。文章认为，GPT-Ada 的出现似乎为所谓“睡大觉理论”提供了新的注脚，AI 圈对此反应热烈。",
+        "generatedAt": "2026-12-22T10:56:25+08:00"
       }
     },
     {
@@ -397,6 +775,43 @@
         ],
         "detail": "InfoQ中国报道，Jeff Dean、吴恩达等75位AI人士联名反对对开源AI模型实行实名制。他们认为实名制会抬高开源门槛、抑制创新，而奥特曼、Dario等闭源AI巨头手中的模型风险更高，监管应聚焦这些闭源巨头。",
         "generatedAt": "2026-12-22T03:34:37+08:00"
+      }
+    },
+    {
+      "id": "fac3ad5b6d622f06",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package t…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T07:05:26+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "NVIDIA"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达安全丑闻推动美国国会收紧芯片出口管制",
+        "takeaway": "英伟达曝出重大安全丑闻后，美国国会罕见一致通过三项芯片出口管制法案，送交总统签署。",
+        "bullets": [
+          "众议院以331票赞成、0票反对通过芯片出口管制法案包",
+          "三项法案已送交总统特朗普签署，年底前完成立法",
+          "英伟达安全丑闻让两党议员在出口管制上罕见团结"
+        ],
+        "detail": "英伟达曝出重大安全丑闻后，美国国会迅速推动芯片出口管制立法，三项相关法案已送交总统特朗普签署。众议院周一以331比0全票通过法案包，显示两党在年末罕见达成一致。",
+        "generatedAt": "2026-12-22T10:56:25+08:00"
       }
     },
     {
@@ -469,6 +884,43 @@
         ],
         "detail": "谷歌表示，已删除的谷歌云博客文章表述范围过宽，没有反映搜索团队的官方指导。该文此前讨论了AI搜索与流量下滑问题，删除后公司以“编辑失误”作解释。",
         "generatedAt": "2026-12-22T05:23:44+08:00"
+      }
+    },
+    {
+      "id": "50c18b99e2fdf54e",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T05:55:48+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "essay",
+        "CEO"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "微软CEO炮轰AI实验室：制造安全危机再从中牟利",
+        "takeaway": "纳德拉批评AI实验室自造网络安全危机又靠卖防护赚钱，直指行业利益冲突。",
+        "bullets": [
+          "纳德拉在个人博客发文，点名批评AI实验室",
+          "指责其既制造安全危机，又从中获利",
+          "矛头指向AI行业自我制造风险再变现的模式"
+        ],
+        "detail": "微软CEO纳德拉周日在其个人博客撰文，批评AI实验室不仅制造了当前的网络安全危机，还从自己造成的危机中获利。他认为这种先制造问题再靠解决方案赚钱的做法值得警惕。",
+        "generatedAt": "2026-12-22T10:56:25+08:00"
       }
     },
     {
@@ -681,6 +1133,324 @@
         ],
         "detail": "中欧国际工商学院方跃在MEET2027演讲中指出，企业若只把AI当作外挂工具、一味砸钱买算力，换不来真正的生产力提升。他建议把AI当作员工来培养和管理，从组织方式上破解企业AI转型难题。",
         "generatedAt": "2026-12-22T05:23:46+08:00"
+      }
+    },
+    {
+      "id": "2c4ac6d58824bb4a",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://qbitai.com/2026/12/518584.html",
+      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T09:43:14+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "元戎启行新一代Robotaxi深圳开启示范运营",
+        "takeaway": "元戎启行以量产车打造Robotaxi并在深圳示范运营，意在用规模化量产优势拓展全球市场。",
+        "bullets": [
+          "元戎启行新一代Robotaxi在深圳启动示范运营",
+          "车辆基于量产车打造，强调规模化量产优势",
+          "公司计划借此加速拓展全球市场"
+        ],
+        "detail": "元戎启行近日在深圳启动新一代自动驾驶出租车示范运营，这批车基于量产车辆打造。公司称将依托规模化量产优势，加快向全球市场拓展。",
+        "generatedAt": "2026-12-22T10:56:26+08:00"
+      }
+    },
+    {
+      "id": "8950e7285e01b404",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "url": "https://qbitai.com/2026/12/518576.html",
+      "summary": "座舱和辅助驾驶，各配一套VLA",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T09:33:20+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "魏牌混合固液超充电池上车，26.98万元起，自燃报废赔新车",
+        "takeaway": "魏牌把混合固液超充电池装进新车，起售价26.98万元，并承诺自燃报废赔新车，主打电池安全。",
+        "bullets": [
+          "魏牌新车搭载混合固液超充电池，起售价26.98万元",
+          "官方承诺电池自燃报废赔新车，主打安全卖点",
+          "座舱和辅助驾驶各配一套VLA，智能化双线布局"
+        ],
+        "detail": "魏牌宣布混合固液超充电池正式上车，新车起售价26.98万元。官方同时给出自燃报废赔新车的承诺，把电池安全作为核心卖点。座舱与辅助驾驶则分别配备一套VLA方案。",
+        "generatedAt": "2026-12-22T10:56:27+08:00"
+      }
+    },
+    {
+      "id": "3c97d1f9daa57639",
+      "title": "全世界反Anthropic者联合起来",
+      "url": "https://tmtpost.com/8248746.html",
+      "summary": "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利他主义（简称EA）圈子是“弥赛亚式邪教”。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T09:47:53+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "杨立昆痛批Anthropic：有效利他主义成“弥赛亚式邪教”",
+        "takeaway": "图灵奖得主杨立昆公开抨击Anthropic及其背后的有效利他主义圈子，AI安全路线之争再升级。",
+        "bullets": [
+          "杨立昆指责Anthropic创始人达里奥言行神棍化",
+          "他称有效利他主义（EA）圈子是“弥赛亚式邪教”",
+          "批评其搞“新形式的中世纪蒙昧主义”",
+          "Anthropic被不少人视为“日月神教”式存在"
+        ],
+        "detail": "钛媒体文章称，Anthropic掌门人达里奥的言行常令人费解，使其公司被不少人看作“日月神教”。图灵奖得主杨立昆则痛批他大搞“新形式的中世纪蒙昧主义”，并指其所在的有效利他主义圈子是“弥赛亚式邪教”。",
+        "generatedAt": "2026-12-22T10:56:28+08:00"
+      }
+    },
+    {
+      "id": "1a2540c35bc2c3f5",
+      "title": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
+      "url": "https://tmtpost.com/8248430.html",
+      "summary": "有人说它是替人类守夜，也有人说它只是替自己清场。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T09:04:16+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "禁令"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 例外禁令 48 小时引爆硅谷争议",
+        "takeaway": "Anthropic 一项带例外的禁令引发硅谷众怒，争议焦点是安全守夜还是借机清场。",
+        "bullets": [
+          "Anthropic 推出一项带例外的禁令，48 小时内引发硅谷广泛争议",
+          "支持者称其为人类守夜，反对者指其借安全之名清场",
+          "争议核心在于例外条款的边界与竞争公平性"
+        ],
+        "detail": "钛媒体报道，Anthropic 的一条例外禁令在 48 小时内引爆硅谷讨论。有人认为这是替人类守夜的安全举措，也有人质疑它只是替自己清场。报道未披露禁令的具体条款与受影响对象。",
+        "generatedAt": "2026-12-22T10:56:28+08:00"
+      }
+    },
+    {
+      "id": "91cd7a0471dcef81",
+      "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "url": "https://ifanr.com/1703387",
+      "summary": "卓绝智慧，禁止使用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T07:01:10+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 5.6 深夜发布：能力更强，禁区也更多",
+        "takeaway": "Anthropic 推出 Claude 5.6，能力提升的同时使用限制也在收紧，值得关注。",
+        "bullets": [
+          "Claude 5.6 于深夜发布，主打能力升级",
+          "官方强调“卓绝智慧”，但使用禁区同步增多",
+          "能力与限制并行，用户需留意合规边界"
+        ],
+        "detail": "爱范儿报道，Anthropic 在深夜推出 Claude 5.6，称其具备“卓绝智慧”。报道同时指出，模型能力越来越强的同时，禁区也越来越多，使用限制在收紧。",
+        "generatedAt": "2026-12-22T10:56:28+08:00"
+      }
+    },
+    {
+      "id": "27cc86e273bafb5d",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 489 # Comments: 53",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T03:52:37+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "open-source"
+      ],
+      "confidence": 0.8,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "开源项目征集 AI 智能体日志，助力开源大模型研究",
+        "takeaway": "一个开源项目号召开发者上传智能体运行日志，为开源大模型研究提供真实数据。",
+        "bullets": [
+          "项目名为 Common Traces，面向开发者征集智能体日志",
+          "日志数据将用于加速开源大模型的研究",
+          "该帖在 Hacker News 获 489 分、53 条评论，关注度较高"
+        ],
+        "detail": "Common Traces 项目在 Hacker News 上发起征集，邀请开发者上传 AI 智能体的运行日志，用于推动开源大模型研究。帖子获得 489 分和 53 条评论，说明社区对这类真实交互数据的需求和兴趣都不低。",
+        "generatedAt": "2026-12-22T10:56:29+08:00"
+      }
+    },
+    {
+      "id": "6ffbcfdc5d8d3c45",
+      "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
+      "url": "https://tmtpost.com/8248787.html",
+      "summary": "重写推理内核，1亿美元硬件投入降至最低2800万美元。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T09:31:20+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 0.25,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-Ada 两天用70个智能体产出37万行代码和64位核心",
+        "takeaway": "多智能体协作两天完成推理内核重写，硬件投入从1亿美元降至最低2800万美元。",
+        "bullets": [
+          "70个智能体两天产出37万行代码，并交付一颗64位核心",
+          "重写推理内核，硬件投入从1亿美元降至最低2800万美元",
+          "展示多智能体并行开发在芯片与底层软件上的潜力"
+        ],
+        "detail": "钛媒体报道，GPT-Ada 演示了70个智能体在两天内交出37万行代码和一颗64位核心。其重写推理内核后，硬件投入从1亿美元降至最低2800万美元，凸显多智能体协作在底层开发中的效率与成本优势。",
+        "generatedAt": "2026-12-22T10:56:29+08:00"
+      }
+    },
+    {
+      "id": "a64fad56fc881131",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T05:52:38+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip",
+        "NVIDIA"
+      ],
+      "confidence": 0.82,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "美国国会出手：立法限制对华AI芯片出口",
+        "takeaway": "英伟达CEO黄仁勋的相关事务促使美国国会通过全面措施，旨在延缓中国先进AI发展。",
+        "bullets": [
+          "美国国会通过全面措施，目标直指中国先进AI发展",
+          "英伟达CEO黄仁勋的相关事务成为推动立法的催化剂",
+          "芯片出口管制从行政层面升级为国会立法层面"
+        ],
+        "detail": "美国国会通过了一系列全面措施，意在减缓中国在先进人工智能领域的发展步伐。英伟达首席执行官黄仁勋的相关事务成为推动这一立法行动的催化剂，使AI芯片之争从企业层面上升到国会立法层面。",
+        "generatedAt": "2026-12-22T10:56:29+08:00"
+      }
+    },
+    {
+      "id": "f1e5e454aaecdc81",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T05:44:38+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "开发者用免费数据导出反击 Strava 80 美元年度报告付费墙",
+        "takeaway": "Strava 把年度运动回顾做成 80 美元付费功能，开发者用免费导出数据生成可分享卡片，用户有了替代方案。",
+        "bullets": [
+          "Strava 将“Year in Sport”年度回顾设为 80 美元付费墙",
+          "开发者利用免费数据导出功能，自制可分享的运动卡片",
+          "这波“氛围编程”式反击让用户不必付费也能晒年度数据"
+        ],
+        "detail": "Strava 把年度运动总结“Year in Sport”放进了 80 美元的付费墙，引发用户不满。开发者们转而利用平台免费的导出数据，做出可分享的卡片，让用户不用掏钱也能展示自己的年度运动成绩。",
+        "generatedAt": "2026-12-22T10:56:31+08:00"
       }
     },
     {
@@ -916,6 +1686,138 @@
       }
     },
     {
+      "id": "47a3ffd38d122c6b",
+      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+      "url": "https://infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T18:02:36+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Linux二号人物谈AI：翻出几十年旧账，未来18个月难熬",
+        "takeaway": "Linux核心维护者坦言，AI让长期积压的旧问题集中暴露，接下来一年半维护压力会很大。",
+        "bullets": [
+          "Linux“二号人物”回顾被大模型折腾的一年",
+          "AI翻出几十年历史遗留问题，维护负担加重",
+          "他预计接下来18个月会很难熬",
+          "反映开源项目面对AI冲击时的现实压力"
+        ],
+        "detail": "这位Linux核心维护者表示，过去一年被大模型折腾得不轻：AI把项目里积压几十年的旧问题翻了出来，让维护工作变得更重。他坦言接下来18个月会很难熬。",
+        "generatedAt": "2026-12-22T10:56:31+08:00"
+      }
+    },
+    {
+      "id": "252ea626991a6b2c",
+      "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+      "url": "https://infoq.cn/article/H21wO3GraCPdQU783uOc",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T18:00:00+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "服务器"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+        "takeaway": "LinkedIn 用自建 Kubernetes 管理 50 万台裸金属服务器，展示了超大规模集群的落地路径。",
+        "bullets": [
+          "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+          "采用自托管而非托管服务，说明超大规模场景下的自主可控需求",
+          "为其他大规模基础设施团队提供可参考的集群管理经验"
+        ],
+        "detail": "LinkedIn 披露其 Kubernetes 部署规模达到 50 万台裸金属服务器，且由团队自行托管而非依赖云厂商的托管服务。这一实践说明在超大规模场景下，自建集群管理仍是一条可行路径。",
+        "generatedAt": "2026-12-22T10:56:31+08:00"
+      }
+    },
+    {
+      "id": "ce8963579ea5ad87",
+      "title": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
+      "url": "https://infoq.cn/article/4Toyc7gcjI58igsbJ2j9",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T18:00:00+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "趋势"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Snowflake 实时分析架构拆解：摄取、流式转换与高并发查询",
+        "takeaway": "InfoQ 梳理 Snowflake 实时分析的三段式架构，为评估实时数据栈提供参考。",
+        "bullets": [
+          "覆盖数据摄取、流式转换、高并发查询三个环节",
+          "属于行业观点类技术趋势解读，非产品发布",
+          "面向关注实时分析架构选型的技术团队"
+        ],
+        "detail": "InfoQ 中国发布技术趋势类文章，解析 Snowflake 的实时分析架构，按数据摄取、流式转换和高并发查询三个环节展开。原文摘要未提供更多细节，具体实现与结论需查看原文。",
+        "generatedAt": "2026-12-22T10:56:32+08:00"
+      }
+    },
+    {
+      "id": "93b81fb35a5e4aab",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 940 # Comments: 309",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T07:34:20+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "eeb174167830bd30",
       "title": "darktable 5.8.0 释出",
       "url": "https://solidot.org/story?sid=86226",
@@ -936,6 +1838,31 @@
         "对齐"
       ],
       "confidence": 0.33,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c206a8140adb2ba9",
+      "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+      "url": "https://tmtpost.com/8244191.html",
+      "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T10:13:26+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "部署"
+      ],
+      "confidence": 1,
       "score": 30,
       "related": [],
       "pushed": false

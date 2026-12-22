@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-22T05:23:48+08:00",
+  "updatedAt": "2026-12-22T10:56:38+08:00",
   "items": [
     {
       "id": "6c6bf9729b708b2e",
@@ -25,7 +25,7 @@
       "confidence": 1,
       "score": 66,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 推出 Voyager 计划，向企业和研究者开放下一代 AI 能力",
         "takeaway": "OpenAI 新计划让企业和研究者提前用上下一代 AI 能力，用于攻克长期难题。",
@@ -37,7 +37,8 @@
         ],
         "detail": "OpenAI 宣布推出 Voyager 计划，让企业和研究者能够用上 AI 能力的下一次重大突破。该计划面向解决长期存在的问题，并实现过去无法达成的结果。摘要未披露具体能力内容、申请方式或时间安排。",
         "generatedAt": "2026-12-22T03:34:32+08:00"
-      }
+      },
+      "pushedAt": "2026-12-22T10:56:38+08:00"
     },
     {
       "id": "996a2b0ffaad8494",
@@ -63,7 +64,7 @@
       "confidence": 0.92,
       "score": 63,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 发布 GPT-6.2 Cyber 安全模型",
         "takeaway": "OpenAI 推出面向漏洞研究与二进制逆向的专用安全模型，并通过 Daybreak Red 开放早期访问。",
@@ -75,7 +76,8 @@
         ],
         "detail": "OpenAI 发布 GPT-6.2 Cyber，这是其最新的网络安全模型，面向漏洞研究和二进制逆向工程。该模型可通过 Daybreak Red 获得早期访问，Daybreak 还包含 cyber-critical 模型。",
         "generatedAt": "2026-12-22T05:23:43+08:00"
-      }
+      },
+      "pushedAt": "2026-12-22T10:56:38+08:00"
     },
     {
       "id": "f6cd6655a213e48d",
@@ -1141,6 +1143,42 @@
         ],
         "detail": "cc4g v0.4.0 发布。它本身不提供 AI 模型服务，AI 能力来自 Claude Code、Codex、OpenCode 等编程引擎，用户需使用已有账号或第三方模型供应商。新版支持在线安装 Node.js 和这些引擎，方便新手部署，并在设置菜单新增「使用统计」。",
         "generatedAt": "2026-12-22T03:34:39+08:00"
+      }
+    },
+    {
+      "id": "1c9692f315920718",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T08:00:00+08:00",
+      "fetchedAt": "2026-12-22T10:55:58+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Hebbia 用 GPT-6.3 将解题步骤减少 40%",
+        "takeaway": "OpenAI 发布 GPT-6.3 Astra，Hebbia 实测解题步骤减少 40%，交易团队可更快出结论。",
+        "bullets": [
+          "OpenAI 推出 GPT-6.3 Astra 模型",
+          "Hebbia 实测解题步骤减少 40%",
+          "交易团队省下拼凑数字的时间，转向判断数据含义"
+        ],
+        "detail": "OpenAI 发布 GPT-6.3 Astra，Hebbia 借助该模型让交易团队用更少步骤得出正确答案，步骤数减少 40%。团队因此能把时间从拼凑数字转向解读数字背后的含义。",
+        "generatedAt": "2026-12-22T10:56:26+08:00"
       }
     },
     {
