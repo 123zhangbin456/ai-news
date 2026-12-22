@@ -1,7 +1,43 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T02:22:47+08:00",
+  "updatedAt": "2026-12-23T03:46:02+08:00",
   "items": [
+    {
+      "id": "aeb6ccc70b9b6bc6",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T03:00:00+08:00",
+      "fetchedAt": "2026-12-23T03:45:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 0.5,
+      "score": 63,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 推出金融服务版 ChatGPT，搭载 GPT-6.3 Astra",
+        "takeaway": "OpenAI 面向金融行业发布专用版 ChatGPT，强化金融推理与数据检索，值得金融从业者关注。",
+        "bullets": [
+          "OpenAI 发布金融服务版 ChatGPT，底层模型为 GPT-6.3 Astra",
+          "金融推理能力增强，金融搜索与公司筛选工具得到改进",
+          "接入的金融数据范围扩大，面向金融从业场景"
+        ],
+        "detail": "OpenAI 推出面向金融服务的 ChatGPT，由 GPT-6.3 Astra 驱动。新版本在金融推理、金融搜索和公司筛选工具上做了增强，并扩充了可用的金融数据，整体更贴合金融行业的使用需求。",
+        "generatedAt": "2026-12-23T03:46:00+08:00"
+      }
+    },
     {
       "id": "45c337c072933a2e",
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -36,6 +72,40 @@
         ],
         "detail": "Anthropic 的最新报告显示，Claude 在软件漏洞修复上进步明显，已经能写出像样的补丁，而不只是把 bug 找出来。但报告同时指出，漏洞数量依然庞大，防守方仍处于被淹没的状态。",
         "generatedAt": "2026-12-23T02:22:40+08:00"
+      }
+    },
+    {
+      "id": "a9332cfb44adea5b",
+      "title": "Mathematicians challenge OpenAI to show their receipts",
+      "url": "https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and se…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T03:43:10+08:00",
+      "fetchedAt": "2026-12-23T03:45:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "数学家喊话 OpenAI：宣称解出世纪难题，请公开证明过程",
+        "takeaway": "OpenAI 与 Anthropic 声称攻克重大数学难题，却未按数学界惯例公开证明，引发学界质疑。",
+        "bullets": [
+          "OpenAI 和 Anthropic 宣称解决了若干重大数学问题",
+          "两家公司未公开完整证明，违背数学界“展示过程”的惯例",
+          "数学家公开要求其拿出证据，接受同行检验"
+        ],
+        "detail": "OpenAI 和 Anthropic 都声称解决了世界上一些最重大的数学问题，但似乎不愿遵守数学界最基本的规矩——把解题过程亮出来。任何严肃的从业者都该知道这一步，而数学家们正要求它们拿出证据。",
+        "generatedAt": "2026-12-23T03:46:00+08:00"
       }
     },
     {
@@ -75,6 +145,43 @@
       }
     },
     {
+      "id": "a3020c32e9040e65",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at wor…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T02:13:58+08:00",
+      "fetchedAt": "2026-12-23T03:45:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "HN 讨论：你会因 Claude 反开发者行为停用吗？",
+        "takeaway": "用户因 Claude 对开发者不友好而退订个人版，但企业 API 收入占比高，职场切换未必容易。",
+        "bullets": [
+          "Hacker News 上有人发起讨论，问是否会在工作中停用 Claude。",
+          "不少用户因 Claude 的反开发者行为取消个人订阅。",
+          "若 Anthropic 收入更多来自企业 API 消耗，职场切换成本会更高。",
+          "讨论还提到 Neon、Astra 等替代方案，但未给出结论。"
+        ],
+        "detail": "Hacker News 上有人发帖问：你会不会在工作中停用 Claude？发帖者观察到，很多人因 Claude 对开发者不友好的做法取消了个人订阅。但他也指出，如果 Anthropic 的收入更多来自企业通过 API 的消耗，那么职场中转向 Neon 或 Astra 等替代品可能没那么容易。",
+        "generatedAt": "2026-12-23T03:46:02+08:00"
+      }
+    },
+    {
       "id": "a69e19d160c2a3d8",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
@@ -108,6 +215,42 @@
         ],
         "detail": "Cognition 宣布其 AI 编程代理 Devin 登陆 iPhone 和 iPad。开发者现在可以直接在手机上把编程任务交给 Devin，并完成拉取请求审查和代码合并，无需坐在电脑前。",
         "generatedAt": "2026-12-23T02:22:44+08:00"
+      }
+    },
+    {
+      "id": "a43f31c48af5f267",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://garygitton.com/notes/rattle-lineage-audit",
+      "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 193 # Comments: 69",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T01:56:45+08:00",
+      "fetchedAt": "2026-12-23T03:45:53+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "open source"
+      ],
+      "confidence": 0.6,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 新语言 Rattle 被指七成来自开源",
+        "takeaway": "有人审计 Anthropic 新语言 Rattle 的代码来源，称七成来自开源、净新增不足 6%，引发热议。",
+        "bullets": [
+          "审计称 Rattle 约 70% 代码来自开源项目",
+          "净新增代码占比不足 6%，引发原创性质疑",
+          "Hacker News 上获 193 分、69 条评论讨论"
+        ],
+        "detail": "一篇博客对 Anthropic 的新语言 Rattle 做了代码来源审计，称其约七成来自开源项目，真正新增的代码不到 6%。该帖在 Hacker News 上获得 193 分和 69 条评论，讨论集中在开源复用与原创性的边界。",
+        "generatedAt": "2026-12-23T03:46:01+08:00"
       }
     },
     {

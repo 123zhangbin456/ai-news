@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-23T02:22:47+08:00",
+  "updatedAt": "2026-12-23T03:46:02+08:00",
   "items": [
     {
       "id": "a0b22b1d6a72e845",
@@ -600,6 +600,43 @@
         ],
         "detail": "Anthropic 一次性推出 Claude 5.6 的两款模型，被视为对 OpenAI 的正面回应。但发布后网络上出现大量退订声音，形成“越强越受争议”的局面。钛媒体就此追问：能力升级为何没能换来用户认可。",
         "generatedAt": "2026-12-23T02:22:40+08:00"
+      }
+    },
+    {
+      "id": "c0efd3bb69fc754a",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T20:00:00+08:00",
+      "fetchedAt": "2026-12-23T03:45:53+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "safety",
+        "alignment"
+      ],
+      "confidence": 0.67,
+      "score": 53,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 详解安全案例：用它决定训练何时启动或暂停",
+        "takeaway": "OpenAI 公开安全案例机制，说明如何评估对齐、隔离与监控，以决定训练运行是否继续。",
+        "bullets": [
+          "安全案例用于决定训练运行的启动或暂停",
+          "评估维度包括对齐、隔离和监控",
+          "由 OpenAI 各团队负责具体评估"
+        ],
+        "detail": "OpenAI 介绍了其安全案例（safety cases）的做法：团队会从对齐、隔离和监控三个方面进行评估，并据此判断一次训练运行应当开始还是暂停。",
+        "generatedAt": "2026-12-23T03:46:00+08:00"
       }
     },
     {
