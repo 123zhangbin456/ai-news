@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T11:25:18+08:00",
+  "updatedAt": "2026-12-22T12:27:01+08:00",
   "items": [
     {
       "id": "a0b22b1d6a72e845",
@@ -597,6 +597,42 @@
       }
     },
     {
+      "id": "8d208fe242aaabd7",
+      "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+      "url": "https://infoq.cn/article/ETbwaU4keG9MJB80vuRt",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T20:00:00+08:00",
+      "fetchedAt": "2026-12-22T12:26:53+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "github"
+      ],
+      "confidence": 0.25,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "微软在 Azure Local 上正式发布 Foundry Local 与 GitHub Enterprise Local",
+        "takeaway": "微软把 AI 模型运行和 GitHub 企业版下沉到本地环境，面向数据不能出本地的企业场景。",
+        "bullets": [
+          "Foundry Local 和 GitHub Enterprise Local 在 Azure Local 上正式发布",
+          "面向需要本地化部署 AI 与代码托管的企业用户",
+          "意味着微软把云端 AI 与开发工具能力延伸到本地基础设施"
+        ],
+        "detail": "微软宣布在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local。前者面向本地运行 AI 模型，后者提供本地化的 GitHub 企业版能力，两者都依托 Azure Local 的本地基础设施，适合对数据驻留和合规有要求的企业。",
+        "generatedAt": "2026-12-22T12:27:01+08:00"
+      }
+    },
+    {
       "id": "10f7e4f30134d3fe",
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
@@ -701,6 +737,42 @@
         ],
         "detail": "爱范儿报道，Anthropic 的 Claude Opus 5.6 发布后霸榜，力压 OpenAI 的 GPT-6.3 Astra。文章还提出一个观点：未来软件界面可以依旧复杂、学习成本依旧高昂，因为需要掌握它的可能已经变成 AI。",
         "generatedAt": "2026-12-22T10:56:24+08:00"
+      }
+    },
+    {
+      "id": "73ecc1a3f7292093",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 165 # Comments: 74",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T10:18:16+08:00",
+      "fetchedAt": "2026-12-22T12:26:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "DeepSeek"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek 低价冲击 Anthropic，监管游说疑云浮现",
+        "takeaway": "DeepSeek 的低价模型可能正迫使 Anthropic 转向影响政府监管，值得关注 AI 竞争与政策边界。",
+        "bullets": [
+          "DeepSeek 低价模型冲击 Anthropic 定价与市场份额",
+          "文章质疑 Anthropic 或借监管手段应对竞争",
+          "Hacker News 讨论热度高，165 分、74 条评论"
+        ],
+        "detail": "一篇博客文章认为，DeepSeek 的低价策略正在挤压 Anthropic，并推测 Anthropic 可能通过影响政府监管来应对竞争。该文在 Hacker News 引发热议，获得 165 分和 74 条评论。",
+        "generatedAt": "2026-12-22T12:27:01+08:00"
       }
     },
     {
@@ -958,6 +1030,45 @@
         ],
         "detail": "微软CEO纳德拉周日在其个人博客撰文，批评AI实验室不仅制造了当前的网络安全危机，还从自己造成的危机中获利。他认为这种先制造问题再靠解决方案赚钱的做法值得警惕。",
         "generatedAt": "2026-12-22T10:56:25+08:00"
+      }
+    },
+    {
+      "id": "5e8017ae9586c3c7",
+      "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
+      "url": "https://oschina.net/news/504445",
+      "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。这是 DeepSeek 成立以来第一次向网页和 Ap...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T11:45:18+08:00",
+      "fetchedAt": "2026-12-22T12:26:53+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "功能",
+        "订阅",
+        "app"
+      ],
+      "confidence": 0.29,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek 网页与 App 将上线付费功能，采用按量计费而非订阅制",
+        "takeaway": "DeepSeek 首次面向网页和 App 用户收费，但默认免费、用完额度再自选付费，按 API 价目表计费。",
+        "bullets": [
+          "网页端和 App 默认免费，免费额度用完后由用户自行开启付费开关",
+          "按量计费，单价参照现有 API 价目表，不做订阅制",
+          "付费用户后续还将获得其他权益",
+          "这是 DeepSeek 成立以来首次在网页和 App 端收费"
+        ],
+        "detail": "据《晚点 LatePost》12 月 21 日晚独家报道，DeepSeek 即将在网页端和 App 端推出付费功能。与常见订阅制不同，网页和 App 默认免费，用户用完免费额度后自行打开付费开关，按量计费，单价参照现有 API 价目表，付费用户后续还会有其他权益。",
+        "generatedAt": "2026-12-22T12:27:01+08:00"
       }
     },
     {
@@ -1936,6 +2047,52 @@
         "部署"
       ],
       "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "617b84dc883e1c42",
+      "title": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
+      "url": "https://tmtpost.com/8248997.html",
+      "summary": "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T11:58:00+08:00",
+      "fetchedAt": "2026-12-22T12:26:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "9364d3ef1bc2b7c2",
+      "title": "AI短剧横扫海外，为什么还是不赚钱？",
+      "url": "https://tmtpost.com/8248926.html",
+      "summary": "分钟1000元的短剧，护城河还在模型之外",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-22T11:33:12+08:00",
+      "fetchedAt": "2026-12-22T12:26:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
       "score": 30,
       "related": [],
       "pushed": false
