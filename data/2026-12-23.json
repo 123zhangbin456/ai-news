@@ -1,7 +1,115 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-22T19:53:53+08:00",
+  "updatedAt": "2026-12-23T02:22:47+08:00",
   "items": [
+    {
+      "id": "45c337c072933a2e",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T02:00:43+08:00",
+      "fetchedAt": "2026-12-23T02:22:32+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "open-source"
+      ],
+      "confidence": 0.8,
+      "score": 62,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 开源补丁报告：Claude 会修漏洞了，但防守方仍被淹没",
+        "takeaway": "Claude 已从“找漏洞”进化到“写可用补丁”，但漏洞数量仍让防守方疲于应对。",
+        "bullets": [
+          "Claude 能写出质量尚可的漏洞补丁，不再只是发现 bug",
+          "最新数据表明，防守方仍被大量漏洞压得喘不过气",
+          "报告由 Anthropic 发布，属开源补丁相关进展"
+        ],
+        "detail": "Anthropic 的最新报告显示，Claude 在软件漏洞修复上进步明显，已经能写出像样的补丁，而不只是把 bug 找出来。但报告同时指出，漏洞数量依然庞大，防守方仍处于被淹没的状态。",
+        "generatedAt": "2026-12-23T02:22:40+08:00"
+      }
+    },
+    {
+      "id": "817f3317d116ac41",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 224 # Comments: 123",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T01:21:32+08:00",
+      "fetchedAt": "2026-12-23T02:22:32+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude Opus 5.6 默认开启数据留存，引发隐私争议",
+        "takeaway": "Anthropic 新模型默认保留用户数据，HN 热议，企业用户需关注合规风险。",
+        "bullets": [
+          "Claude Opus 5.6 默认启用数据留存，用户需主动关闭",
+          "Hacker News 讨论热度高，224 分、123 条评论",
+          "企业用户需评估数据合规与隐私影响"
+        ],
+        "detail": "Anthropic 在 Claude Opus 5.6 的更新日志中说明，该模型默认会留存用户数据。这一变化在 Hacker News 上引发大量讨论，网友关注其对隐私和企业合规的影响。",
+        "generatedAt": "2026-12-23T02:22:43+08:00"
+      }
+    },
+    {
+      "id": "a69e19d160c2a3d8",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T24:41:50+08:00",
+      "fetchedAt": "2026-12-23T02:22:32+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "brings"
+      ],
+      "confidence": 0.25,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Cognition 将 AI 编程代理 Devin 带到 iPhone 和 iPad",
+        "takeaway": "Devin 登陆移动端，开发者可在手机上派发编程任务、审查 PR 并合并代码。",
+        "bullets": [
+          "Devin 现已推出 iPhone 和 iPad 版本",
+          "支持在移动端委派编程任务、审查 PR、合并代码",
+          "开发者不必再坐到电脑前处理这些工作"
+        ],
+        "detail": "Cognition 宣布其 AI 编程代理 Devin 登陆 iPhone 和 iPad。开发者现在可以直接在手机上把编程任务交给 Devin，并完成拉取请求审查和代码合并，无需坐在电脑前。",
+        "generatedAt": "2026-12-23T02:22:44+08:00"
+      }
+    },
     {
       "id": "152a4288275b31fe",
       "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
@@ -70,6 +178,65 @@
       "keywords": [],
       "confidence": 0,
       "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "07c7e161527a1462",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T01:20:26+08:00",
+      "fetchedAt": "2026-12-23T02:22:32+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "美国国会通过史上最强出口管制，特朗普对华贸易休战更难维持",
+        "takeaway": "国会新出口管制法案被称“史上最强”，中方斥为“胁迫”，特朗普对华贸易休战面临更大压力。",
+        "bullets": [
+          "美国国会通过新出口管制法案，自称“史上最强出口管制组合”。",
+          "中方回应称此举是“胁迫”，态度强硬。",
+          "法案可能压缩特朗普维持对华贸易休战的空间。"
+        ],
+        "detail": "美国国会通过了一套被其称为“史上最强”的出口管制方案，中方则将其定性为“胁迫”。这一立法动向让特朗普此前与中国达成的贸易休战更难维持，双方在出口管制上的分歧可能重新激化。",
+        "generatedAt": "2026-12-23T02:22:47+08:00"
+      }
+    },
+    {
+      "id": "b6c56dd7a459841d",
+      "title": "研究人员开发出最节能的大模型",
+      "url": "https://solidot.org/story?sid=86233",
+      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器学习（neuromorphic mach…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T24:26:47+08:00",
+      "fetchedAt": "2026-12-23T02:22:32+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 0,
+      "score": 30,
       "related": [],
       "pushed": false
     }
