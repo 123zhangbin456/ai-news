@@ -1,7 +1,84 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T11:43:06+08:00",
+  "updatedAt": "2026-12-23T18:59:55+08:00",
   "items": [
+    {
+      "id": "0bf62f60df1ed1d7",
+      "title": "“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？",
+      "url": "https://infoq.cn/article/pfm1zFMOuKRAK03BpgrG",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:44:22+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.6,
+      "score": 64,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Mistral CEO 炮轰 Anthropic：靠开源起家，如今却搞限制",
+        "takeaway": "Mistral CEO 公开批评 Anthropic 从开源受益却转向限制，折射 AI 开源与闭源路线之争。",
+        "bullets": [
+          "Mistral CEO 公开指责 Anthropic 当年靠开源学习，如今却限制开放。",
+          "争议核心是 AI 模型开源与闭源路线的分歧。",
+          "Mistral 以开源模型著称，此番表态被视为对闭源阵营的反击。"
+        ],
+        "detail": "Mistral CEO 在公开场合批评 Anthropic，称其早期借助开源生态学习成长，如今却对开放设限，并用“用自己的猫对抗你们的神”表达立场。这反映出 AI 行业在开源与闭源之间的路线之争正在升温。",
+        "generatedAt": "2026-12-23T18:59:38+08:00"
+      },
+      "pushedAt": "2026-12-23T18:59:55+08:00"
+    },
+    {
+      "id": "d816730c09e96854",
+      "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
+      "url": "https://oschina.net/news/504489",
+      "summary": "电脑上同时装了 Claude Code、Codex、Kimi Code、Gemini CLI、Aider 的人，大概率都遇到过同一堆烦心事： 切工具就要切终端、切配置，上下文各跑各的； 没买某家官方订阅，CLI 根本没法直接连本地 Ollama 或自己的 Key； 往云端发公司代码，总担心 .env、Token 或内网地址不小心带出去； 团队想统一做权限、审批和费用统...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T14:56:02+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Claude",
+        "Gemini"
+      ],
+      "confidence": 0,
+      "score": 64,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "MateOne v0.2.0 发布：任意模型驱动 30 款编程 CLI，本机自动脱敏",
+        "takeaway": "一个开源工具把多款编程 CLI 统一到同一入口，支持任意模型，并在本机自动脱敏敏感信息。",
+        "bullets": [
+          "支持 Claude Code、Codex、Kimi Code、Gemini CLI、Aider 等 30 款编程 CLI",
+          "可用本地 Ollama 或自有 Key，无需官方订阅即可接入",
+          "本机自动脱敏 .env、Token、内网地址，降低代码外泄风险",
+          "前后端同仓开源，便于团队统一权限、审批与费用管理"
+        ],
+        "detail": "MateOne v0.2.0 面向同时使用多款编程 CLI 的开发者，解决切换终端与配置、上下文割裂的问题。它允许用任意模型驱动这些工具，包括本地 Ollama 和自有 API Key，并在本机对 .env、Token、内网地址等敏感信息自动脱敏，前后端代码同仓开源。",
+        "generatedAt": "2026-12-23T18:59:39+08:00"
+      },
+      "pushedAt": "2026-12-23T18:59:55+08:00"
+    },
     {
       "id": "aeb6ccc70b9b6bc6",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -75,6 +152,80 @@
         "generatedAt": "2026-12-23T02:22:40+08:00"
       },
       "pushedAt": "2026-12-23T08:55:40+08:00"
+    },
+    {
+      "id": "ae92eadcf0f35dd8",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://qbitai.com/2026/12/518952.html",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T13:21:23+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "评测"
+      ],
+      "confidence": 0.33,
+      "score": 57,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "国产125B生命科学大模型多项评测超越GPT-6.2 Astra",
+        "takeaway": "国产125B模型在生命科学领域多项评测中超过GPT-6.2 Astra，显示AGI在生命科学方向的竞争升温。",
+        "bullets": [
+          "国产125B模型在多项生命科学评测中超越GPT-6.2 Astra",
+          "覆盖基因组、转录组、蛋白质组学等20余种细分方向",
+          "AGI在生命科学领域的竞争正在升温"
+        ],
+        "detail": "量子位报道，一款国产125B参数模型在生命科学多项评测中成绩超过GPT-6.2 Astra。该模型覆盖基因组、转录组、蛋白质组学等20余种细分方向，被视为AGI生命科学竞争升温的信号。",
+        "generatedAt": "2026-12-23T18:59:38+08:00"
+      }
+    },
+    {
+      "id": "10d74331d3eb862c",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+      "summary": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。 12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T15:49:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "GPT"
+      ],
+      "confidence": 0.5,
+      "score": 56,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "物原科技发布 TensorAxiom 通用物理基础模型",
+        "takeaway": "工业仿真迎来通用物理基础模型，AI 验证真实物理表现的能力或成工业 AI 关键。",
+        "bullets": [
+          "物原科技 12 月 23 日发布 TensorAxiom 通用物理基础模型",
+          "创始团队 2024 年起探索让 AI 理解物理规律并跨领域复用",
+          "背景是前沿大模型加速进入芯片设计、整机建模等工业研发",
+          "核心命题是快速准确验证设计方案在真实物理环境中的表现"
+        ],
+        "detail": "12 月 21 日 OpenAI 发布 GPT-Ada，大模型正加速走向工业研发。物原科技认为，AI 自主设计能力增强后，如何快速准确验证方案在真实物理环境中的表现成为关键。其创始团队 2024 年就开始探索这一底层方向，并于 12 月 23 日正式发布通用物理基础模型 TensorAxiom。",
+        "generatedAt": "2026-12-23T18:59:40+08:00"
+      }
     },
     {
       "id": "a9332cfb44adea5b",
@@ -185,6 +336,42 @@
       }
     },
     {
+      "id": "159039f440afe7f6",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a ye…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T18:29:47+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 内部代码近 100% 由 Claude 编写",
+        "takeaway": "Claude Code 负责人称，Anthropic 内部合并代码几乎全由 Claude 生成，AI 编程从辅助走向主导。",
+        "bullets": [
+          "Claude Code 2025 年 2 月上线时，Claude 仅写低个位数百分比的合并代码",
+          "15 个月后这一比例超过 80%，如今接近 100%",
+          "Boris Cherny 称自己已一年多没手写一行代码"
+        ],
+        "detail": "Boris Cherny 回顾：Claude Code 刚发布时，Claude 只写了 Anthropic 合并代码的个位数百分比；15 个月后超过 80%，现在接近 100%，他本人已一年多没手写代码。",
+        "generatedAt": "2026-12-23T18:59:41+08:00"
+      }
+    },
+    {
       "id": "bc5ac5f251f83bf9",
       "title": "Google got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
@@ -218,6 +405,116 @@
         ],
         "detail": "谷歌官方博客发布了一篇关于 Gemini 后训练的问答，由 Melvin Johnson 解答相关问题。文章标题称 Gemini 已重回前沿水平，暗示谷歌认为模型竞争力已恢复。该帖在 Hacker News 上获得 214 分和 80 条评论。",
         "generatedAt": "2026-12-23T08:55:32+08:00"
+      }
+    },
+    {
+      "id": "f46938cdfd7987ee",
+      "title": "OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则",
+      "url": "https://tmtpost.com/8250679.html",
+      "summary": "GPT-Ada 掀桌子",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T16:46:07+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出",
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 推出 Voyager 计划，GPT-Ada 瞄准具身智能",
+        "takeaway": "OpenAI 以 Voyager 计划切入具身智能，GPT-Ada 或改写机器人赛道的竞争规则。",
+        "bullets": [
+          "OpenAI 发布 Voyager 计划，聚焦具身智能方向",
+          "GPT-Ada 被视为该计划的核心模型",
+          "钛媒体称其正在改变具身智能的竞争规则"
+        ],
+        "detail": "据钛媒体报道，OpenAI 推出名为 Voyager 的计划，并提到 GPT-Ada 这一模型。报道认为，GPT-Ada 正在改变具身智能领域的竞争规则，但摘要未披露具体技术细节或发布时间。",
+        "generatedAt": "2026-12-23T18:59:40+08:00"
+      }
+    },
+    {
+      "id": "207595d95a847ffa",
+      "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
+      "url": "https://tmtpost.com/8249038.html",
+      "summary": "100%的代码由AI编写，Anthropic的程序员反而更忙了",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T12:57:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "访谈"
+      ],
+      "confidence": 0.5,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude Code之父：Anthropic代码已100%由AI编写",
+        "takeaway": "AI写代码已成现实，但程序员并未被取代，反而更忙，值得关注工作方式的变化。",
+        "bullets": [
+          "Anthropic内部代码已100%由AI编写",
+          "Claude Code之父称半年前起不再看代码",
+          "程序员并未变轻松，反而更忙",
+          "AI编程工具正改变开发者的工作重心"
+        ],
+        "detail": "Claude Code之父在最新访谈中透露，Anthropic现在百分之百的代码都由AI编写，他自己半年前就不再逐行看代码了。但有意思的是，程序员并没有因此闲下来，反而更忙了，说明AI接管编码后，人的工作重心正在转移。",
+        "generatedAt": "2026-12-23T18:59:42+08:00"
+      }
+    },
+    {
+      "id": "51e06c07d5db6cd8",
+      "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
+      "url": "https://oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson",
+      "summary": "12 月 22 日 Google 官方博客放出一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。开篇第一个问题问的是「Google 是怎么以这样的速度和质量回到前沿 AI 行列」，他的回答没有铺垫：一年前 Gemini 3 很强，但 agentic coding 起来之后，他们确实有明显缺口。他的原话是：「与其对外界的...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T14:26:19+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Google 承认 Gemini 3 在 Agent 编程上掉队，用一年追回",
+        "takeaway": "Google DeepMind 高管首次公开承认 Gemini 3 在 Agent 编程能力上有明显缺口，并称已用一年时间追回。",
+        "bullets": [
+          "Google 官方博客问答中，DeepMind 后训练副总裁 Melvin Johnson 承认一年前 Gemini 3 在 Agent 编程上存在明显缺口",
+          "被问及 Google 如何以这样的速度和质量回到前沿 AI 行列，他未作铺垫，直接承认了差距",
+          "这反映出 Agent 编程已成为大模型竞争的关键战场，Google 正加速补齐短板"
+        ],
+        "detail": "12 月 22 日 Google 官方博客发布了一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。他坦言，一年前 Gemini 3 虽然很强，但在 Agent 编程能力兴起后确实存在明显缺口；如今 Google 已用一年时间把这项能力追了回来。",
+        "generatedAt": "2026-12-23T18:59:43+08:00"
       }
     },
     {
@@ -256,6 +553,150 @@
         ],
         "detail": "钛晨报汇总多条动态：政策层面鼓励民企参与国家重大项目；京东向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛。此外，小红书将上线众筹功能，腾讯首个金融Personal Agent将于12月底推出，源杰科技签订约24.6亿元大功率激光器芯片订单。",
         "generatedAt": "2026-12-23T08:55:32+08:00"
+      }
+    },
+    {
+      "id": "7a32cbfc1b5fc593",
+      "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+      "url": "https://ifanr.com/1704005",
+      "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T15:43:20+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GPT-Ada 发布，200 美元买顶级 AI 的时代结束",
+        "takeaway": "GPT-Ada 发布后，普通人用 200 美元就能用上顶级 AI 的阶段告一段落，AI 平权窗口收窄。",
+        "bullets": [
+          "GPT-Ada 发布，被视为 AI 平权阶段的转折点",
+          "过去 200 美元即可获得顶级 AI 能力的局面结束",
+          "普通用户获取顶级模型的成本与门槛可能上升"
+        ],
+        "detail": "爱范儿认为，GPT-Ada 发布前是 AI 平权最短暂也最美好的阶段：普通人花 200 美元就能用上顶级 AI。随着 GPT-Ada 推出，这一窗口期结束，顶级 AI 的获取门槛和成本预计将发生变化。",
+        "generatedAt": "2026-12-23T18:59:42+08:00"
+      }
+    },
+    {
+      "id": "d367ceeccafdae62",
+      "title": "西湖大学用阿里AI研发帕金森新药获FDA人体试验许可",
+      "url": "https://qbitai.com/2026/12/518946.html",
+      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T12:53:46+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "西湖大学用阿里AI研发帕金森新药，获FDA人体试验许可",
+        "takeaway": "AI虚拟细胞研发的帕金森新药获FDA人体试验许可，AI制药从概念走向临床验证。",
+        "bullets": [
+          "西湖大学与阿里AI合作，用虚拟细胞技术研发帕金森新药",
+          "该药已获FDA批准进入人体试验阶段",
+          "AI制药从计算筛选走向临床验证，值得关注"
+        ],
+        "detail": "西湖大学借助阿里AI的虚拟细胞技术研发帕金森新药，该药已获美国FDA批准进入人体试验。这意味着AI辅助药物研发从计算筛选阶段迈入临床验证阶段。",
+        "generatedAt": "2026-12-23T18:59:43+08:00"
+      }
+    },
+    {
+      "id": "93688c0ca04e6ef5",
+      "title": "360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布",
+      "url": "https://leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
+      "summary": "12月22日，由中国网络安全产业创新发展联盟指导、360集团主办的AI时代数字安全产业峰会暨“磐石之盾”生态伙伴交流会在北京召开。会上，360牵头成立高级持续威胁（APT）防御子链生态联盟，与中国联通发布基于端网融合的APT发现联合解决方案，并与七家生态伙伴集中签约，发布多项AI与安全联合解决方案，推动产业链上下游深化协同合作。以Mythos为代表的AI漏洞挖掘能力加速突破，网络攻防迈入“机器速度”时代。360集团总裁叶健在题为《AI时代的数智安全》的演讲中指出，面对AI带来…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T11:49:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "360牵头成立APT防御子链生态联盟，发布多项AI安全方案",
+        "takeaway": "360联合生态伙伴成立APT防御联盟，推动AI时代网络攻防协同，应对“机器速度”威胁。",
+        "bullets": [
+          "360牵头成立APT防御子链生态联盟，联合产业链上下游协同防御。",
+          "与中国联通发布基于端网融合的APT发现联合解决方案。",
+          "与七家生态伙伴签约，集中发布多项AI与安全联合方案。",
+          "AI漏洞挖掘加速突破，网络攻防进入“机器速度”时代。"
+        ],
+        "detail": "12月22日，360在北京主办AI时代数字安全产业峰会。会上360牵头成立APT防御子链生态联盟，与中国联通推出端网融合APT发现方案，并与七家伙伴签约发布多项AI安全联合方案。360总裁叶健指出，AI漏洞挖掘能力正加速突破，攻防已进入“机器速度”时代。",
+        "generatedAt": "2026-12-23T18:59:44+08:00"
+      }
+    },
+    {
+      "id": "2c04b097c08802f2",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://qbitai.com/2026/12/518985.html",
+      "summary": "",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T13:39:19+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "英伟达"
+      ],
+      "confidence": 1,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达物理仿真引擎底层迎来一位中国「冠军」",
+        "takeaway": "英伟达物理仿真引擎的底层技术中引入了一位中国「冠军」，具体身份与作用原文未披露，值得关注。",
+        "bullets": [
+          "消息来自量子位，归类为算力芯片方向",
+          "英伟达物理仿真引擎底层出现一位中国「冠军」",
+          "原文未给出摘要，冠军身份与具体技术细节待确认"
+        ],
+        "detail": "量子位报道称，英伟达物理仿真引擎的底层技术中「塞进」了一位中国「冠军」。由于原文没有提供摘要，这位「冠军」具体指谁、承担什么角色、涉及哪项技术，目前都无法确认，只能确定它与英伟达的物理仿真引擎底层有关。",
+        "generatedAt": "2026-12-23T18:59:45+08:00"
       }
     },
     {
@@ -436,6 +877,155 @@
         ],
         "detail": "钛媒体报道，此前有1.5亿人免费使用的DeepSeek即将开始收费。报道称，对普通用户来说，一个月顶多花几块钱，门槛并不高。",
         "generatedAt": "2026-12-23T11:06:44+08:00"
+      }
+    },
+    {
+      "id": "bd42bc7629c497b3",
+      "title": "你收到GPT的广告弹窗了么？",
+      "url": "https://tmtpost.com/8250484.html",
+      "summary": "付费用户也没躲过OpenAI的广告弹窗",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T14:28:10+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "付费用户也中招：OpenAI 向 GPT 用户推送广告弹窗",
+        "takeaway": "OpenAI 开始向 GPT 用户弹广告，连付费订阅用户也没躲过，商业化边界引发关注。",
+        "bullets": [
+          "OpenAI 在 GPT 中推送广告弹窗，付费用户同样收到",
+          "广告出现在付费订阅之外，用户付费体验受影响",
+          "AI 助手变现方式从订阅走向广告，值得持续观察"
+        ],
+        "detail": "据钛媒体报道，OpenAI 开始在 GPT 中向用户推送广告弹窗，即便是付费订阅用户也没能幸免。这意味着 OpenAI 在订阅收入之外尝试广告变现，付费用户的体验边界也因此受到质疑。",
+        "generatedAt": "2026-12-23T18:59:45+08:00"
+      }
+    },
+    {
+      "id": "073f1601821fe386",
+      "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
+      "url": "https://oschina.net/news/504484/scaling-agents-at-anthropic",
+      "summary": "43,000 和 5,300。前者是 2026 年 10 月 Anthropic 最常用的内部 agent 平台上同时运行的 agent 数量，后者是同期员工人数。agent 已经是员工的八倍。 12 月 15 日，Anthropic Institute 发布了一份叫《Evidence from scaling agents at Anthropic》的报告，用自家公司八个月的数据回答一个问题：当 AI agent 以团队形式...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T11:58:10+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 内部同时运行 4.3 万个 agent，是员工数的 8 倍",
+        "takeaway": "Anthropic 用自家八个月数据说明 agent 规模化落地，agent 数量已远超员工规模。",
+        "bullets": [
+          "2026 年 10 月，Anthropic 内部 agent 平台同时运行 4.3 万个 agent",
+          "同期员工约 5300 人，agent 数量是员工的八倍",
+          "12 月 15 日 Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》",
+          "报告基于八个月数据，探讨 agent 以团队形式协作的问题"
+        ],
+        "detail": "Anthropic Institute 12 月 15 日发布报告《Evidence from scaling agents at Anthropic》，用公司八个月的数据回答：当 AI agent 以团队形式协作时会发生什么。报告披露，2026 年 10 月其内部最常用的 agent 平台同时运行 4.3 万个 ag",
+        "generatedAt": "2026-12-23T18:59:46+08:00"
+      }
+    },
+    {
+      "id": "f97d2855c6f6599a",
+      "title": "刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖",
+      "url": "https://infoq.cn/article/f8RZqKPql6vRLi0SCZ8L",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:51:57+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片",
+        "英伟达"
+      ],
+      "confidence": 0.75,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "黄仁勋重掌英伟达后着手接班人计划，部分芯片只租不卖",
+        "takeaway": "黄仁勋回归后既布局CEO接班，又试水芯片租赁，反映英伟达在算力竞争中的长期安排。",
+        "bullets": [
+          "黄仁勋重掌英伟达后亲手写下CEO接班人计划",
+          "部分芯片改为只租不卖，探索新商业模式",
+          "接班安排与租赁模式或影响英伟达长期战略"
+        ],
+        "detail": "黄仁勋重新执掌英伟达后，已亲自制定CEO接班人计划，为未来交接做准备。同时，公司对部分芯片采取只租不卖的策略，改变以往销售模式。这两项动作显示英伟达在算力芯片竞争中正做长期布局。",
+        "generatedAt": "2026-12-23T18:59:47+08:00"
+      }
+    },
+    {
+      "id": "f5393de42f40d358",
+      "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
+      "url": "https://leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
+      "summary": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分。 Kling 4.5 Preview于12月14日正式发布，支持单次最长45秒视频生成和最高16000 tokens提示词输入，重点提升复杂运动、角色表演、镜头…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T12:23:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "推出",
+        "文生视频",
+        "preview"
+      ],
+      "confidence": 0.31,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "可灵AI 4.5 Preview登顶Artificial Analysis视频生成榜",
+        "takeaway": "可灵4.5 Preview在文生视频和图生视频两项评测中均排名第一，图生视频领先第二名59分。",
+        "bullets": [
+          "Artificial Analysis榜单显示，Kling 4.5 Preview在T2V和I2V均居榜首",
+          "Elo评分分别为1269分和1246分，图生视频领先第二名59分",
+          "该模型12月14日发布，支持最长45秒视频和16000 tokens提示词"
+        ],
+        "detail": "12月23日，权威AI评测机构Artificial Analysis公布最新榜单，可灵AI的Kling 4.5 Preview在文生视频和图生视频两项评测中均排名第一，Elo评分分别为1269分和1246分。其中图生视频优势明显，领先第二名59分。该模型于12月14日发布，支持单次最长45秒视频生成和最高16000 t",
+        "generatedAt": "2026-12-23T18:59:46+08:00"
       }
     },
     {
@@ -726,6 +1316,153 @@
       }
     },
     {
+      "id": "5f40bf8275d7f7da",
+      "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+      "url": "https://leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+      "summary": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。凌迪在开源文档中公布了一段仿真示例，一台机械臂夹住装有5个苹果的布袋提手，把袋子提起来，左右摆动、上下颠动后放回台面。引擎要同时算出机械臂的动作、布袋的变形，以及苹果在袋中…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T14:37:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "开源"
+      ],
+      "confidence": 0.2,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "凌迪科技升级Newton求解器，支持机器人仿真柔体交互",
+        "takeaway": "凌迪科技为Newton物理引擎新增刚体-柔体双向耦合求解器，让机器人能在仿真中学习操作布料、软体等柔性物体。",
+        "bullets": [
+          "凌迪科技SolverStyle3D引擎升级，全面支持机器人场景仿真",
+          "提供刚体-柔体双向耦合求解器，可计算接触布料、软体时的形变",
+          "开发者可在Newton中搭建训练场景并调用该引擎",
+          "开源文档公布机械臂提布袋、摆动颠动并放回台面的仿真示例"
+        ],
+        "detail": "凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D迎来重大升级，新增面向机器人场景的刚体-柔体双向耦合求解方案。开发者可在Newton中搭建机器人训练场景，调用该引擎计算机器人接触布料、软体等物品时的运动与形变。官方开源文档还展示了一段机械臂提起装有5个苹果的布袋、左右摆动并上下颠动后放",
+        "generatedAt": "2026-12-23T18:59:48+08:00"
+      }
+    },
+    {
+      "id": "aa2c56d73cd5dccc",
+      "title": "Anthropic又放大招：交出222份研究成果，证明了量子计算猜想",
+      "url": "https://tmtpost.com/8250628.html",
+      "summary": "仅用4页纸就证明了量子计算猜想！",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T16:32:55+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic交出222份研究成果，4页纸证明量子计算猜想",
+        "takeaway": "Anthropic一次性公开222份研究成果，其中4页论文证明了一项量子计算猜想，显示AI公司正深入基础科学。",
+        "bullets": [
+          "Anthropic公开222份研究成果，覆盖量子计算等方向",
+          "其中一篇仅4页的论文证明了一项量子计算猜想",
+          "成果由AI公司而非传统学术机构产出，引发关注"
+        ],
+        "detail": "据钛媒体报道，Anthropic一次性交出222份研究成果，其中一篇仅4页纸的论文证明了一项量子计算猜想。这显示AI公司正把研究触角伸向基础科学领域。",
+        "generatedAt": "2026-12-23T18:59:48+08:00"
+      }
+    },
+    {
+      "id": "42172cd46eeb8017",
+      "title": "开发者为什么对 Claude Code 点“拒绝”？",
+      "url": "https://oschina.net/doc/850",
+      "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节叫停操作，又怎样把任务引回自己预期的方向。在...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T18:34:16+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "研究揭示开发者为何对 Claude Code 说“不”",
+        "takeaway": "开发者拒绝 Claude Code 往往不是否定，而是想纠正方向，这暴露了智能体交互的短板。",
+        "bullets": [
+          "研究分析 88,787 个任务、超 114 万次工具调用",
+          "拒绝常伴随“先更新分支”“别提交某文件”等纠正指令",
+          "开发者借此把任务引回预期方向，而非单纯叫停",
+          "说明智能体需更好理解上下文与用户意图"
+        ],
+        "detail": "史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员追踪了开发者在 Claude Code 中叫停操作的环节。他们发现，按下“拒绝”时，开发者往往还想告诉智能体下一步怎么做，比如先更新分支再改代码、提交时排除某个文件，或换掉刚选的库。",
+        "generatedAt": "2026-12-23T18:59:49+08:00"
+      }
+    },
+    {
+      "id": "1dbe473a80561a27",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've develo…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T16:07:08+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "前投资人吐槽 Claude「失控」，宣布弃用并转向开源模型",
+        "takeaway": "一位 Claude 用户兼前投资人公开表达不满，称已决定弃用 Claude，并开始尝试开源权重模型。",
+        "bullets": [
+          "发帖者自称是 Claude 用户，也是前投资人，对产品走向感到恼火",
+          "他宣布退出 Claude，并称这是「受够了」后的决定",
+          "此前未考虑开源模型，如今开始探索开源权重模型",
+          "帖子发布在 Hacker News 的 Tell HN 板块，属个人经历分享"
+        ],
+        "detail": "一位自称 Claude 用户兼前投资人的发帖者表示，Claude 已经「失控」，他对产品的发展方向相当不满，因此决定弃用。他坦言，这种恼火程度促使他开始尝试此前并未考虑的开源权重模型，并提到自己有一个正在开发的协议。",
+        "generatedAt": "2026-12-23T18:59:50+08:00"
+      }
+    },
+    {
       "id": "e4e87d03088ce314",
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
@@ -797,6 +1534,144 @@
       }
     },
     {
+      "id": "9e7fae6cab69050d",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://qbitai.com/2026/12/519046.html",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T14:35:16+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 0.25,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "WAIC香港大会聚焦AI下一程：科研、算力与产业落地",
+        "takeaway": "WAIC香港大会把科研、算力与产业落地列为焦点，覆盖20余种组学细分方向。",
+        "bullets": [
+          "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+          "议题覆盖基因组、转录组、蛋白质组学等20余种细分方向",
+          "算力芯片被列为分类，显示算力供给是讨论重点之一"
+        ],
+        "detail": "WAIC香港大会把AI下一阶段的发展重点放在科研、算力与产业落地三方面。会议议题覆盖基因组、转录组、蛋白质组学等20余种细分方向，显示AI在生命科学等科研场景的应用受到关注。",
+        "generatedAt": "2026-12-23T18:59:50+08:00"
+      }
+    },
+    {
+      "id": "7ead91dca855fdf4",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://qbitai.com/2026/12/519021.html",
+      "summary": "李开复2027最新AI认知分享。",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T13:52:33+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "李开复谈「大睡理论」：有些公司睡一觉确实没了",
+        "takeaway": "李开复在2027年AI认知分享中回应「大睡理论」，用调侃点出AI浪潮下企业被淘汰的现实。",
+        "bullets": [
+          "李开复在2027年AI认知分享中被问及「大睡理论」",
+          "他回应称有些公司睡一觉确实就没了",
+          "话题指向AI浪潮下企业生存与淘汰问题"
+        ],
+        "detail": "李开复在2027年的AI认知分享中，被问到「大睡理论」这一说法。他回应说，有些公司睡一觉确实就没了，用调侃的方式点出AI浪潮下企业被淘汰的现实。",
+        "generatedAt": "2026-12-23T18:59:51+08:00"
+      }
+    },
+    {
+      "id": "eb4eec1d72d275cd",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "url": "https://qbitai.com/2026/12/518942.html",
+      "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T12:46:10+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "摩尔线程MUSA开发者大会12月29日开幕，S6000冲刺十万卡训练",
+        "takeaway": "摩尔线程年度开发者大会定档，S6000与“庐山”芯片成为看点，反映国产GPU在训练规模与大显存上的布局。",
+        "bullets": [
+          "大会12月29日至30日在北京举行，面向MUSA生态开发者",
+          "S6000目标冲刺十万卡训练规模",
+          "“庐山”芯片主打大显存方向"
+        ],
+        "detail": "摩尔线程将于12月29日至30日在北京举办MUSA开发者大会。据标题信息，会上将涉及S6000冲刺十万卡训练，以及“庐山”剑指大显存，具体细节有待大会公布。",
+        "generatedAt": "2026-12-23T18:59:52+08:00"
+      }
+    },
+    {
+      "id": "f73cadd1f18e511a",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 146 # Comments: 106",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T14:40:37+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "METR 独立评估 Anthropic 智能体控制与监控系统",
+        "takeaway": "第三方机构 METR 发布对 Anthropic 智能体控制与监控系统的独立评估，引发 Hacker News 热议。",
+        "bullets": [
+          "METR 对 Anthropic 的智能体控制与监控系统做了独立评估",
+          "评估报告发布在 METR 博客，Hacker News 上获 146 分、106 条评论",
+          "讨论聚焦智能体可控性与监控机制是否可靠"
+        ],
+        "detail": "METR 发布了一篇博客，对 Anthropic 的智能体控制与监控系统进行独立评估。该帖在 Hacker News 上获得 146 分和 106 条评论，讨论热度较高。摘要未披露评估的具体结论。",
+        "generatedAt": "2026-12-23T18:59:52+08:00"
+      }
+    },
+    {
       "id": "b25022c8760d8958",
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing",
@@ -864,6 +1739,42 @@
         ],
         "detail": "爱范儿报道，AIVA ME7 已开启预售，起售价25万元。这款车把豆包大模型引入车内，被定位为通用大模型的新载体，目标是让 AI 接管用户的出行体验。",
         "generatedAt": "2026-12-23T09:51:24+08:00"
+      }
+    },
+    {
+      "id": "abfe75275e4a3ed8",
+      "title": "BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议",
+      "url": "https://oschina.net/news/504492",
+      "summary": "前言： 继 BeikeShop v2.0 开放免费下载后，我们现已面向所有用户开放免费下载 BeikeShop v3.0 。现在，个人开发者和企业用户现在均可免费获取系统源码，自行安装部署和二次开发。这次 v3.0 的主要变化集中在 AI Agent 集成、AI 能力二次开发、商城 API 开放以及系统性能与安全优化。以下是本次的主要更新内容。一、内...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T15:33:07+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放"
+      ],
+      "confidence": 0.25,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "BeikeShop v3.0 免费开放下载，内置 AI Agent 并支持 MCP 协议",
+        "takeaway": "开源电商系统 BeikeShop 发布 v3.0，免费开放源码，主打 AI Agent 集成与 MCP 协议支持。",
+        "bullets": [
+          "v3.0 面向个人开发者和企业用户免费开放下载，可自行部署和二次开发",
+          "内置 AI Agent，并支持 MCP 协议，便于接入 AI 能力",
+          "更新还涉及商城 API 开放、系统性能与安全优化"
+        ],
+        "detail": "继 v2.0 之后，BeikeShop 宣布 v3.0 对所有用户免费开放下载，个人开发者和企业用户都能获取源码，自行安装部署和二次开发。本次更新重点是 AI Agent 集成、AI 能力二次开发、商城 API 开放，以及系统性能与安全优化。",
+        "generatedAt": "2026-12-23T18:59:53+08:00"
       }
     },
     {
@@ -1114,6 +2025,370 @@
       }
     },
     {
+      "id": "30d9ccbdd86eeaf8",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T18:30:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "03c263a7ed73fb8c",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "url": "https://wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
+      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T15:00:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "ef815065e2ff10f3",
+      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "url": "https://infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T24:24:07+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "升级"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "6b86c0823505fe5e",
+      "title": "七成新车搭载 L2，辅助驾驶的下一轮技术升级在哪里",
+      "url": "https://infoq.cn/article/Jk20Zwf0ETt503yoF8jO",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T24:05:17+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "升级"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3895645e427e4961",
+      "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+      "url": "https://infoq.cn/article/Sau6ARSdB3HhOWe5jEzE",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T23:42:21+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "758696f22aee0208",
+      "title": "讯飞开放平台语音测评产品白皮书",
+      "url": "https://infoq.cn/minibook/aTkbgptuHtNGT4ubyTte",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:49:31+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "212dec917d547470",
+      "title": "企业 AI 落地的分水岭，藏在第一个业务问题里 ｜ 技术趋势",
+      "url": "https://infoq.cn/article/fEHKrvgX8KapyASUba6D",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:27:37+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "fb270d9d3a2732a7",
+      "title": "AI 时代，中国高校将走出怎样一代创业者？",
+      "url": "https://infoq.cn/article/gjxN60jsgZUrVkHffFUB",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:19:14+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "52c4828712584719",
+      "title": "虚拟机启动不了，还要拆磁盘修？微软重构 Azure VM 故障恢复流程",
+      "url": "https://infoq.cn/article/tVoCqV4tGGlrIfe6uobd",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:00:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8483224ce19adb2b",
+      "title": "AI 智能体时代的架构即代码：来自 FINOS CALM 的实践启示",
+      "url": "https://infoq.cn/article/INArW2rW1RWsE5JAmUQX",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T21:00:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "256fa002a0cd61d1",
+      "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
+      "url": "https://infoq.cn/article/fshmOql2DkBuL9uUdLdV",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T20:00:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "服务器"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8fb0f2321e0c4ade",
+      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026",
+      "url": "https://leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
+      "summary": "2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接过话题，讲起了自己创业做 AI 芯片的经历。按余浩的测算，端侧大模型每秒生成 100 个 Token ，可能要搬运 400GB 至 600GB 数据。在《面向词元循环经济的端侧大模型芯片》主题演讲中，余浩开场先放了一段短片：迈特芯希望把遍布城市的通信…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T15:48:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片"
+      ],
+      "confidence": 0.38,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "bb59f338c6d97af5",
+      "title": "陈宇森，阿里AI最锋利的矛",
+      "url": "https://tmtpost.com/8249784.html",
+      "summary": "大厂加速整合AI办公业务，从“拆分”转向“合并”，推动AI to B竞争从单点到全栈整合。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T17:42:01+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "083f0bc75fafee6f",
+      "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+      "url": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+      "summary": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破，通用大模型厂商与核心部件厂商之间的距离正在缩短。过去几年，资本与市场的目光更多聚焦于机器人的“大脑”。但当机器人从舞台上的表演者变成现实世界中的劳动者，一个长期…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T12:23:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "创始人",
+        "CEO"
+      ],
+      "confidence": 0.2,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a607800f3178db73",
+      "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
+      "url": "https://leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
+      "summary": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。作者丨张岂萍编辑丨张驰人类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段。当面临大规模、参差不齐的多任务演示时，视觉-语言-动作（VLA）模型在预训练阶段究竟应当如何利用质量标签？ 是直接剔除低质量片段（Filtering）、降低其权重（Weighting），还是将质量标签（Quality Tag）作为条件输入进行学习（Condition…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T11:27:00+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "benchmark"
+      ],
+      "confidence": 0.5,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "b6c56dd7a459841d",
       "title": "研究人员开发出最节能的大模型",
       "url": "https://solidot.org/story?sid=86233",
@@ -1214,6 +2489,78 @@
       "pushed": false
     },
     {
+      "id": "a44d6d16044dc022",
+      "title": "跨境电商加码AI，新的增量在哪里？",
+      "url": "https://tmtpost.com/8250577.html",
+      "summary": "跨境电商，开始拼AI了",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T16:45:54+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a2125dc5ff5e5f24",
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "url": "https://ifanr.com/1704092",
+      "summary": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T17:00:26+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品",
+        "product"
+      ],
+      "confidence": 0.25,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "465872b889d7791a",
+      "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+      "url": "https://ifanr.com/1704029",
+      "summary": "专为 AI 造的车，绝对不能是一台「速成车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T16:00:48+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "eabb91c168470acf",
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
@@ -1233,6 +2580,58 @@
       "keywords": [],
       "confidence": 0,
       "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "28c653bde56276c9",
+      "title": "2026年AI上市成绩单：58家企业扎堆上市，AI产业链进入估值分层时代",
+      "url": "https://tmtpost.com/8250249.html",
+      "summary": "2026年，AI产业链IPO“冷热分化”。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T12:40:23+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "估值",
+        "上市",
+        "IPO"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5bf95f94c48eae33",
+      "title": "AI喧嚣中，张朝阳把搜狐押回“人”",
+      "url": "https://tmtpost.com/8248892.html",
+      "summary": "当算法信息流和AI生成内容填满屏幕，真人表达与真实关系反而成了稀缺品。搜狐视频关注流，是搜狐在“信息获取”与“人际连接”两条互联网主线之间的重新选择，也是张朝阳在AI时代对社交产品的一次再思考。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T11:47:03+08:00",
+      "fetchedAt": "2026-12-23T18:59:30+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品"
+      ],
+      "confidence": 1,
+      "score": 28,
       "related": [],
       "pushed": false
     }
