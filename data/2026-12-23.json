@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T11:06:45+08:00",
+  "updatedAt": "2026-12-23T11:43:06+08:00",
   "items": [
     {
       "id": "aeb6ccc70b9b6bc6",
@@ -867,6 +867,44 @@
       }
     },
     {
+      "id": "faf6b003e4cf992f",
+      "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
+      "url": "https://tmtpost.com/8250169.html",
+      "summary": "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T11:29:45+08:00",
+      "fetchedAt": "2026-12-23T11:42:47+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "治理",
+        "风险"
+      ],
+      "confidence": 0.5,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2027年AI Agent风险预警：白盒化治理成企业考题",
+        "takeaway": "开源模型生态剧变下，AI Agent的商业规则与安全边界正在重构，企业需提前布局白盒化治理。",
+        "bullets": [
+          "王铁震复盘2026年开源模型生态变化与商业博弈",
+          "行业表层松弛感掩盖底层商业规则与安全边界的剧变",
+          "2027年AI Agent潜在风险不会等人“睡醒”才显现",
+          "白盒化治理成为企业必须面对的考题"
+        ],
+        "detail": "王铁震通过复盘2026年开源模型生态的变化与商业博弈指出，行业表面的松弛感掩盖不了底层商业规则与安全边界的剧变。他认为2027年AI Agent的潜在风险未必会等人“睡醒”才显现，白盒化治理因此成为企业必须提前应对的考题。",
+        "generatedAt": "2026-12-23T11:43:06+08:00"
+      }
+    },
+    {
       "id": "152a4288275b31fe",
       "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
       "url": "https://infoq.cn/article/xmu6R3jiRhVuE8bb2wtB",
@@ -1037,6 +1075,42 @@
         ],
         "detail": "Uber 分享了如何验证智能体技能是否真正提升效果。重点在于用可验证的评估方式判断技能带来的收益，而不是只看演示效果。这对正在落地智能体的团队有参考意义。",
         "generatedAt": "2026-12-23T11:06:44+08:00"
+      }
+    },
+    {
+      "id": "481f0dfb4248b907",
+      "title": "AI 编程工具 OpenCode 扔掉 Electron，启动速度最多快 100 倍",
+      "url": "https://oschina.net/news/504482/opencode-goodbye-electron",
+      "summary": "40MB 内存，90MB 显存。这是 OpenCode 2.6.0 在 Windows 任务管理器里的数字——启动时没有 Chromium，没有任何一个进程是浏览器内核。作为对比，基于 Electron 的同类应用通常要吃掉几百 MB。 12 月 17 日发布的这个版本，把整个桌面端从 Electron 换成了用 Rust 写的 Rune 运行时。官方给出的数字是：启动速度最多快 ...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T11:12:47+08:00",
+      "fetchedAt": "2026-12-23T11:42:47+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenCode 2.6.0 弃用 Electron，改用 Rust 运行时，启动最快提升 100 倍",
+        "takeaway": "AI 编程工具 OpenCode 把桌面端从 Electron 换成 Rust 写的 Rune 运行时，启动更快、内存占用大幅下降。",
+        "bullets": [
+          "12 月 17 日发布的 2.6.0 版将桌面端从 Electron 迁移到 Rust 的 Rune 运行时",
+          "官方称启动速度最多快 100 倍，且不再有 Chromium 进程",
+          "Windows 任务管理器显示约 40MB 内存、90MB 显存，远低于 Electron 同类应用"
+        ],
+        "detail": "OpenCode 2.6.0 于 12 月 17 日发布，桌面端不再基于 Electron，而是改用 Rust 编写的 Rune 运行时。启动时没有 Chromium，也没有任何浏览器内核进程；官方称启动速度最多快 100 倍。在 Windows 任务管理器中，它占用约 40MB 内存和 90MB 显存，而基于 Ele",
+        "generatedAt": "2026-12-23T11:43:05+08:00"
       }
     },
     {
