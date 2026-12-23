@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T18:59:55+08:00",
+  "updatedAt": "2026-12-24T01:43:58+08:00",
   "items": [
     {
       "id": "0bf62f60df1ed1d7",
@@ -296,6 +296,42 @@
         ],
         "detail": "llm-anthropic 是 llm 命令行工具的 Anthropic 插件，本次 0.32 版本在模型列表中加入 claude-opus-5.6 和 claude-sonnet-5.6。对应改动来自 PR #110，标签为 llm、anthropic、claude。升级后即可在命令行中直接调用这两款新模型。",
         "generatedAt": "2026-12-23T08:55:32+08:00"
+      }
+    },
+    {
+      "id": "634cdff1e0778e35",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T23:13:22+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，却主动限制数学能力",
+        "takeaway": "Anthropic 推出迄今最强的两款 Claude 模型，但因能力过强而主动限流，尤其限制数学任务。",
+        "bullets": [
+          "Anthropic 周一发布 Claude Opus 5.6 和 Claude Sonnet 5.6，称其为迄今最强公开模型。",
+          "公司认为模型能力过强，主动对它们进行限流。",
+          "报道称 Claude 现在拒绝大量数学任务，具体限制范围未说明。"
+        ],
+        "detail": "Anthropic 周一公开推出 Claude Opus 5.6 和 Claude Sonnet 5.6，称这是其迄今最聪明、能力最强的两款模型。但正因能力太强，公司决定对它们加以限制，报道指出 Claude 目前会拒绝处理大量数学任务。",
+        "generatedAt": "2026-12-24T01:43:49+08:00"
       }
     },
     {
@@ -700,6 +736,44 @@
       }
     },
     {
+      "id": "c172aea63a75502f",
+      "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
+      "url": "https://leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
+      "summary": "要闻提示 1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任 2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目 4.微博CEO王高飞：Claude这家公司真是太坏了！ 5.董明珠透露自己又批评人了：踢脚线取暖器卖断货“你们要负责任” 6.英特尔或拿下中国AI芯片大单！字节、阿里、腾讯承诺采购超200万颗 7.Anthropic给Claude划7条戒律：不得毁灭人类、不得非法…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T17:37:00+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "裁员",
+        "CEO"
+      ],
+      "confidence": 0.4,
+      "score": 46,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "京东注资追觅，小红书将上线众筹，英特尔或拿下中国AI芯片大单",
+        "takeaway": "京东向追觅注资获俞浩致谢，小红书筹备众筹功能，英特尔或获中国云厂商超200万颗AI芯片采购承诺。",
+        "bullets": [
+          "京东宣布向追觅注资，追觅创始人俞浩公开感谢刘强东",
+          "小红书被曝即将上线众筹功能，首期招募科技硬件与独立游戏项目",
+          "英特尔或拿下中国AI芯片大单，字节、阿里、腾讯承诺采购超200万颗",
+          "Anthropic为Claude划定7条戒律，包括不得毁灭人类、不得非法"
+        ],
+        "detail": "京东宣布向追觅注资，追觅创始人俞浩感谢刘强东并表示不辜负信任。小红书被曝即将上线众筹功能，首期面向科技硬件和独立游戏项目。另有消息称英特尔或拿下中国AI芯片大单，字节、阿里、腾讯承诺采购超200万颗；Anthropic则为Claude划定了7条行为戒律。",
+        "generatedAt": "2026-12-24T01:43:49+08:00"
+      }
+    },
+    {
       "id": "817f3317d116ac41",
       "title": "Claude Opus 5.6 requires data retention by default",
       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
@@ -810,6 +884,78 @@
       }
     },
     {
+      "id": "fe85257f61fee9d4",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates an…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T20:30:00+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "privacy"
+      ],
+      "confidence": 0.67,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Meta 智能眼镜隐私功能被指“玻璃化”宣传",
+        "takeaway": "Meta 主动联系记者称智能眼镜早有隐私功能，但作者认为这是在淡化隐私争议。",
+        "bullets": [
+          "Meta 发言人主动邮件记者，强调智能眼镜多年内置独特隐私功能",
+          "作者称此举意在缓解隐私倡导者的担忧，但质疑其实际效果",
+          "事件涉及 Meta 智能眼镜的隐私宣传与公众信任问题"
+        ],
+        "detail": "Meta 发言人 Thomas Richards 上月主动联系 The Verge 记者，称公司多年来在智能眼镜上内置了一项独特的隐私功能，本应能缓解隐私倡导者的担忧。作者认为这种事后强调是在“玻璃化”隐私问题，而非真正回应争议。",
+        "generatedAt": "2026-12-24T01:43:50+08:00"
+      }
+    },
+    {
+      "id": "a555707c1900d6ca",
+      "title": "面向物理AI规模化落地打造基础设施百度百舸让具身模型更快跑起来",
+      "url": "https://qbitai.com/2026/12/519073.html",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:10:35+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "百度百舸推出物理AI基础设施，加速具身模型训练",
+        "takeaway": "百度百舸面向物理AI规模化落地，打通数据基座与统一训练，让具身模型跑得更快。",
+        "bullets": [
+          "百度百舸定位物理AI规模化落地的基础设施",
+          "覆盖从数据基座到统一训练的完整链路",
+          "目标是提升具身模型的训练与运行效率"
+        ],
+        "detail": "百度百舸推出面向物理AI的基础设施方案，强调从数据基座到统一训练的全链路支持，目的是让具身模型更快跑起来，为物理AI的规模化落地提供底层支撑。",
+        "generatedAt": "2026-12-24T01:43:50+08:00"
+      }
+    },
+    {
       "id": "eada2f8cf50a65e9",
       "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
       "url": "https://ifanr.com/1703895",
@@ -841,6 +987,84 @@
         ],
         "detail": "这是爱范儿「AI 器物志」栏目的一篇体验文章。作者花一周时间把 ChatGPT 用在 Apple Watch 上，认为手表这种贴身设备是承载 AI 的理想终端，也让原本的 Apple Watch 有了新的用法。",
         "generatedAt": "2026-12-23T10:40:43+08:00"
+      }
+    },
+    {
+      "id": "a85266780616a7a7",
+      "title": "盘点2026年国产大模型十大进展：月更迭代加速创新",
+      "url": "https://leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
+      "summary": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（DeepSeek）、月之暗面（Kimi）、智谱（GLM）、稀宇科技（MiniMax）等AI原生企业，纷纷推出新模型。从Kimi的万亿级模型架构创新、DeepSeek的长上下文效率优化，到通…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T17:26:00+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出",
+        "新模型",
+        "多模态",
+        "DeepSeek"
+      ],
+      "confidence": 0.64,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2026国产大模型盘点：月更迭代，从问答走向智能体",
+        "takeaway": "国产大模型2026年几乎月月更新，能力从知识问答扩展到复杂推理、多模态与智能体执行。",
+        "bullets": [
+          "阿里千问、百度文心、字节豆包、腾讯混元、小米MiMo等大厂持续推新",
+          "DeepSeek、Kimi、智谱GLM、MiniMax等AI原生企业同步迭代",
+          "Kimi在万亿级模型架构上创新，DeepSeek优化长上下文效率",
+          "模型能力与应用边界持续拓展，竞争节奏明显加快"
+        ],
+        "detail": "2026年国产大模型进入高频迭代期，大厂与AI原生公司几乎每月都有新模型发布。技术重点从知识问答转向复杂推理、多模态理解和智能体执行，Kimi的万亿级架构创新和DeepSeek的长上下文效率优化是代表性进展。",
+        "generatedAt": "2026-12-24T01:43:51+08:00"
+      }
+    },
+    {
+      "id": "a1fa4feb96a2c9f4",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 363 # Comments: 116",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T21:19:20+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "announces",
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 5.6 取消 JSON 输出保证，失败也计费",
+        "takeaway": "Anthropic 新模型不再承诺结构化输出可靠，失败仍收费，开发者需自行兜底。",
+        "bullets": [
+          "Claude 5.6 取消“保证 JSON 输出”承诺",
+          "输出失败仍照常计费，成本风险转给用户",
+          "开发者需自行校验和重试，工程负担加重",
+          "Hacker News 热议，363 赞、116 条评论"
+        ],
+        "detail": "Anthropic 宣布 Claude 5.6 不再保证 JSON 输出一定合法，而且即使输出失败也会计费。这意味着依赖结构化输出的应用要自己加校验和重试逻辑，调用成本也更难预估。该消息在 Hacker News 引发大量讨论。",
+        "generatedAt": "2026-12-24T01:43:52+08:00"
       }
     },
     {
@@ -1463,6 +1687,43 @@
       }
     },
     {
+      "id": "7c184602a29b17a0",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for ex…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T22:03:21+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "subscription",
+        "ads"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Friend 的 AI 陪伴吊坠月费 999 美元",
+        "takeaway": "主打 AI 陪伴的 Friend 把吊坠订阅定到每月 999 美元，刷新了 AI 可穿戴设备的价格上限。",
+        "bullets": [
+          "Friend 的 AI 陪伴吊坠订阅费为每月 999 美元",
+          "该公司曾在纽约地铁投放 1.1 万块广告牌营销",
+          "AI 可穿戴设备本就小众且不便宜，此举再抬高价门槛"
+        ],
+        "detail": "Friend 是一家做 AI 陪伴吊坠的初创公司，曾因在纽约地铁铺满 1.1 万块广告而闻名。如今它把订阅价格定到每月 999 美元，在 AI 可穿戴设备普遍不便宜的市场里创下新高。",
+        "generatedAt": "2026-12-24T01:43:52+08:00"
+      }
+    },
+    {
       "id": "e4e87d03088ce314",
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
@@ -1672,6 +1933,148 @@
       }
     },
     {
+      "id": "cc5cb1123ac31cf7",
+      "title": "No human in the loop",
+      "url": "https://theverge.com/features/1055139/no-human-in-the-loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced it…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T20:00:00+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "interview"
+      ],
+      "confidence": 0.5,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Alpha School 的“无人在环”教学：AI 全权接管课堂？",
+        "takeaway": "The Verge 评论 Alpha School 的 AI 教学模式，探讨“无人在环”是否真能替代教师。",
+        "bullets": [
+          "Alpha School 宣称用 AI 产品 Timeback 实现“无人在环”教学",
+          "创始人 Joe Liemandt 称其为四十年最佳产品",
+          "评论质疑这种模式对小学生是否可行"
+        ],
+        "detail": "文章以一名新入学的小学生视角切入，介绍 Alpha School 号称先进的 AI 教学系统 Timeback。创始人 Joe Liemandt 在 2025 年 8 月采访中称它是自己四十年里做过的最好产品。评论由此追问：当课堂里没有人类教师参与，这种“无人在环”的模式究竟意味着什么。",
+        "generatedAt": "2026-12-24T01:43:53+08:00"
+      }
+    },
+    {
+      "id": "47c8b3394061b9a3",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI",
+        "weight": 5,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T08:00:00+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "preview"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI 展示 AI 动画创作：可生成并精修完全可编辑的动画",
+        "takeaway": "OpenAI 放出动画创作能力的深度预览，重点是产出可编辑动画，而非一次性成片。",
+        "bullets": [
+          "面向艺术家，展示用 AI 创作并精修动画的流程",
+          "强调动画完全可编辑，可反复调整而非一次生成",
+          "目前只是深度预览，未公布具体模型与开放时间"
+        ],
+        "detail": "OpenAI 发布了一篇关于动画创作的深度预览，介绍艺术家如何借助 AI 生成动画，并在此基础上继续修改和打磨。官方强调这些动画是完全可编辑的，意味着创作者能保留对成品的控制权，而不是只能接受一次性生成的结果。",
+        "generatedAt": "2026-12-24T01:43:54+08:00"
+      }
+    },
+    {
+      "id": "ee6148cbe123ce98",
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operatin…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T18:39:56+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "99 美元手机 Violet Phone：用 AI 随手改系统",
+        "takeaway": "Immortal Protocols 推出 99 美元手机，主打用 AI 氛围编程自定义几乎全部软件，挑战成熟操作系统。",
+        "bullets": [
+          "售价 99 美元，来自 Immortal Protocols",
+          "用户可用 AI 氛围编程改造手机大部分软件",
+          "定位为现有主流操作系统的替代方案"
+        ],
+        "detail": "用 AI 编写自定义应用正逐渐流行，现在出现了一款能让你用氛围编程改造几乎全部软件的手机。Immortal Protocols 的 Violet Phone 售价 99 美元，旨在成为成熟操作系统的替代选择。",
+        "generatedAt": "2026-12-24T01:43:54+08:00"
+      }
+    },
+    {
+      "id": "82987d83eb442461",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T19:29:39+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "DeepSeek"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Hacker News 网友追问：DeepSeek harness 实际用起来怎么样？",
+        "takeaway": "DeepSeek harness 发布时热度很高，但后续讨论稀少，社区想听长期使用者的真实反馈。",
+        "bullets": [
+          "发帖者称该工具发布时被大量宣传，之后却鲜有人提及",
+          "发帖者想找长期使用者分享实际体验和评价",
+          "讨论聚焦 DeepSeek harness 的实用性与口碑"
+        ],
+        "detail": "一位 Hacker News 用户发帖询问 DeepSeek harness 的使用体验。他说这款工具刚发布时热度很高，但此后几乎没再看到相关讨论或评价，因此想知道有没有人长期在用、效果如何。",
+        "generatedAt": "2026-12-24T01:43:56+08:00"
+      }
+    },
+    {
       "id": "b25022c8760d8958",
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing",
@@ -1775,6 +2178,40 @@
         ],
         "detail": "继 v2.0 之后，BeikeShop 宣布 v3.0 对所有用户免费开放下载，个人开发者和企业用户都能获取源码，自行安装部署和二次开发。本次更新重点是 AI Agent 集成、AI 能力二次开发、商城 API 开放，以及系统性能与安全优化。",
         "generatedAt": "2026-12-23T18:59:53+08:00"
+      }
+    },
+    {
+      "id": "4e92d3a3ab0320df",
+      "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+      "url": "https://ifanr.com/1704107",
+      "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T19:01:20+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "让 ChatGPT 写年终信，赛博算命成年末新玩法",
+        "takeaway": "爱范儿报道，用 ChatGPT 生成年终信正成为年末流行玩法，AI 被当作“赛博算命”工具。",
+        "bullets": [
+          "爱范儿介绍让 ChatGPT 写年终信这一年末玩法",
+          "用户把 AI 当作“赛博算命”来回顾一年",
+          "文章称这可能是今年最流行的赛博算命方式"
+        ],
+        "detail": "爱范儿在年末关注到一个新玩法：让 ChatGPT 给自己写一封年终信。文章把这种用 AI 回顾一年的做法称为“赛博算命”，并认为它可能成为今年最流行的年末仪式。",
+        "generatedAt": "2026-12-24T01:43:56+08:00"
       }
     },
     {
@@ -2338,6 +2775,43 @@
       "pushed": false
     },
     {
+      "id": "89daaa4199d1c206",
+      "title": "循环神经网络又要回来了",
+      "url": "https://solidot.org/story?sid=86241",
+      "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T23:16:11+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "论文",
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "循环神经网络回归：Transformer 之后，RNN 重新受关注",
+        "takeaway": "Transformer 曾取代循环机制，如今 RNN 因逐 token 更新状态的特点重新受到研究关注。",
+        "bullets": [
+          "2017 年 Transformer 论文主张完全摒弃循环机制",
+          "RNN 逐个处理数据并持续更新内部状态",
+          "循环机制回归，可能影响语言模型架构选择"
+        ],
+        "detail": "2017 年的 Transformer 论文改变了 AI 行业，ChatGPT 的 T 就来自它，并主张不再需要循环机制。但最近循环又要回来了：RNN 逐个处理数据，每处理一个就更新内部状态，并用该状态指导后续输出，生成答案时也持续更新。",
+        "generatedAt": "2026-12-24T01:43:58+08:00"
+      }
+    },
+    {
       "id": "083f0bc75fafee6f",
       "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
       "url": "https://leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
@@ -2384,6 +2858,31 @@
         "benchmark"
       ],
       "confidence": 0.5,
+      "score": 33,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "139f71ee83f05208",
+      "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
+      "url": "https://leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html",
+      "summary": "这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。为什么要用万亿 Token 来衡量企业 AI 的落地程度？ 在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，很难判断增长究竟来自少数几家互联网大厂，还是来自更多行业、更多企业。而万亿 Token 俱乐部成员数量的增长，则能反映出有多少企业真正开始大规模使用 AI。 “企业都是非常精明的，他…",
+      "source": {
+        "id": "leiphone",
+        "name": "雷锋网",
+        "weight": 3,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T17:56:00+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 1,
       "score": 33,
       "related": [],
       "pushed": false
@@ -2561,6 +3060,31 @@
       "pushed": false
     },
     {
+      "id": "caf11fb46704aa2d",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 207 # Comments: 48",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T21:43:24+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "github"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "eabb91c168470acf",
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
@@ -2632,6 +3156,31 @@
       ],
       "confidence": 1,
       "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "accfebce9b9418be",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become t…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T16:57:45+08:00",
+      "fetchedAt": "2026-12-24T01:43:40+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "safety"
+      ],
+      "confidence": 1,
+      "score": 27,
       "related": [],
       "pushed": false
     }
