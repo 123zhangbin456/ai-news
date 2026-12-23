@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-22T10:56:38+08:00",
+  "updatedAt": "2026-12-23T08:55:37+08:00",
   "items": [
     {
       "id": "6c6bf9729b708b2e",
@@ -2725,6 +2725,31 @@
       "confidence": 1,
       "score": 25,
       "paperRank": 15,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7ffa6156e45100d8",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-21T12:55:00+08:00",
+      "fetchedAt": "2026-12-23T08:55:21+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "research"
+      ],
+      "confidence": 1,
+      "score": 22,
       "related": [],
       "pushed": false
     },
