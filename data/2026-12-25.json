@@ -1,7 +1,80 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-24T18:59:19+08:00",
+  "updatedAt": "2026-12-25T01:31:20+08:00",
   "items": [
+    {
+      "id": "9be72b63e99bcf6d",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "url": "https://solidot.org/story?sid=86251",
+      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T24:22:35+08:00",
+      "fetchedAt": "2026-12-25T01:31:08+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "新模型",
+        "Claude"
+      ],
+      "confidence": 0.85,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 新模型 Claude Opus 5.6 因安全护栏过严，拒绝回答数学问题",
+        "takeaway": "Anthropic 发布新模型后，用户发现其安全限制过严，连数学和生物学问题都大量拒答，数学家称模型对工作毫无用处。",
+        "bullets": [
+          "Anthropic 本周一发布 Claude Opus 5.6 和 Sonnet 5.6",
+          "用户发现新模型拒绝回答大量数学和生物学问题",
+          "数学家认为安全措施必要，但 Anthropic 远超合理范围",
+          "多伦多大学教授提问后被降级到较弱的 Opus 5.5"
+        ],
+        "detail": "Anthropic 周一推出 Claude Opus 5.6 和 Sonnet 5.6，但用户很快发现其安全护栏极为严格，大量数学和生物学问题被拒答。数学家承认安全措施有必要，但认为限制已超出合理范围，使新模型对科研工作毫无用处。多伦多大学教授 Daniel Litt 称，他提了一个算术几何问题后就被降级到较弱的 Op",
+        "generatedAt": "2026-12-25T01:31:14+08:00"
+      }
+    },
+    {
+      "id": "e1e483354d52a5de",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T24:01:28+08:00",
+      "fetchedAt": "2026-12-25T01:31:08+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "科技圈为何让人越来越抓狂：AI 正渗入线下生活",
+        "takeaway": "TechCrunch 年度观察：科技行业的怪象逐年失去趣味，AI 普及到线下是主因。",
+        "bullets": [
+          "科技行业的怪诞现象一年比一年难以让人一笑置之",
+          "AI 正从线上走向线下，影响日常现实场景",
+          "文章来自 TechCrunch AI，属年度回顾类评论"
+        ],
+        "detail": "TechCrunch 的年度回顾指出，科技行业那些古怪现象正逐年变得不那么好笑。随着 AI 越来越普遍地进入线下生活，这种感受尤其明显。",
+        "generatedAt": "2026-12-25T01:31:17+08:00"
+      }
+    },
     {
       "id": "e183ef3d4a5c50ba",
       "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
@@ -145,6 +218,75 @@
       "score": 35,
       "related": [],
       "pushed": false
+    },
+    {
+      "id": "6130764af44928e6",
+      "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
+      "url": "https://infoq.cn/article/pivjDEOI7Md80TJMqav0",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T03:10:59+08:00",
+      "fetchedAt": "2026-12-25T01:31:08+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "摩尔线程S5000两万卡点亮，下一步冲刺十万卡",
+        "takeaway": "摩尔线程在MDC前瞻中透露，S5000已实现两万卡规模点亮，目标指向十万卡集群。",
+        "bullets": [
+          "S5000完成两万卡规模点亮，验证了大规模集群能力",
+          "摩尔线程下一步目标是冲刺十万卡规模",
+          "消息来自MDC前瞻，具体细节尚未公开"
+        ],
+        "detail": "据InfoQ中国报道，在MDC前瞻内容中，摩尔线程的S5000已完成两万卡点亮，并计划向十万卡规模推进。原文未披露更多技术细节与时间表。",
+        "generatedAt": "2026-12-25T01:31:19+08:00"
+      }
+    },
+    {
+      "id": "03ff16fcce8fb475",
+      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+      "url": "https://infoq.cn/article/m606MAcsbeTJXsoVJU9V",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T03:00:00+08:00",
+      "fetchedAt": "2026-12-25T01:31:08+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "InfoQ：2027年AI或拓展企业任务边界，重塑组织形态",
+        "takeaway": "InfoQ 提出“三线并进”判断：到2027年，AI将扩大企业可承接的任务范围，并推动组织形态变化。",
+        "bullets": [
+          "InfoQ 中国提出“三线并进”的观察框架",
+          "判断2027年AI将拓展企业任务边界",
+          "组织形态可能随之被重塑",
+          "原文摘要未展开三条线的具体内容"
+        ],
+        "detail": "InfoQ 中国刊文提出“三线并进”的说法，认为到2027年，AI 会让企业能承接的任务范围进一步扩大，并可能重塑组织形态。原文摘要仅给出这一判断，未说明三条线分别指什么，也未给出具体案例或数据。",
+        "generatedAt": "2026-12-25T01:31:20+08:00"
+      }
     }
   ],
   "topic": "ai"
