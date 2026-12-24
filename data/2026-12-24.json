@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T10:01:54+08:00",
+  "updatedAt": "2026-12-24T10:50:27+08:00",
   "items": [
     {
       "id": "7961b417b7e529af",
@@ -397,6 +397,40 @@
       }
     },
     {
+      "id": "3037e32b77479f68",
+      "title": "OpenAI越强，宇树的路可能越对",
+      "url": "https://tmtpost.com/8251235.html",
+      "summary": "大脑已经狂奔，身体还没跟上。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T10:14:05+08:00",
+      "fetchedAt": "2026-12-24T10:50:04+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "OpenAI越强，宇树的路可能越对：AI大脑狂奔，身体还没跟上",
+        "takeaway": "AI模型能力快速提升，但机器人硬件与身体执行仍滞后，宇树押注机器人本体或更契合当下产业节奏。",
+        "bullets": [
+          "OpenAI代表“大脑”能力持续突破，但机器人“身体”进展相对缓慢。",
+          "宇树专注机器人本体与运动能力，路线与当前硬件短板形成互补。",
+          "观点认为，大脑越强，越凸显身体执行环节的价值与瓶颈。"
+        ],
+        "detail": "文章指出，AI的“大脑”已经快速进化，但机器人的“身体”还没跟上。在这一背景下，宇树坚持做机器人本体和运动能力的路线，可能反而更符合当前产业现实。",
+        "generatedAt": "2026-12-24T10:50:26+08:00"
+      }
+    },
+    {
       "id": "cf4c021426dee28e",
       "title": "我们开始像 AI 聊天机器人那样说话？",
       "url": "https://solidot.org/story?sid=86242",
@@ -689,6 +723,76 @@
       }
     },
     {
+      "id": "399673b91b3c15bb",
+      "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+      "url": "https://infoq.cn/article/DfofolV2FLrIJRLGOqW8",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T18:00:00+08:00",
+      "fetchedAt": "2026-12-24T10:50:04+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "落地"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "某互联网企业用一场培训撬动组织变革，AI人才培养见实效",
+        "takeaway": "企业AI落地不只靠买工具，培训也能成为组织变革的起点，值得关注其路径。",
+        "bullets": [
+          "InfoQ中国报道某互联网企业的AI落地行动",
+          "以一场培训为切入点推动组织变革",
+          "聚焦AI人才培养的实际效果，由企业现身说法"
+        ],
+        "detail": "InfoQ中国刊文介绍某互联网企业的AI落地实践：企业从一场培训入手，撬动组织层面的变革，并强调AI人才培养要看实际成效。原文摘要信息有限，具体做法与数据需查看原文。",
+        "generatedAt": "2026-12-24T10:50:26+08:00"
+      }
+    },
+    {
+      "id": "a71ba7f30b3a9611",
+      "title": "DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围",
+      "url": "https://infoq.cn/article/34C1LOR6xj1MOfB5b7Zo",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T18:00:00+08:00",
+      "fetchedAt": "2026-12-24T10:50:04+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Cloudflare 将 DNS 构建内存峰值从 79 GiB 降至 12 GiB",
+        "takeaway": "Cloudflare 定位到 DNS 构建内存瓶颈来自每次重建的范围，优化后峰值内存大幅下降。",
+        "bullets": [
+          "DNS 构建内存峰值从 79 GiB 降到 12 GiB",
+          "瓶颈被定位在每次重建的范围",
+          "对大规模 DNS 构建的内存开销有参考价值"
+        ],
+        "detail": "Cloudflare 在优化 DNS 构建流程时发现，内存峰值高的根源在于每次重建所涉及的范围。调整后，构建过程的内存峰值从 79 GiB 降至 12 GiB，降幅明显。",
+        "generatedAt": "2026-12-24T10:50:27+08:00"
+      }
+    },
+    {
       "id": "3e727274df56eb0e",
       "title": "不是AI学会了撒谎，是裁判席上坐错了人",
       "url": "https://tmtpost.com/8251179.html",
@@ -804,6 +908,80 @@
         "应用"
       ],
       "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8da9038ec472d3a5",
+      "title": "AI进入“会员制”，模型公司开始挑选新一代赢家",
+      "url": "https://tmtpost.com/8251461.html",
+      "summary": "模型开放给企业的一段领先窗口期，就像一张视频网站的会员卡。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T10:43:29+08:00",
+      "fetchedAt": "2026-12-24T10:50:04+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "会员"
+      ],
+      "confidence": 0.5,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "957935a189bac589",
+      "title": "从概念到落地：八家公司亮相硅谷NEX-T 2026，展示AI创新成果",
+      "url": "https://tmtpost.com/8249880.html",
+      "summary": "从大胆的创新构想，到实际运行的产品原型，八家公司共同展示了AI如何逐步走出屏幕、融入现实世界的广阔前景。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T10:36:45+08:00",
+      "fetchedAt": "2026-12-24T10:50:04+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品",
+        "落地"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "7a950450e1fee01b",
+      "title": "普通人靠AI逆袭的窗口期，可能已经结束",
+      "url": "https://tmtpost.com/8251216.html",
+      "summary": "最先进的AI模型，可能已经开始像工业时代那些资本密集型的生产工具一样，离普通人渐行渐远。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-24T10:12:46+08:00",
+      "fetchedAt": "2026-12-24T10:50:04+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
       "score": 30,
       "related": [],
       "pushed": false
