@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T18:56:36+08:00",
+  "updatedAt": "2026-12-26T01:26:24+08:00",
   "items": [
     {
       "id": "fe278896185af038",
@@ -370,6 +370,44 @@
       }
     },
     {
+      "id": "ed83923066fc78e7",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Co…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T19:31:54+08:00",
+      "fetchedAt": "2026-12-26T01:26:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "release",
+        "Claude"
+      ],
+      "confidence": 0.5,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Simon Willison 分享 Datasette 插件开发与发布全流程",
+        "takeaway": "作者公开自己从模板到自动发布的完整插件工作流，并借助 Claude 辅助，值得开发者参考。",
+        "bullets": [
+          "使用 datasette-plugin cookiecutter 模板快速搭建插件项目",
+          "通过 GitHub Actions 实现自动化构建与发布",
+          "流程中借助 Claude 提供部分辅助",
+          "内容来自 Datasette Advent 系列第 25 天"
+        ],
+        "detail": "Simon Willison 在 Datasette Advent 系列第 25 天文章中，完整介绍了自己开发并发布新 Datasette 插件的流程：先用 datasette-plugin cookiecutter 模板生成项目，再配合 GitHub Actions 完成自动化，过程中还得到 Claude 的一些帮助",
+        "generatedAt": "2026-12-26T01:26:22+08:00"
+      }
+    },
+    {
       "id": "7646bede43388832",
       "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
       "url": "https://qbitai.com/2026/12/519374.html",
@@ -437,6 +475,43 @@
         ],
         "detail": "Claude Code 之父分享了自己的最新 AI 编程工作流：他已经一年多没有亲手写代码，团队甚至取消了长期路线图。这说明 AI 编程正在改变的不只是写代码的方式，还有团队做规划的习惯。",
         "generatedAt": "2026-12-25T18:56:27+08:00"
+      }
+    },
+    {
+      "id": "e0030dd62824cdaa",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:45:33+08:00",
+      "fetchedAt": "2026-12-26T01:26:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 生成鹈鹕铜管乐队圣诞颂歌动画",
+        "takeaway": "Simon Willison 用 Claude 做了一支鹈鹕乐队圣诞动画，展示模型生成动画场景的能力。",
+        "bullets": [
+          "作者用 Claude Opus 5.6 生成鹈鹕铜管乐队演奏圣诞颂歌的动画",
+          "观众是一群舔棒棒糖的港海豹，画面带节日趣味",
+          "彩蛋：礼物盒后藏着一位鹈鹕女高音",
+          "属于模型生成动画场景的趣味演示，非正式产品发布"
+        ],
+        "detail": "为庆祝圣诞节，Simon Willison 让 Claude（Opus 5.6）制作了一段动画：鹈鹕铜管乐队为舔棒棒糖的港海豹观众演奏经典圣诞颂歌。他还提示，画面后方的礼物盒里藏着一位鹈鹕女高音。",
+        "generatedAt": "2026-12-26T01:26:22+08:00"
       }
     },
     {
@@ -513,6 +588,42 @@
       }
     },
     {
+      "id": "246f7edc61e762da",
+      "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+      "url": "https://tmtpost.com/8252005.html",
+      "summary": "数学家省略了几个字，Claude补了25238行代码",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T19:07:05+08:00",
+      "fetchedAt": "2026-12-26T01:26:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 要建“黄金图书馆”，用 Claude 补全人类千年知识",
+        "takeaway": "Anthropic 计划把人类几千年知识建成“黄金图书馆”，并用 Claude 补全缺失内容，值得关注 AI 参与知识整理的新尝试。",
+        "bullets": [
+          "Anthropic 提出“黄金图书馆”构想，目标收录人类数千年知识",
+          "数学家省略了几个字，Claude 补出 25238 行代码",
+          "AI 从辅助编程延伸到补全与整理知识，影响知识库建设方式"
+        ],
+        "detail": "Anthropic 计划打造一座“黄金图书馆”，把人类几千年的知识装进去。一个例子是：数学家只省略了几个字，Claude 就补出了 25238 行代码，显示 AI 在补全和整理知识上的潜力。",
+        "generatedAt": "2026-12-26T01:26:22+08:00"
+      }
+    },
+    {
       "id": "99c1b1f83b25b439",
       "title": "🔥ApiGo 接口发布平台 v5.6.3 发布",
       "url": "https://oschina.net/news/504547",
@@ -547,6 +658,42 @@
         ],
         "detail": "ApiGo 是企业数据安全访问层，主打 sql2Api 等能力。v5.6.3 版本采用多数据库插件化架构，可接入 MySQL、Oracle、PostgreSQL、达梦、TiDB、DuckDB、StarRocks 等 SQL 或 NoSQL 数据源。它还能通过 MCP 接入 WorkBuddy、千问办公、ChatGPT ",
         "generatedAt": "2026-12-25T18:56:28+08:00"
+      }
+    },
+    {
+      "id": "55db88c86261f187",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T20:00:00+08:00",
+      "fetchedAt": "2026-12-26T01:26:16+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "founder"
+      ],
+      "confidence": 0.25,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "黄仁勋回归英伟达掌舵：创始人神话的暗面",
+        "takeaway": "The Verge 评论认为，让黄仁勋重新执掌英伟达是个坏主意，折射出创始人神话的风险。",
+        "bullets": [
+          "评论直言让黄仁勋重新掌权英伟达是“明显糟糕的主意”",
+          "作者惊讶董事会竟真的这么做，而黄仁勋本人也愿意",
+          "文章借此讨论创始人神话的暗面与治理隐患"
+        ],
+        "detail": "The Verge 的评论文章认为，让黄仁勋重新执掌英伟达是个明显糟糕的主意，作者原本以为没人会主张这么做，没想到董事会真的同意了。文章指出黄仁勋本人也愿意回归，并借此反思“创始人神话”背后的风险。",
+        "generatedAt": "2026-12-26T01:26:23+08:00"
       }
     },
     {
@@ -1846,6 +1993,31 @@
       "category": "产品应用",
       "keywords": [
         "产品"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0faccead4c969110",
+      "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "url": "https://tmtpost.com/8252822.html",
+      "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T19:07:08+08:00",
+      "fetchedAt": "2026-12-26T01:26:16+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
       ],
       "confidence": 1,
       "score": 29,
