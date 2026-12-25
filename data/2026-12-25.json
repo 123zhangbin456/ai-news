@@ -1,7 +1,230 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T11:29:09+08:00",
+  "updatedAt": "2026-12-25T18:56:36+08:00",
   "items": [
+    {
+      "id": "fe278896185af038",
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "url": "https://infoq.cn/article/SvWcFIumwMF1QyuHVjx3",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-26T24:13:46+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 60,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Kimi 省下 72% 硬件预算，一人两天写出 JS 引擎，OpenAI 为何未全面放开 GPT-Ada",
+        "takeaway": "InfoQ 中国汇总三则 AI 动态：Kimi 硬件成本大幅下降、个人两天开发 JS 引擎，以及 OpenAI 对 GPT-Ada 的开放策略仍有限。",
+        "bullets": [
+          "Kimi 相关方案帮其省下 72% 硬件预算，成本优化效果显著",
+          "有人用两天时间独立写出一个 JS 引擎，体现 AI 辅助开发效率",
+          "OpenAI 尚未全面放开 GPT-Ada，具体原因与影响待观察"
+        ],
+        "detail": "InfoQ 中国这篇报道提到三件事：Kimi 通过某种方案节省了 72% 的硬件预算；一位开发者仅用两天就写出一个 JS 引擎；OpenAI 目前没有全面开放 GPT-Ada。原文摘要信息有限，具体技术细节和开放原因未展开。",
+        "generatedAt": "2026-12-25T18:56:24+08:00"
+      },
+      "pushedAt": "2026-12-25T18:56:36+08:00"
+    },
+    {
+      "id": "9737b48625a1504d",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://qbitai.com/2026/12/519396.html",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T11:44:33+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "GPT"
+      ],
+      "confidence": 0.14,
+      "score": 58,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "范式智能开源4B端侧机器人规划模型Phai-E1",
+        "takeaway": "范式智能发布并开源4B端侧规划模型Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划。",
+        "bullets": [
+          "范式智能发布并开源端侧机器人规划模型Phai-E1",
+          "PhanthyMotus接入该4B端侧Planner",
+          "官方称无网环境可逼近GPT-6.3 Astra级机器人规划"
+        ],
+        "detail": "范式智能团队发布并开源端侧机器人规划模型Phai-E1，参数规模4B。PhanthyMotus已接入该模型作为端侧Planner，官方称在无网环境下其机器人规划能力可逼近GPT-6.3 Astra级别。",
+        "generatedAt": "2026-12-25T18:56:24+08:00"
+      }
+    },
+    {
+      "id": "077ab389beed187b",
+      "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
+      "url": "https://oschina.net/news/504550",
+      "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 40+ 种协议与 50 余种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.3 最重要的更新：WinRM 终端与 WebDAV 本地服务——Windows 主机管理与本地目录共享各...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T15:08:40+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0.17,
+      "score": 55,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "uniTerm v2.3 发布：协议超 40 种，新增 WinRM 与宏命令",
+        "takeaway": "轻量开源终端 uniTerm 升级，补齐 Windows 远程管理与宏命令，AI 支持多会话。",
+        "bullets": [
+          "新增 WinRM 终端，可直接管理 Windows 主机",
+          "新增 WebDAV 本地服务，便于本地目录共享",
+          "新增宏命令，AI Agent 支持多会话执行",
+          "安装包仅 20MB，覆盖 40+ 协议与 50+ 数据库"
+        ],
+        "detail": "uniTerm 是一款轻量级一站式开源终端软件，把终端、文件传输、远程桌面、数据库客户端和容器等五类能力整合在一起，支持 40 多种协议和 50 多种数据库，安装包只有 20MB。v2.3 新增 WinRM 终端和 WebDAV 本地服务，并加入宏命令，内置 AI Agent 可规划并执行多轮 Shell 命令，且支持",
+        "generatedAt": "2026-12-25T18:56:24+08:00"
+      }
+    },
+    {
+      "id": "60a02d242d7ff591",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://qbitai.com/2026/12/519436.html",
+      "summary": "模型、MCP、Agent三大网关合一",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T14:04:38+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0,
+      "score": 53,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "腾讯云AI网关新版发布：模型、MCP、Agent三网关合一",
+        "takeaway": "腾讯云把模型、MCP、Agent三类网关整合为一，云原生服务治理能力延伸到Agent时代。",
+        "bullets": [
+          "腾讯云AI网关发布新版本，主打三网关合一",
+          "模型、MCP、Agent三类网关统一到同一入口",
+          "云原生服务治理能力向Agent场景延伸"
+        ],
+        "detail": "腾讯云AI网关推出新版本，将模型网关、MCP网关和Agent网关合并为一套体系。这意味着云原生服务治理能力开始覆盖Agent时代，企业接入模型与Agent时可统一管理。",
+        "generatedAt": "2026-12-25T18:56:25+08:00"
+      }
+    },
+    {
+      "id": "08471c5b1dd9b819",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://qbitai.com/2026/12/519501.html",
+      "summary": "",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T15:33:54+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 51,
+      "related": [
+        {
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "url": "https://infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+          "source": "InfoQ 中国"
+        }
+      ],
+      "pushed": false,
+      "interpret": {
+        "headline": "腾讯云联手 MiniMax 优化 20 余项沙箱，为大模型强化学习提速",
+        "takeaway": "腾讯云与 MiniMax 针对强化学习沙箱做了 20 多项优化，意在缩短大模型训练中的环境交互耗时。",
+        "bullets": [
+          "腾讯云与 MiniMax 联合完成 20 余项沙箱优化",
+          "目标是为大模型强化学习训练提速",
+          "沙箱是强化学习环境交互的关键环节"
+        ],
+        "detail": "腾讯云和 MiniMax 合作，对用于大模型强化学习的沙箱环境做了 20 多项优化，目的是提升强化学习训练速度。沙箱负责让模型在安全隔离环境中反复试错，其效率直接影响训练耗时。",
+        "generatedAt": "2026-12-25T18:56:25+08:00"
+      }
+    },
+    {
+      "id": "f13f34e936ea744f",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "url": "https://qbitai.com/2026/12/519455.html",
+      "summary": "“需要制造制造机器的机器”",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T14:46:15+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "收购"
+      ],
+      "confidence": 1,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "马斯克收购德国公司，瞄准“制造机器的机器”",
+        "takeaway": "马斯克旗下公司收购一家德国企业，意在补齐制造设备能力，值得关注其产业链布局。",
+        "bullets": [
+          "马斯克刚完成对一家德国公司的收购",
+          "收购动机指向“制造制造机器的机器”",
+          "交易细节与标的名称尚未披露"
+        ],
+        "detail": "马斯克旗下公司近日收购了一家德国企业，他给出的理由是“需要制造制造机器的机器”，即生产设备本身。目前交易金额、标的公司名称等细节均未公开。",
+        "generatedAt": "2026-12-25T18:56:25+08:00"
+      }
+    },
     {
       "id": "9be72b63e99bcf6d",
       "title": "Anthropic 新模型拒绝回答数学问题",
@@ -110,6 +333,113 @@
       }
     },
     {
+      "id": "01659e06b406b2aa",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://qbitai.com/2026/12/519486.html",
+      "summary": "Adam之父也差点丢饭碗",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T15:27:55+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放"
+      ],
+      "confidence": 0,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究",
+        "takeaway": "Anthropic被曝限制员工参与开放AI研究，卡帕西与Hermes主创公开交锋，开放与封闭路线之争再起。",
+        "bullets": [
+          "Hermes主创公开怒怼卡帕西，双方就开放AI研究立场交锋",
+          "Anthropic被曝限制员工参与开放AI研究，引发行业关注",
+          "Adam之父也差点丢饭碗，事件波及范围扩大",
+          "开放与封闭AI路线之争再度成为焦点"
+        ],
+        "detail": "据量子位报道，Hermes主创公开怒怼卡帕西，同时Anthropic被曝限制员工参与开放AI研究，连Adam之父也差点丢饭碗。事件折射出AI行业在开放研究与商业保密之间的路线分歧。",
+        "generatedAt": "2026-12-25T18:56:26+08:00"
+      }
+    },
+    {
+      "id": "7646bede43388832",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "url": "https://qbitai.com/2026/12/519374.html",
+      "summary": "方言也没问题",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T11:37:53+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "豆包输入法升级：语音写代码免跳转，支持中英混打与气声识别",
+        "takeaway": "豆包输入法强化语音输入，主打免跳转、中英混打和低音量识别，面向写代码等场景。",
+        "bullets": [
+          "语音输入可免跳转，减少在应用间切换",
+          "支持中英混打，适合写代码等中英混杂场景",
+          "工位“气声”也能识别，并称方言也没问题"
+        ],
+        "detail": "豆包输入法推出升级版，重点提升语音输入体验：不用跳转即可完成输入，支持中英文混合输入，连在工位上小声说的“气声”也能识别，官方还表示方言同样可用。",
+        "generatedAt": "2026-12-25T18:56:26+08:00"
+      }
+    },
+    {
+      "id": "b40d2de958b62717",
+      "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+      "url": "https://infoq.cn/article/53f1kVyZty9TVfMJLMFO",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:21:09+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude Code 之父：一年多不手写代码，团队取消长期路线图",
+        "takeaway": "AI 编程已从辅助走向主导，连长期规划方式都在被重写，值得开发者关注工作流变化。",
+        "bullets": [
+          "Claude Code 之父自述已超一年未手写代码",
+          "其团队取消了长期路线图，转向更短周期规划",
+          "公开了最新的 AI 编程工作流实践"
+        ],
+        "detail": "Claude Code 之父分享了自己的最新 AI 编程工作流：他已经一年多没有亲手写代码，团队甚至取消了长期路线图。这说明 AI 编程正在改变的不只是写代码的方式，还有团队做规划的习惯。",
+        "generatedAt": "2026-12-25T18:56:27+08:00"
+      }
+    },
+    {
       "id": "6d367b67e29680b0",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -180,6 +510,81 @@
         ],
         "detail": "爱范儿早报汇总多条科技动态：京东方被曝获批量产iPad Air所用OLED面板；SpaceX据称计划2027年采购约2500亿美元英伟达芯片；OpenAI展示Agent用中文求婚并办婚礼；高盛预计明年消费电子继续涨价。另有《白色相簿2 Visual Enhanced》上线Steam并首次支持简繁中文，追觅确认参加CES",
         "generatedAt": "2026-12-25T08:59:39+08:00"
+      }
+    },
+    {
+      "id": "99c1b1f83b25b439",
+      "title": "🔥ApiGo 接口发布平台 v5.6.3 发布",
+      "url": "https://oschina.net/news/504547",
+      "summary": "ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。支持数据脱敏、数据转换、数据加密、协...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T11:49:28+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0.5,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "ApiGo 接口发布平台 v5.6.3 发布，支持 MCP 接入 AI 智能体",
+        "takeaway": "企业数据安全访问层 ApiGo 更新，可通过 MCP 让 AI 智能体对话式开发 API 并生成文档。",
+        "bullets": [
+          "采用多数据库插件化架构，支持 MySQL、Oracle、PostgreSQL、达梦、TiDB 等数据源",
+          "可通过 MCP 接入 WorkBuddy、千问办公、ChatGPT 等 AI 智能体",
+          "支持对话开发 API 接口和生成 API 文档",
+          "提供数据脱敏、数据转换、数据加密等安全能力"
+        ],
+        "detail": "ApiGo 是企业数据安全访问层，主打 sql2Api 等能力。v5.6.3 版本采用多数据库插件化架构，可接入 MySQL、Oracle、PostgreSQL、达梦、TiDB、DuckDB、StarRocks 等 SQL 或 NoSQL 数据源。它还能通过 MCP 接入 WorkBuddy、千问办公、ChatGPT ",
+        "generatedAt": "2026-12-25T18:56:28+08:00"
+      }
+    },
+    {
+      "id": "488bf0f18981c096",
+      "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "url": "https://infoq.cn/article/wJWQwf2hpa4oftfEF7Pd",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T20:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "应用",
+        "接入",
+        "copilot"
+      ],
+      "confidence": 1,
+      "score": 41,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Azure Repos 接入 Copilot 桌面应用，B2B 来宾却找不到项目",
+        "takeaway": "Copilot 桌面应用新增 Azure Repos 支持，但 B2B 来宾用户反馈看不到项目，接入体验仍有缺口。",
+        "bullets": [
+          "Copilot 桌面应用现已支持 Azure Repos，可接入微软代码仓库。",
+          "B2B 来宾用户反馈在应用里找不到自己的项目。",
+          "新功能上线即暴露权限与可见性问题，影响企业协作。"
+        ],
+        "detail": "Copilot 桌面应用终于支持 Azure Repos，用户可在应用内访问微软的代码仓库。但有 B2B 来宾用户反映，接入后连项目都找不到，说明权限和可见性处理仍有问题。",
+        "generatedAt": "2026-12-25T18:56:28+08:00"
       }
     },
     {
@@ -316,6 +721,40 @@
         ],
         "detail": "钛媒体做了一场AI生产力实测，用5个真实难题盲测国产Agent与Anthropic的工作能力。测试中，国产Agent直接跑通了CUDA编译器，结果出乎意料。文章还讨论了这场实测背后的思考。",
         "generatedAt": "2026-12-25T10:41:09+08:00"
+      }
+    },
+    {
+      "id": "e2ec4ff3fb871592",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://qbitai.com/2026/12/519467.html",
+      "summary": "脏数据清洗、网页开发一句话搞定",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T15:24:56+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "中国联通推出企业安全数字员工，一句话搞定脏数据清洗与网页开发",
+        "takeaway": "中国联通发布面向企业安全的数字员工，主打用自然语言完成脏数据清洗和网页开发，值得关注的是运营商切入AI数字员工赛道。",
+        "bullets": [
+          "中国联通推出企业安全数字员工，主打数据清洗与网页开发",
+          "用户用一句话即可完成脏数据清洗、网页开发等任务",
+          "运营商入局数字员工，企业安全场景成新竞争点"
+        ],
+        "detail": "中国联通推出了一款面向企业安全的数字员工，号称最懂中国企业安全。它支持用一句话完成脏数据清洗和网页开发，把原本需要人工处理的繁琐工作交给AI。",
+        "generatedAt": "2026-12-25T18:56:28+08:00"
       }
     },
     {
@@ -849,6 +1288,356 @@
       }
     },
     {
+      "id": "751596ffb895bc75",
+      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+      "url": "https://infoq.cn/article/B9FTVPXcJbuBuEb82d2Z",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:30:33+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "网易传媒用 OceanBase 打通集中式与向量检索",
+        "takeaway": "网易传媒分享 OceanBase 一体化实践，集中式与向量检索不再分家，值得关注数据库选型思路。",
+        "bullets": [
+          "网易传媒在 OceanBase 上实践集中式与向量检索一体化",
+          "方案面向数据库架构，兼顾事务与向量检索能力",
+          "对考虑统一数据底座的企业有参考价值"
+        ],
+        "detail": "网易传媒分享了基于 OceanBase 的实践，把集中式数据库与向量检索能力整合到同一套体系中。文章主题是“不止分布式”，说明其关注点不只在分布式扩展，也在集中式场景与向量检索的协同。",
+        "generatedAt": "2026-12-25T18:56:31+08:00"
+      }
+    },
+    {
+      "id": "1d353aaf57a9e3a1",
+      "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+      "url": "https://infoq.cn/video/9G1vEwxKNxxCZDXKQyop",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:27:51+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "亚马逊云科技员工如何用 AI 改写日常工作",
+        "takeaway": "InfoQ 走进亚马逊云科技，观察员工把 AI 融入真实工作流程的实践，值得关注其落地方式。",
+        "bullets": [
+          "InfoQ 中国探访亚马逊云科技的真实工作现场",
+          "聚焦员工用 AI 改写日常工作流程的具体做法",
+          "呈现 AI 在企业内部落地的真实场景与经验"
+        ],
+        "detail": "InfoQ 中国发布文章，带读者走进亚马逊云科技的工作现场，观察员工如何用 AI 改写日常工作。文章以真实工作场景为切入点，展示 AI 在企业内部的实际应用方式。",
+        "generatedAt": "2026-12-25T18:56:31+08:00"
+      }
+    },
+    {
+      "id": "bcbdf6dc8854a9b0",
+      "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+      "url": "https://infoq.cn/article/1tObez0eIqwVvO0rCCQq",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "InfoQ 拆解销冠 Agent 项目，看 FDE 如何落地",
+        "takeaway": "InfoQ 中国以销冠 Agent 项目为例，展示 FDE 的工作方式，值得关注 AI 落地实践。",
+        "bullets": [
+          "InfoQ 中国发布销冠 Agent 项目案例",
+          "文章聚焦 FDE 的工作方式与落地过程",
+          "面向关注 AI Agent 工程实践的中文读者"
+        ],
+        "detail": "InfoQ 中国刊发了一篇关于销冠 Agent 项目的文章，通过这个案例来观察 FDE 具体怎么干活。原文摘要信息有限，核心是借项目拆解 FDE 的工作方式。",
+        "generatedAt": "2026-12-25T18:56:32+08:00"
+      }
+    },
+    {
+      "id": "17992db6a563775c",
+      "title": "数据迁移的隐性成本与应对之道 ｜ 技术实践",
+      "url": "https://infoq.cn/article/v7SBEBlVfJW8Uol6BaBt",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T22:04:19+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "数据迁移的隐性成本：技术实践中的应对之道",
+        "takeaway": "数据迁移的隐性成本常被低估，InfoQ 中国从技术实践角度探讨如何识别并应对这些成本。",
+        "bullets": [
+          "InfoQ 中国发布技术实践文章，聚焦数据迁移的隐性成本",
+          "文章探讨数据迁移中容易被忽视的隐性开销",
+          "内容面向技术团队，提供识别与应对隐性成本的实践思路"
+        ],
+        "detail": "InfoQ 中国刊发了一篇技术实践文章，主题是数据迁移的隐性成本与应对之道。文章关注数据迁移过程中容易被低估或忽视的成本，并从技术实践角度给出应对思路。",
+        "generatedAt": "2026-12-25T18:56:32+08:00"
+      }
+    },
+    {
+      "id": "e9f187f30ceae371",
+      "title": "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目",
+      "url": "https://infoq.cn/article/6Mzl1WVZZyjtRujYVJNS",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T22:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "FDE 不是招来的，是“长”出来的：17 项能力、4 步路径与 3 个真实项目",
+        "takeaway": "InfoQ 中国提出 FDE 能力培养框架，强调这类角色靠内部成长而非外部招聘，并给出路径与案例。",
+        "bullets": [
+          "InfoQ 中国提出 FDE 培养框架，含 17 项能力与 4 步成长路径",
+          "核心观点：FDE 不是招进来的，而是“长”出来的",
+          "配套 3 个真实项目案例，展示能力如何落地",
+          "面向企业，提供 FDE 角色建设与人才培养的参考"
+        ],
+        "detail": "InfoQ 中国发文讨论 FDE（现场部署工程师）这一角色，认为它难以靠外部招聘直接获得，而应通过内部培养逐步成长。文章给出 17 项能力要求、4 步成长路径，并结合 3 个真实项目说明如何落地。",
+        "generatedAt": "2026-12-25T18:56:34+08:00"
+      }
+    },
+    {
+      "id": "5da0ddb033516a69",
+      "title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+      "url": "https://infoq.cn/article/titrNZLFJDES6FWC4VKj",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T22:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "治理"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化",
+        "takeaway": "GitLab 新版本把智能体开发、AI 治理和安全自动化放在一起升级，企业用 AI 写代码时更容易管住风险。",
+        "bullets": [
+          "GitLab 19.6 强化智能体开发能力",
+          "同步升级 AI 治理与安全自动化",
+          "面向企业 AI 编码场景的合规与风险管控"
+        ],
+        "detail": "GitLab 发布 19.6 版本，重点加强智能体开发，并升级 AI 治理和安全自动化能力。对使用 AI 辅助编码的团队来说，这意味着在开发流程中能更好地管控 AI 使用与安全风险。",
+        "generatedAt": "2026-12-25T18:56:33+08:00"
+      }
+    },
+    {
+      "id": "70f1c64edc1cff2a",
+      "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+      "url": "https://infoq.cn/article/F05WfoPxYJfCPiIcBcHB",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T21:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "框架"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Maestro 联手 MCP，搭建移动测试自动化框架",
+        "takeaway": "InfoQ 介绍用开源工具 Maestro 结合 MCP 做移动端测试自动化，值得关注其落地方式。",
+        "bullets": [
+          "Maestro 是开源移动 UI 测试工具，支持 iOS 与 Android",
+          "MCP 作为模型上下文协议，为测试流程接入 AI 能力",
+          "文章聚焦如何组合两者构建自动化测试框架"
+        ],
+        "detail": "InfoQ 中国刊文介绍如何用开源工具 Maestro 搭配 MCP 搭建移动测试自动化框架。Maestro 负责驱动 iOS 和 Android 的界面测试，MCP 则用于把 AI 模型接入测试流程，两者结合形成一套可复用的自动化方案。",
+        "generatedAt": "2026-12-25T18:56:33+08:00"
+      }
+    },
+    {
+      "id": "1d16d44c2d0ed269",
+      "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+      "url": "https://infoq.cn/article/cRymTMRoB52avJ3T8l2R",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T21:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 与业务各忙各的？四步找出真场景",
+        "takeaway": "InfoQ 中国分享从业务想法到跑通工作台的路径，强调先找准真实场景再谈 AI 落地。",
+        "bullets": [
+          "学 AI 的和干业务的各忙各的，是常见落地困境",
+          "文章提出四步法，从业务想法出发筛选真场景",
+          "目标是跑通一个工作台，而非停留在概念验证"
+        ],
+        "detail": "文章针对 AI 团队与业务团队脱节的问题，给出从一句业务想法出发的四步方法，帮助识别真正值得做的场景，并最终跑通一个可用的工作台。",
+        "generatedAt": "2026-12-25T18:56:34+08:00"
+      }
+    },
+    {
+      "id": "7891252e53789ae8",
+      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "url": "https://infoq.cn/article/qZhIygPwtDjKYIWiKkV8",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T20:00:00+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "应用"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2913a273150a60f7",
+      "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "url": "https://infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T19:44:37+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "3a947db587bff1c5",
+      "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+      "url": "https://oschina.net/news/504555",
+      "summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex、...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T16:43:53+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "github"
+      ],
+      "confidence": 0.5,
+      "score": 35,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "617b1ae0cf96885b",
       "title": "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露",
       "url": "https://tmtpost.com/8251111.html",
@@ -893,6 +1682,173 @@
       "keywords": [],
       "confidence": 0,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "89dc32c068e3dc68",
+      "title": "不卷基模的AI公司，凭什么留在牌桌上？",
+      "url": "https://tmtpost.com/8253063.html",
+      "summary": "趣丸科技的差异化选择是找到场景纵深，把AI放回生意里，而不是把生意押给AI。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T18:19:14+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8df03635431acb4a",
+      "title": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
+      "url": "https://tmtpost.com/8252431.html",
+      "summary": "2027 年 1 月 6 日至 9 日，钛媒体特邀中国生态合作伙伴 Shopify 将在拉斯维加斯为中国出海品牌提供专属一对一咨询。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T17:55:27+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8fcf28585002bff8",
+      "title": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
+      "url": "https://tmtpost.com/8252739.html",
+      "summary": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T17:51:15+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a4cfba1dd466ca48",
+      "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "url": "https://ifanr.com/1704388",
+      "summary": "我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物） #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T16:54:45+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2a794d0b3ff5f122",
+      "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
+      "url": "https://solidot.org/story?sid=86255",
+      "summary": "安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。自 2024 年开始统计以来，截至今年 9 月，单月数量从未超过 100 起。统计数据再次…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T17:16:33+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "滥用"
+      ],
+      "confidence": 0.25,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "17f0e5086e1c4e66",
+      "title": "大语言模型会在患者抵触时放弃安全医疗建议",
+      "url": "https://solidot.org/story?sid=86253",
+      "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T15:10:33+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "78f84126165ff777",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "url": "https://ifanr.com/1704530",
+      "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T14:03:30+08:00",
+      "fetchedAt": "2026-12-25T18:56:16+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "产品"
+      ],
+      "confidence": 1,
+      "score": 29,
       "related": [],
       "pushed": false
     }
