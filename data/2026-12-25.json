@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-26T01:26:24+08:00",
+  "updatedAt": "2026-12-26T03:08:24+08:00",
   "items": [
     {
       "id": "fe278896185af038",
@@ -367,6 +367,44 @@
         ],
         "detail": "据量子位报道，Hermes主创公开怒怼卡帕西，同时Anthropic被曝限制员工参与开放AI研究，连Adam之父也差点丢饭碗。事件折射出AI行业在开放研究与商业保密之间的路线分歧。",
         "generatedAt": "2026-12-25T18:56:26+08:00"
+      }
+    },
+    {
+      "id": "4f2ac1f041582053",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improv…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:34:21+08:00",
+      "fetchedAt": "2026-12-26T03:08:15+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "privacy",
+        "policy"
+      ],
+      "confidence": 0.2,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "网友质疑 Anthropic 是否用已退出用户的对话数据搭建强化学习环境",
+        "takeaway": "Hacker News 用户对照 Anthropic 隐私政策条款，追问退出训练的数据是否仍被用于构建 RL 环境，涉及数据使用边界。",
+        "bullets": [
+          "提问者逐条比对 Anthropic 隐私政策第 2 节与第 10 节表述",
+          "第 10 节称输入输出用于改进服务与研究，但排除模型训练",
+          "第 2 节则提到用于训练和改进，两处措辞存在张力",
+          "核心疑问：已选择退出的对话记录是否被用于搭建强化学习环境"
+        ],
+        "detail": "一位 Hacker News 用户细读 Anthropic 隐私政策后发现，第 10 节说用户输入输出可用于改进服务和研究，但明确排除模型训练；第 2 节却提到用于训练和改进。他因此追问：已选择退出训练的用户对话，是否仍被用来构建强化学习环境。",
+        "generatedAt": "2026-12-26T03:08:23+08:00"
       }
     },
     {
@@ -1970,6 +2008,31 @@
         "研究"
       ],
       "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "b6e88a239882bbe1",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 142 # Comments: 46",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-25T23:49:54+08:00",
+      "fetchedAt": "2026-12-26T03:08:15+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "users"
+      ],
+      "confidence": 1,
       "score": 30,
       "related": [],
       "pushed": false
