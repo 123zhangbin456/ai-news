@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-26T03:08:24+08:00",
+  "updatedAt": "2026-12-27T06:34:19+08:00",
   "items": [
     {
       "id": "fe278896185af038",
@@ -393,7 +393,7 @@
       "confidence": 0.2,
       "score": 50,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "网友质疑 Anthropic 是否用已退出用户的对话数据搭建强化学习环境",
         "takeaway": "Hacker News 用户对照 Anthropic 隐私政策条款，追问退出训练的数据是否仍被用于构建 RL 环境，涉及数据使用边界。",
@@ -405,7 +405,8 @@
         ],
         "detail": "一位 Hacker News 用户细读 Anthropic 隐私政策后发现，第 10 节说用户输入输出可用于改进服务和研究，但明确排除模型训练；第 2 节却提到用于训练和改进。他因此追问：已选择退出训练的用户对话，是否仍被用来构建强化学习环境。",
         "generatedAt": "2026-12-26T03:08:23+08:00"
-      }
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     },
     {
       "id": "ed83923066fc78e7",
@@ -431,7 +432,7 @@
       "confidence": 0.5,
       "score": 47,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Simon Willison 分享 Datasette 插件开发与发布全流程",
         "takeaway": "作者公开自己从模板到自动发布的完整插件工作流，并借助 Claude 辅助，值得开发者参考。",
@@ -443,7 +444,8 @@
         ],
         "detail": "Simon Willison 在 Datasette Advent 系列第 25 天文章中，完整介绍了自己开发并发布新 Datasette 插件的流程：先用 datasette-plugin cookiecutter 模板生成项目，再配合 GitHub Actions 完成自动化，过程中还得到 Claude 的一些帮助",
         "generatedAt": "2026-12-26T01:26:22+08:00"
-      }
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     },
     {
       "id": "7646bede43388832",
@@ -538,7 +540,7 @@
       "confidence": 1,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Claude 生成鹈鹕铜管乐队圣诞颂歌动画",
         "takeaway": "Simon Willison 用 Claude 做了一支鹈鹕乐队圣诞动画，展示模型生成动画场景的能力。",
@@ -550,7 +552,8 @@
         ],
         "detail": "为庆祝圣诞节，Simon Willison 让 Claude（Opus 5.6）制作了一段动画：鹈鹕铜管乐队为舔棒棒糖的港海豹观众演奏经典圣诞颂歌。他还提示，画面后方的礼物盒里藏着一位鹈鹕女高音。",
         "generatedAt": "2026-12-26T01:26:22+08:00"
-      }
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     },
     {
       "id": "6d367b67e29680b0",
@@ -648,7 +651,7 @@
       "confidence": 1,
       "score": 44,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "Anthropic 要建“黄金图书馆”，用 Claude 补全人类千年知识",
         "takeaway": "Anthropic 计划把人类几千年知识建成“黄金图书馆”，并用 Claude 补全缺失内容，值得关注 AI 参与知识整理的新尝试。",
@@ -659,7 +662,8 @@
         ],
         "detail": "Anthropic 计划打造一座“黄金图书馆”，把人类几千年的知识装进去。一个例子是：数学家只省略了几个字，Claude 就补出了 25238 行代码，显示 AI 在补全和整理知识上的潜力。",
         "generatedAt": "2026-12-26T01:26:22+08:00"
-      }
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     },
     {
       "id": "99c1b1f83b25b439",
@@ -721,7 +725,7 @@
       "confidence": 0.25,
       "score": 42,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "黄仁勋回归英伟达掌舵：创始人神话的暗面",
         "takeaway": "The Verge 评论认为，让黄仁勋重新执掌英伟达是个坏主意，折射出创始人神话的风险。",
@@ -732,7 +736,8 @@
         ],
         "detail": "The Verge 的评论文章认为，让黄仁勋重新执掌英伟达是个明显糟糕的主意，作者原本以为没人会主张这么做，没想到董事会真的同意了。文章指出黄仁勋本人也愿意回归，并借此反思“创始人神话”背后的风险。",
         "generatedAt": "2026-12-26T01:26:23+08:00"
-      }
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     },
     {
       "id": "488bf0f18981c096",
@@ -2035,7 +2040,19 @@
       "confidence": 1,
       "score": 30,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "interpret": {
+        "headline": "Inference Cooperative：让用户掌控 AI 推理",
+        "takeaway": "一个主打用户自主控制的 AI 推理合作社项目登上 Hacker News 热榜，引发对 AI 控制权的讨论。",
+        "bullets": [
+          "项目名为 Inference Cooperative，主张 AI 由用户掌控",
+          "Hacker News 上获 142 分、46 条评论，关注度不低",
+          "具体机制与产品细节需查看其官方文档"
+        ],
+        "detail": "Hacker News 上出现一个名为 Inference Cooperative 的项目，标题强调“AI 由用户掌控”。帖子获得 142 分和 46 条评论，讨论热度较高。原文只给出官方文档链接，未披露具体实现方式。",
+        "generatedAt": "2026-12-27T06:34:14+08:00"
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     },
     {
       "id": "78f84126165ff777",
@@ -2085,7 +2102,19 @@
       "confidence": 1,
       "score": 29,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "interpret": {
+        "headline": "国银金租押注算力租赁：算力正变成生息资产",
+        "takeaway": "国银金租把算力当作可生息的资产来经营，切入AI产业中算力租赁这门生意。",
+        "bullets": [
+          "国银金租将算力视为可产生收益的资产",
+          "切入AI产业中的算力租赁业务",
+          "反映算力正从技术投入转向金融化运营"
+        ],
+        "detail": "钛媒体报道，国银金租把算力看作能持续产生收益的资产，并以此切入AI产业的算力租赁生意。这反映出算力正从单纯的技术投入，转向可被金融化运营的资产类别。",
+        "generatedAt": "2026-12-27T06:34:16+08:00"
+      },
+      "pushedAt": "2026-12-27T06:34:19+08:00"
     }
   ],
   "topic": "ai"
