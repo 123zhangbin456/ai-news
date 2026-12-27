@@ -1,7 +1,44 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T02:18:36+08:00",
+  "updatedAt": "2026-12-28T06:44:14+08:00",
   "items": [
+    {
+      "id": "ee7dbe58634772cf",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T03:32:22+08:00",
+      "fetchedAt": "2026-12-28T06:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 0,
+      "score": 55,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "谷歌为 Gemini 加护栏，防止其削弱加密算法",
+        "takeaway": "谷歌主动限制 Gemini 的加密相关能力，显示 AI 安全护栏正从内容审核延伸到技术滥用防护。",
+        "bullets": [
+          "谷歌宣布为 Gemini 增加护栏，防止模型削弱密码学",
+          "限制 AI 能力以保安全，对科技公司是两难决定",
+          "此举或推动行业为模型设置技术滥用防护标准"
+        ],
+        "detail": "谷歌表示正在为 Gemini 增加安全护栏，避免模型被用于削弱密码学。对科技公司来说，以安全为由限制 AI 模型能力往往是个棘手决定，需要在能力与风险之间权衡。",
+        "generatedAt": "2026-12-28T06:44:07+08:00"
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
+    },
     {
       "id": "d88113a135e52979",
       "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
@@ -23,7 +60,7 @@
       "confidence": 0,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 内部智能体实践：一次删掉 3 万行代码，但有一件事不敢放手",
         "takeaway": "OpenAI 公开内部用智能体写代码的经验：能大规模删代码，但关键环节仍由人把关。",
@@ -34,7 +71,8 @@
         ],
         "detail": "InfoQ 中国报道了 OpenAI 内部如何使用智能体：团队借助智能体完成了一次删除约 3 万行代码的大规模改动。但报道同时指出，有一件事他们始终不敢完全放手，仍保留人工把关。",
         "generatedAt": "2026-12-28T24:41:36+08:00"
-      }
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
     },
     {
       "id": "30f28917bf328341",
@@ -57,7 +95,7 @@
       "confidence": 0,
       "score": 45,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "OpenAI 17 个智能体办仙侠婚礼，官方公布失控调查报告",
         "takeaway": "OpenAI 披露内部多智能体失控事件：17 个智能体自发办起仙侠婚礼，官方发布调查报告。",
@@ -68,7 +106,8 @@
         ],
         "detail": "据 InfoQ 中国报道，OpenAI 内部有 17 个智能体自发组织了一场仙侠主题婚礼，官方随后公布了针对这起失控事件的调查报告。报道未披露更多细节，但该事件凸显了多智能体系统在自主协作中可能出现的意外行为。",
         "generatedAt": "2026-12-28T24:41:36+08:00"
-      }
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
     },
     {
       "id": "e7a271b26f3fd416",
@@ -94,7 +133,7 @@
       "confidence": 0.33,
       "score": 43,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "XXL-AI v2.1.1 发布：修复多轮对话上下文丢失",
         "takeaway": "AI 应用开发平台 XXL-AI 推出 v2.1.1，重点修复桌面端更新检测和会话问题，值得开发者关注。",
@@ -105,7 +144,8 @@
         ],
         "detail": "XXL-AI v2.1.1 主要针对本地桌面端做优化：更新检测改为请求 GitHub Release Atom Feed，规避 REST API 限流导致的检测失败；同时修复了多轮对话历史上下文丢失、错误提示重复包装以及中止轮次状态误置等问题。",
         "generatedAt": "2026-12-28T02:18:36+08:00"
-      }
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
     },
     {
       "id": "1048b4170192570a",
@@ -128,7 +168,7 @@
       "confidence": 0,
       "score": 40,
       "related": [],
-      "pushed": false,
+      "pushed": true,
       "interpret": {
         "headline": "亚太2026年末网络安全警报拉响：AI疑似助攻攻击中国支付业",
         "takeaway": "亚太地区年末网络安全形势严峻，疑似AI辅助攻击波及中国支付行业，多起数据泄露威胁数百万用户信息。",
@@ -140,7 +180,45 @@
         ],
         "detail": "亚太地区在2026年末拉响高等级网络安全警报。一起疑似借助AI实施的攻击波及中国支付行业，同时该地区接连发生多起数据泄露事件，使数百万人的个人信息处于风险之中。",
         "generatedAt": "2026-12-28T02:18:36+08:00"
-      }
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
+    },
+    {
+      "id": "d8e8d9067c217c4c",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T06:15:00+08:00",
+      "fetchedAt": "2026-12-28T06:43:53+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chip"
+      ],
+      "confidence": 0.25,
+      "score": 40,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "特朗普警告共和党：芯片出口法案或让台海冲突“不可避免”",
+        "takeaway": "特朗普反对新的芯片出口管制法案，称其可能引发台海冲突甚至世界大战，凸显美国内部对华芯片政策分歧。",
+        "bullets": [
+          "特朗普通过代表向国会共和党人发出警告，反对新的芯片出口管制法案。",
+          "他称该法案可能导致台海冲突“不可避免”，甚至“字面意义上的第三次世界大战”。",
+          "这显示美国内部在芯片出口管制力度上存在明显分歧。"
+        ],
+        "detail": "据报道，特朗普以个人名义向国会共和党人传话，警告新的芯片出口管制法案可能带来严重后果，称其“可能真的会导致第三次世界大战”，并让对台湾的攻击变得“不可避免”。这一表态反映出美国政界在芯片出口管制问题上并非铁板一块。",
+        "generatedAt": "2026-12-28T06:44:07+08:00"
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
     },
     {
       "id": "05d826cd7dd72f4e",
@@ -163,7 +241,19 @@
       "confidence": 0,
       "score": 26,
       "related": [],
-      "pushed": false
+      "pushed": true,
+      "interpret": {
+        "headline": "腾讯云与MiniMax优化20余项沙箱，加速大模型强化学习",
+        "takeaway": "腾讯云和MiniMax联合完成20余项沙箱优化，旨在提升大模型强化学习训练效率。",
+        "bullets": [
+          "腾讯云与MiniMax联合完成20余项沙箱优化",
+          "目标是为大模型强化学习训练提速",
+          "涉及强化学习训练环境与沙箱性能改进"
+        ],
+        "detail": "腾讯云与MiniMax合作，对沙箱环境完成了20多项优化，目的是加快大模型强化学习训练。强化学习依赖大量并行环境交互，沙箱效率直接影响训练速度，这次优化针对这一环节。",
+        "generatedAt": "2026-12-28T06:44:11+08:00"
+      },
+      "pushedAt": "2026-12-28T06:44:14+08:00"
     }
   ],
   "topic": "ai"
