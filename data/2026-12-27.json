@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T09:45:11+08:00",
+  "updatedAt": "2026-12-27T10:16:32+08:00",
   "items": [
     {
       "id": "41bac5d3929253e5",
@@ -182,6 +182,43 @@
         ],
         "detail": "文章是系列的下篇，讨论在业务场景被识别出来之后，如何一步步把它做成能实际运行的工作台。核心关注点是从想法到可用软件之间的落地环节，而非场景发现本身。",
         "generatedAt": "2026-12-25T18:56:31+08:00"
+      }
+    },
+    {
+      "id": "66a95b1e74a89e96",
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "url": "https://infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-27T18:00:00+08:00",
+      "fetchedAt": "2026-12-27T10:16:21+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "隐私",
+        "风险"
+      ],
+      "confidence": 0.6,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "MCP 服务器默认返回完整客户档案，AI Agent 查订单或放大隐私泄露",
+        "takeaway": "MCP 服务器默认返回完整客户档案，AI Agent 查订单时可能过度暴露隐私，值得开发者警惕。",
+        "bullets": [
+          "MCP 服务器默认返回完整客户档案，而非按需字段",
+          "AI Agent 查订单时可能连带读取无关敏感信息",
+          "隐私泄露风险被放大，需关注权限与数据最小化"
+        ],
+        "detail": "InfoQ 中国指出，MCP 服务器的默认返回机制会让 AI Agent 在查订单时拿到完整客户档案，而不是只取所需字段。这种设计放大了隐私泄露风险，提醒开发者注意权限控制和数据最小化。",
+        "generatedAt": "2026-12-27T10:16:31+08:00"
       }
     },
     {
