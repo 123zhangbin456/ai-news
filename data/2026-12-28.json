@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T10:15:43+08:00",
+  "updatedAt": "2026-12-28T11:29:23+08:00",
   "items": [
     {
       "id": "e54f139280d42599",
@@ -77,6 +77,42 @@
         "generatedAt": "2026-12-28T06:44:07+08:00"
       },
       "pushedAt": "2026-12-28T06:44:14+08:00"
+    },
+    {
+      "id": "522784e822cb5075",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T10:37:09+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 被指在 Hacker News 上压制关于 Claude 终止权限的讨论",
+        "takeaway": "有用户称 Anthropic 在 HN 上隐藏与 Claude 终止权限相关的帖子，引发对平台内容干预的质疑。",
+        "bullets": [
+          "两条相关帖子已被标记，另一条正在处理中",
+          "其中一条曾短暂登上 HN 首页约 15 分钟",
+          "争议焦点是 Claude 的终止权限（kill authority）问题"
+        ],
+        "detail": "Hacker News 上有用户发帖称，Anthropic 正在试图隐藏与 Claude 终止权限有关的提交。帖中列出两条已被标记的链接，以及一条正在处理中的链接，后者曾在首页停留约 15 分钟。",
+        "generatedAt": "2026-12-28T11:29:22+08:00"
+      }
     },
     {
       "id": "85ac675e5a179f9e",
@@ -335,6 +371,146 @@
       }
     },
     {
+      "id": "efbb881379b97788",
+      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "url": "https://infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T19:15:36+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 系统现代化改造如何建立信任：证据分析、明确规范与有界智能体循环",
+        "takeaway": "InfoQ 中国提出以证据分析、明确规范和有界智能体循环，为 AI 驱动的系统现代化改造建立信任。",
+        "bullets": [
+          "核心思路是让改造过程可验证、可追溯，而非依赖黑箱输出",
+          "强调明确规范，为 AI 智能体划定行为边界",
+          "有界智能体循环可降低失控风险，提升改造可信度"
+        ],
+        "detail": "文章讨论 AI 驱动系统现代化改造中的信任问题，主张用基于证据的分析支撑决策，以明确规范约束 AI 行为，并通过有界智能体循环控制执行范围，从而让改造过程更可控、可审计。",
+        "generatedAt": "2026-12-28T11:29:22+08:00"
+      }
+    },
+    {
+      "id": "914a6985003e0a78",
+      "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+      "url": "https://infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T18:50:43+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "架构"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "海量用户设备转向 Arm 架构，软件专属优化成关键",
+        "takeaway": "Arm 设备已覆盖海量用户，软件若不针对 Arm 做专属优化，可能影响性能与体验。",
+        "bullets": [
+          "Arm 架构设备用户规模庞大，软件适配需求上升",
+          "研究论文关注软件针对 Arm 的专属优化问题",
+          "未做优化的软件可能面临性能与体验短板"
+        ],
+        "detail": "InfoQ 中国转载的一篇研究论文指出，大量用户设备已运行在 Arm 架构上。文章提醒开发者，软件若未针对 Arm 做专属优化，可能难以发挥硬件性能，进而影响用户体验。",
+        "generatedAt": "2026-12-28T11:29:22+08:00"
+      }
+    },
+    {
+      "id": "8e564a55c4aefd82",
+      "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+      "url": "https://infoq.cn/article/wqtuJFsx5KqFuyzqmEvI",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T18:45:38+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "浙大“JEPA博士”交作业：只有demo视频，五大关键证据未补齐",
+        "takeaway": "此前引发关注的浙大“JEPA博士”公开回应，但未放出代码，仅提供演示视频，关键证据仍缺失。",
+        "bullets": [
+          "“JEPA博士”公开“交作业”，但未提供代码，只给出demo视频",
+          "原文指出其证明自身的五大关键证据尚未补齐",
+          "事件源于InfoQ中国报道，后续验证仍待观察"
+        ],
+        "detail": "此前备受关注的浙大“JEPA博士”终于作出回应，但交付内容只有一段演示视频，并未放出代码。报道指出，用于证明其成果的五大关键证据仍未补齐，外界对其真实性的疑问尚未消除。",
+        "generatedAt": "2026-12-28T11:29:23+08:00"
+      }
+    },
+    {
+      "id": "855f3fd355075140",
+      "title": "卷完云端，大模型公司开始抢机器人了？",
+      "url": "https://tmtpost.com/8254675.html",
+      "summary": "DeepSeek正在用投资和招聘拼凑一张具身地图",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T10:51:56+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "投资"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "DeepSeek 投资加招聘，布局具身智能",
+        "takeaway": "大模型公司竞争从云端转向机器人，DeepSeek 正用投资和招聘搭建具身智能版图。",
+        "bullets": [
+          "DeepSeek 通过投资和招聘双线布局具身智能",
+          "大模型公司竞争焦点从云端转向机器人",
+          "具身智能或成下一轮 AI 竞争的关键方向"
+        ],
+        "detail": "钛媒体报道称，DeepSeek 正通过投资和招聘两条路径，逐步拼凑出一张具身智能版图。这反映出大模型公司在云端竞争之后，开始把目光投向机器人领域。",
+        "generatedAt": "2026-12-28T11:29:23+08:00"
+      }
+    },
+    {
       "id": "0f6b6fc5439c8ce7",
       "title": "硅谷精英：左手AI，右手玄学",
       "url": "https://tmtpost.com/8254626.html",
@@ -401,6 +577,78 @@
       "topic": "ai",
       "publishedAt": "2026-12-28T10:00:38+08:00",
       "fetchedAt": "2026-12-28T10:15:34+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "31a5a101c04942d4",
+      "title": "何伟文：芯片铁幕和美国AI三大风险",
+      "url": "https://tmtpost.com/8254979.html",
+      "summary": "12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T11:14:20+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片",
+        "算力"
+      ],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "32f9cad8029e0f57",
+      "title": "2027年，AI眼镜的牌桌上还能剩下几家？",
+      "url": "https://tmtpost.com/8254672.html",
+      "summary": "如果说2025年是AI眼镜的入场年，那么2026年，行业已经开始进入一场更现实的竞争。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T10:51:58+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "5a71cc2f096ebf76",
+      "title": "硅谷 AI 科技公司聘请女巫和占星师：挑选开会吉日、把关招聘",
+      "url": "https://oschina.net/news/504572",
+      "summary": "Corbin Chamberlin 是来自亚利桑那州塞多纳的一名巫师。他定期飞往硅谷的帕洛阿尔托，给科技公司的办公室烧鼠尾草净场、在角落摆黄水晶招财。据商业内幕（Business Insider）12 月的调查，这股风气在 AI 公司里尤其明显。 Chamberlin 的服务分三类：占星挑开会吉日、用直觉把关招聘、清理新办公室「不对劲」的气场。他把...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T10:59:41+08:00",
+      "fetchedAt": "2026-12-28T11:29:14+08:00",
       "category": "其他",
       "keywords": [],
       "confidence": 0,
