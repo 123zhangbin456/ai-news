@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T21:46:31+08:00",
+  "updatedAt": "2026-12-30T04:34:35+08:00",
   "items": [
     {
       "id": "6f243d75f71e6f8a",
@@ -263,6 +263,42 @@
       }
     },
     {
+      "id": "66c9181689de926c",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T21:00:00+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 推出办公套件，The Verge 称这是职场“垃圾化”的一步",
+        "takeaway": "Anthropic 为 Claude 加入类 Google Docs 的文档功能，The Verge 认为方向合理，但担心职场内容被 AI 批量稀释。",
+        "bullets": [
+          "Claude 新增可共享文档功能，定位类似 Google Docs",
+          "The Verge 认为对重度 Claude 用户来说，这很自然",
+          "评论担忧办公内容会因此变得更廉价、更同质化"
+        ],
+        "detail": "The Verge 认为，Claude 做类似 Google Docs 的产品很合理：既然很多人工作时长时间用 Claude，那在聊天机器人旁边直接生成可分享文档就很顺手。但文章也提醒，这种便利可能让职场内容滑向“垃圾化”，即大量低质、同质化的 AI 生成文档。",
+        "generatedAt": "2026-12-30T04:34:32+08:00"
+      }
+    },
+    {
       "id": "c438808c3f0653b2",
       "title": "Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch",
       "url": "https://oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
@@ -296,6 +332,44 @@
         ],
         "detail": "12 月 27 日前后，Claude 桌面版用户在一个不起眼的代码里发现了名为 Umber Finch 的模块，怀疑 Anthropic 在偷看自己的电脑。争论发酵两天后，Anthropic 停用了该模块，从 Windows 和 macOS 客户端中删除，并承诺删除测试期间收集的数据。官方在帮助中心承认问题出在代码上，",
         "generatedAt": "2026-12-29T21:46:24+08:00"
+      }
+    },
+    {
+      "id": "29938411685f40ea",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "url": "https://solidot.org/story?sid=86291",
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T23:02:49+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Gemini"
+      ],
+      "confidence": 0,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌称 Gemini 4 Hydrogen 与 Carbon 模型代码遭窃",
+        "takeaway": "谷歌独立云测试环境被入侵，两款 Gemini 4 模型代码被拷贝，官方称未发现数据泄露或模型篡改。",
+        "bullets": [
+          "12月24-25日，谷歌一个托管 Gemini 的独立云测试环境遭入侵",
+          "攻击者利用涉及一名员工凭证的漏洞，拷贝了 Gemini 4 Hydrogen 和 Carbon 的代码副本",
+          "谷歌已切断攻击者访问，称无迹象显示模型被篡改或客户、用户、训练数据被访问",
+          "谷歌正与执法部门合作调查，未发现攻击者接触其他模型"
+        ],
+        "detail": "谷歌官方博客披露，12月24日至25日，其一个独立云测试环境被入侵，攻击者借一名员工凭证相关的漏洞，拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的模型代码副本。谷歌已切断访问，并表示没有迹象表明模型被篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也未发现攻击者接",
+        "generatedAt": "2026-12-30T04:34:32+08:00"
       }
     },
     {
@@ -808,6 +882,79 @@
       }
     },
     {
+      "id": "6f15d55e036261e7",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T23:45:00+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "pricing"
+      ],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2027年AI：用起来更便宜，造起来更贵",
+        "takeaway": "投资人与创始人预测，2027年AI推理成本下降、基建整合加速，前沿实验室定价权承压。",
+        "bullets": [
+          "AI使用成本将下降，智能变得更便宜",
+          "基础设施走向整合，资本开支压力上升",
+          "前沿实验室定价权受挤压，竞争格局重塑",
+          "投资者将重新选择下注方向"
+        ],
+        "detail": "AI投资人和创始人预计，到2027年，使用AI智能的成本会更低，但建设AI基础设施会更贵。基础设施将出现整合，前沿实验室的定价权会面临压力，这将改变AI公司的竞争方式，也影响投资人下一步把钱投向哪里。",
+        "generatedAt": "2026-12-30T04:34:33+08:00"
+      }
+    },
+    {
+      "id": "267d9a2dafc27024",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 767 # Comments: 342",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T22:26:54+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "和 Claude 聊天像要请律师？HN 热议 AI 对话的隐私与条款焦虑",
+        "takeaway": "一条吐槽与 Claude 对话需“律师在场”的推文在 HN 获 767 分，反映用户对 AI 对话条款与隐私的普遍不安。",
+        "bullets": [
+          "推文称与 Claude 对话时感觉需要律师在场，引发 HN 767 分、342 条评论热议。",
+          "讨论聚焦 AI 对话内容的使用条款、数据留存与隐私边界。",
+          "反映用户对 AI 助手信任与法律风险的关注正在升温。"
+        ],
+        "detail": "Hacker News 上一条推文引发热议：作者称和 Claude 聊天时，开始觉得自己需要请律师在场。帖子获 767 分、342 条评论，讨论集中在 AI 对话的条款、数据使用与隐私风险上。",
+        "generatedAt": "2026-12-30T04:34:34+08:00"
+      }
+    },
+    {
       "id": "5aaed0ac28f9461b",
       "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
       "url": "https://ifanr.com/1705128",
@@ -880,6 +1027,116 @@
         ],
         "detail": "微软 Windows 工程师近日分享了用 AI 重构 Windows 11 内置图库应用 Gallery 的过程。团队最早使用 Claude Code，后来改用 GitHub Copilot。2024 年底，他们已在 VS Code 中用 Copilot 搭过一个玩具级 WebGL 画廊；2025 年初又尝试把每张照片",
         "generatedAt": "2026-12-29T21:46:27+08:00"
+      }
+    },
+    {
+      "id": "6d55451e1168393f",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T21:57:14+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "users"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "索尼被曝用 PlayStation 用户数据训练 AI 数月，上周才通知",
+        "takeaway": "索尼或已用 PlayStation 账号自动收集的个人数据训练 AI 数月，却上周才告知用户，隐私透明度存疑。",
+        "bullets": [
+          "索尼可能已用 PlayStation 账号数据训练 AI 数月",
+          "用户上周才收到相关变更通知",
+          "数据为账号自动收集，涉及个人隐私",
+          "引发对用户知情权与数据使用的质疑"
+        ],
+        "detail": "据 The Verge AI 报道，索尼可能在过去几个月里，一直用从 PlayStation 账号自动收集的个人数据训练其 AI 系统，但直到上周才向用户发出变更通知。这意味着用户可能在不知情的情况下，数据已被用于 AI 训练。",
+        "generatedAt": "2026-12-30T04:34:34+08:00"
+      }
+    },
+    {
+      "id": "7650302d5c5e5f1e",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabilit…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T21:00:00+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "regulation"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "美国国会新会期将推进大科技与AI监管立法",
+        "takeaway": "民主党在中期选举主打问责与可负担性，1月3日新会期将把大科技和AI监管承诺付诸立法。",
+        "bullets": [
+          "民主党2026中期选举主打大科技与AI监管",
+          "1月3日新会期开始，监管计划有望进入立法",
+          "选举议题聚焦问责与可负担性",
+          "具体法案内容与推进节奏仍待观察"
+        ],
+        "detail": "民主党在2026年中期选举中围绕大科技和AI监管作出大量承诺，竞选议题集中在问责与可负担性。1月3日新一届国会开始后，他们将有机会把这些计划转化为实际行动。",
+        "generatedAt": "2026-12-30T04:34:34+08:00"
+      }
+    },
+    {
+      "id": "ba1488b8e8197d92",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 329 # Comments: 88",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T23:45:09+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Mistral"
+      ],
+      "confidence": 0,
+      "score": 36,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Marlin-4B 发布：2.6GB 小模型跑出 115T/s，宣称超越 Mistral 24B 与 Gemma 12B",
+        "takeaway": "一个仅 4B 参数、2.6GB 的模型在 Hacker News 引发热议，主打小体积、高吞吐与越级性能。",
+        "bullets": [
+          "Marlin-4B 参数 4B、体积 2.6GB，主打轻量部署",
+          "宣称吞吐达 115T/s，性能超过 Mistral 24B 和 Gemma 12B",
+          "项目在 GitHub 开源，HN 帖子获 329 分、88 条讨论"
+        ],
+        "detail": "Hacker News 上出现一个名为 Marlin-4B 的开源模型项目，模型仅 4B 参数、体积 2.6GB，作者宣称其性能超过 Mistral 24B 和 Gemma 12B，速度可达 115T/s。帖子获得 329 分和 88 条评论，讨论热度较高。",
+        "generatedAt": "2026-12-30T04:34:35+08:00"
       }
     },
     {
@@ -1717,6 +1974,32 @@
       ],
       "confidence": 0.2,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f7760dfbc4cbc3a2",
+      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+      "url": "https://solidot.org/story?sid=86289",
+      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T21:16:11+08:00",
+      "fetchedAt": "2026-12-30T04:34:24+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "观点",
+        "评论"
+      ],
+      "confidence": 1,
+      "score": 28,
       "related": [],
       "pushed": false
     },
