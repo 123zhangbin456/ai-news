@@ -1,7 +1,44 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T10:52:23+08:00",
+  "updatedAt": "2026-12-30T11:15:43+08:00",
   "items": [
+    {
+      "id": "2b8b0b12baf15f69",
+      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "url": "https://infoq.cn/article/6I20FatNIYxGLVf8XfLM",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T19:04:22+08:00",
+      "fetchedAt": "2026-12-30T11:15:28+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 60,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "Anthropic被曝在客户端植入监控代码，OpenAI也曾有此打算",
+        "takeaway": "为打击账号倒卖，Anthropic被指在客户端暗藏监控程序，OpenAI也曾考虑类似做法，引发隐私担忧。",
+        "bullets": [
+          "Anthropic被曝在客户端植入隐蔽监控代码，用于追踪账号倒卖",
+          "报道称OpenAI也曾动过类似念头，但未确认是否实施",
+          "事件引发用户对AI工具隐私与数据安全的担忧"
+        ],
+        "detail": "InfoQ中国报道称，Anthropic为打击账号倒卖，在客户端中偷偷加入了类似“间谍软件”的监控代码；报道还提到OpenAI也曾有过类似想法。此事让用户担心AI工具会暗中收集数据。",
+        "generatedAt": "2026-12-30T11:15:41+08:00"
+      },
+      "pushedAt": "2026-12-30T11:15:43+08:00"
+    },
     {
       "id": "774cf17d5520d920",
       "title": "【钛晨报】2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生物药首次全国集采，临床主流产品普遍中选",
@@ -606,6 +643,76 @@
         ],
         "detail": "钛媒体报道，一个盗走超4亿美元的朝鲜黑客组织，同时也是美国AI服务的付费用户。他们连推迟开会的借口都让AI来编，上ChatGPT比上GitHub还勤。这说明AI工具正被恶意行为者用于日常掩护，相关滥用风险值得关注。",
         "generatedAt": "2026-12-30T10:19:09+08:00"
+      }
+    },
+    {
+      "id": "ff9f0f7ede842fe0",
+      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "url": "https://infoq.cn/article/jJ44jytQByUMHKpVbPk9",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T19:00:59+08:00",
+      "fetchedAt": "2026-12-30T11:15:28+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "InfoQ 中国：2027年企业如何把废弃数据变成AI资产",
+        "takeaway": "InfoQ 中国发文探讨企业如何重新规划数据与人才，把昔日废弃数据转化为AI资产。",
+        "bullets": [
+          "文章聚焦2027年企业数据与人才规划",
+          "提出把废弃数据重新视为AI资产",
+          "来源为InfoQ中国，属观点性内容"
+        ],
+        "detail": "InfoQ 中国发布文章，讨论到2027年企业应如何重新规划数据与人才。文章的核心观点是，过去被当作废弃数据的内容，未来可能成为AI资产。摘要只给出标题和主题，未提供具体做法或案例。",
+        "generatedAt": "2026-12-30T11:15:41+08:00"
+      }
+    },
+    {
+      "id": "04a88d6bbb67045b",
+      "title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
+      "url": "https://infoq.cn/article/j2qARufR74pAocOowN8q",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T19:00:00+08:00",
+      "fetchedAt": "2026-12-30T11:15:28+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Cloudflare 为 Workers 和 Durable Object 推出支出限额",
+        "takeaway": "Cloudflare 新增支出上限，帮开发者控制 Workers 与 Durable Object 的账单风险。",
+        "bullets": [
+          "Cloudflare 为 Workers 和 Durable Object 推出支出限额功能",
+          "开发者可设置费用上限，避免用量激增导致账单失控",
+          "面向使用无服务器计算与状态存储的开发者，降低成本风险"
+        ],
+        "detail": "Cloudflare 宣布为 Workers 和 Durable Object 增加支出限额。开发者可以设定费用上限，防止用量突然增长带来意外账单，这对依赖无服务器计算和状态存储的团队是一项成本控制措施。",
+        "generatedAt": "2026-12-30T11:15:41+08:00"
       }
     },
     {
