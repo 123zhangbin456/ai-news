@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T19:22:30+08:00",
+  "updatedAt": "2026-12-31T05:48:57+08:00",
   "items": [
     {
       "id": "e2bbac467c6d6152",
@@ -191,6 +191,42 @@
       }
     },
     {
+      "id": "c4e853704fb4e415",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is workin…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T22:28:47+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 53,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "FBI 调查谷歌 Gemini 代码遭窃事件",
+        "takeaway": "黑客窃取两款新发布 Gemini 模型代码，FBI 介入调查，凸显 AI 模型安全风险。",
+        "bullets": [
+          "FBI 正调查针对谷歌的网络攻击，黑客窃取了两款新 Gemini 模型代码",
+          "消息源自《金融时报》援引知情人士，谷歌正配合调查",
+          "事件涉及刚发布的 Gemini 模型，或影响 AI 知识产权与安全"
+        ],
+        "detail": "据《金融时报》援引知情人士报道，FBI 正在调查一起针对谷歌的网络攻击，黑客借此窃取了两款近期发布的 Gemini AI 模型的代码。谷歌方面正就此事展开工作，但具体细节尚未公开。",
+        "generatedAt": "2026-12-31T05:48:52+08:00"
+      }
+    },
+    {
       "id": "0f05261ede5815dd",
       "title": "英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景",
       "url": "https://oschina.net/news/504665/nvidia-nanolize-code2video",
@@ -226,6 +262,116 @@
         ],
         "detail": "英伟达 LongAI 团队研究员陈玉康在社交平台宣布，Agent 框架 nano-code2video 正式开源，它能通过代码生成可编辑的 3D 场景。该项目源自英伟达研究项目 nanolize，最初目标是精简臃肿代码库、降低 Token 消耗，后逐步探索 AI 在复杂创意场景中的应用。",
         "generatedAt": "2026-12-30T19:22:23+08:00"
+      }
+    },
+    {
+      "id": "d6c677a6a31d0235",
+      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
+      "url": "https://tmtpost.com/8257122.html",
+      "summary": "用户眼下能做的，是打开客户端核对发布通道对应的版本号，确认是否更新到移除相关代码的那一版；在工作电脑上登录个人账号的人，尤其值得核一遍。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T18:28:36+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Claude"
+      ],
+      "confidence": 0.71,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 道歉难平 Claude“偷窥”争议，用户需自查版本",
+        "takeaway": "Anthropic 就 Claude 相关代码争议致歉，但用户仍可自查客户端版本以确认是否已移除相关代码。",
+        "bullets": [
+          "Anthropic 已就 Claude“偷窥”争议道歉，但争议未平息",
+          "用户可打开客户端核对发布通道对应的版本号",
+          "确认是否已更新到移除相关代码的版本",
+          "在工作电脑登录个人账号者尤其值得核查"
+        ],
+        "detail": "Anthropic 因 Claude 被指“偷窥”而道歉，但争议仍未平息。用户目前能做的是打开客户端，核对发布通道对应的版本号，确认是否已更新到移除相关代码的版本；在工作电脑上登录个人账号的人尤其值得检查一遍。",
+        "generatedAt": "2026-12-31T05:48:52+08:00"
+      }
+    },
+    {
+      "id": "d415fc49f8085a17",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T23:27:00+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 49,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌文档 Gemini 写作弹窗太烦？教你一键关掉",
+        "takeaway": "TechCrunch 给出关闭 Google Docs 中“用 Gemini 写作”弹窗的方法，帮用户找回清爽的编辑界面。",
+        "bullets": [
+          "谷歌文档会弹出“用 Gemini 写作”提示，干扰正常编辑",
+          "TechCrunch 提供了关闭这些弹窗的具体操作步骤",
+          "用户可按指引自行关闭，无需等待官方更新"
+        ],
+        "detail": "谷歌文档里时不时冒出的“用 Gemini 写作”弹窗让不少用户觉得烦人。TechCrunch 整理了关闭这些提示的操作方法，按步骤设置后即可让编辑界面恢复干净。",
+        "generatedAt": "2026-12-31T05:48:53+08:00"
+      }
+    },
+    {
+      "id": "c1006ce5593f674d",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://qbitai.com/2026/12/520116.html",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T18:13:28+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "开放"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "元点机器人M1人形机器人5000台量产交付，消费级量产工厂首次开放",
+        "takeaway": "乐享科技旗下元点机器人宣布M1人形机器人5000台量产下线交付，并首次开放消费级人形机器人量产工厂。",
+        "bullets": [
+          "12月29日，元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+          "元点机器人称这是全球首个5000台消费级人形机器人量产交付",
+          "全球首度开放消费级人形机器人量产工厂"
+        ],
+        "detail": "12月29日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。该公司称，这是全球首个5000台消费级人形机器人量产交付，并首次向外界开放消费级人形机器人量产工厂。",
+        "generatedAt": "2026-12-31T05:48:53+08:00"
       }
     },
     {
@@ -477,6 +623,192 @@
         ],
         "detail": "TanStack Start 1.0 稳定版已发布，结束此前测试阶段。该框架强调显式 API 设计，减少隐式约定；官方数据显示服务端渲染吞吐量提升至原来的 5.5 倍。",
         "generatedAt": "2026-12-30T19:22:24+08:00"
+      }
+    },
+    {
+      "id": "4a05a257f6c32092",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a le…",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T20:44:22+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "weights"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Helen Toner 质疑谷歌模型权重是否被盗，呼吁立即澄清",
+        "takeaway": "谷歌未明确否认模型权重被盗，Helen Toner 要求立刻说清，否则可能成为首例前沿模型权重失窃。",
+        "bullets": [
+          "Helen Toner 认为谷歌应马上澄清模型权重是否被盗",
+          "当前公告措辞让人怀疑权重可能真的被拿走",
+          "若属实，这将是已知首例前沿模型权重失窃"
+        ],
+        "detail": "Helen Toner 表示，如果谷歌的模型权重没有被盗，就应立即明确说明。她认为目前的公告听起来像是权重可能确实被拿走了，而这将是已知首例前沿模型权重失窃事件。",
+        "generatedAt": "2026-12-31T05:48:54+08:00"
+      }
+    },
+    {
+      "id": "9821530a95eedd5d",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T21:00:00+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "chips",
+        "NVIDIA",
+        "compute"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "英伟达扶持的AI云厂商，2027年或遭断供",
+        "takeaway": "英伟达曾大力扶持一批租售算力的AI云公司，如今可能不再兜底，2027年行业面临洗牌。",
+        "bullets": [
+          "Neoclouds 买英伟达芯片，再把算力租给AI模型公司",
+          "这些公司靠英伟达的大量支持起家，如今前景动荡",
+          "2027年或成关键节点，行业可能迎来洗牌"
+        ],
+        "detail": "所谓 Neoclouds，是购买英伟达芯片、再把算力租给开发和运行AI模型的公司。这个行业很大程度上靠英伟达的支持建立起来，但如今芯片巨头可能不再继续扶持，2027年对这些公司来说将充满变数。",
+        "generatedAt": "2026-12-31T05:48:55+08:00"
+      }
+    },
+    {
+      "id": "93f832831a95620b",
+      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "summary": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。同日，母公司 Alph...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T19:22:10+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌云端测试环境遭入侵，两款 Gemini 模型代码被窃",
+        "takeaway": "谷歌承认圣诞期间测试环境被攻破，两款 Gemini 模型代码外泄，AI 资产安全再敲警钟。",
+        "bullets": [
+          "12 月 24 日至 25 日，谷歌独立云端测试环境被入侵",
+          "攻击者利用员工身份凭证漏洞，窃取两款 Gemini 模型代码",
+          "涉及 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型",
+          "公告由谷歌安全工程副总裁与 Google Cloud CISO 联合署名"
+        ],
+        "detail": "谷歌官方公告称，12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境遭到入侵。攻击者利用涉及员工身份凭证的漏洞，拿到了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款模型的代码副本。公告由 Google 安全工程副总裁 Heather Adkins 与 Goo",
+        "generatedAt": "2026-12-31T05:48:55+08:00"
+      }
+    },
+    {
+      "id": "7c9b05258624ba89",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from …",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T19:00:48+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "launch",
+        "debut"
+      ],
+      "confidence": 0.25,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌再砍 Pixel AI 功能：拍照教练 Camera Coach 被移除",
+        "takeaway": "谷歌宣布移除 Pixel 10 上线的 Camera Coach 拍照辅助功能，再次显示其 AI 功能承诺与落地之间的落差。",
+        "bullets": [
+          "Camera Coach 去年随 Pixel 10 首发，主打帮用户拍出更好照片",
+          "谷歌已发邮件通知 Pixel 用户，该功能将被自动移除",
+          "这是谷歌又一次撤下发布时大力宣传的 Pixel AI 功能"
+        ],
+        "detail": "谷歌在发给 Pixel 用户的邮件中表示，Camera Coach 将被自动移除。该功能去年随 Pixel 10 首次亮相，原本用于指导用户拍出更好的照片。这是谷歌又一次撤下发布时高调宣传的 Pixel AI 功能。",
+        "generatedAt": "2026-12-31T05:48:56+08:00"
+      }
+    },
+    {
+      "id": "284269c9ae850368",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://qbitai.com/2026/12/520127.html",
+      "summary": "10余款新品齐发，开发者突破100万",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T19:51:56+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "晶圆",
+        "GPU"
+      ],
+      "confidence": 1,
+      "score": 42,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "国产GPU高光时刻：10余款新品齐发，开发者破百万",
+        "takeaway": "国产GPU厂商集中发布10余款新品，开发者规模突破100万，生态建设进入新阶段。",
+        "bullets": [
+          "国产GPU厂商一次性发布10余款新品",
+          "开发者数量突破100万，生态初具规模",
+          "强调从晶圆到芯片的纯国产化路径"
+        ],
+        "detail": "国产GPU迎来集中亮相，10余款新品同时发布，覆盖不同应用场景。开发者数量已突破100万，说明国产GPU的软件生态正在积累用户基础。报道还强调这片晶圆为纯国产，突出供应链自主化进展。",
+        "generatedAt": "2026-12-31T05:48:56+08:00"
       }
     },
     {
@@ -908,6 +1240,76 @@
       }
     },
     {
+      "id": "0f428416a3bbde53",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "url": "https://qbitai.com/2026/12/520243.html",
+      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T21:32:06+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "鸡蛋大小空间相机进入硅谷供应链，5毫米精度、30米测距不衰减",
+        "takeaway": "一款鸡蛋大小的空间相机打入硅谷供应链，主打高精度测距，或为空间数据采集缓解数据荒。",
+        "bullets": [
+          "产品体积仅鸡蛋大小，测距精度达5毫米",
+          "30米距离内测距不衰减，性能稳定",
+          "已抢先进入硅谷供应链，面向空间数据采集场景",
+          "有望缓解空间数据获取不足的“数据荒”问题"
+        ],
+        "detail": "这款空间相机体积只有鸡蛋大小，测距精度可达5毫米，在30米范围内测距不衰减。它已抢先打入硅谷供应链，被认为能为空间数据采集提供新解法，缓解数据荒。",
+        "generatedAt": "2026-12-31T05:48:56+08:00"
+      }
+    },
+    {
+      "id": "040b37c7df04a017",
+      "title": "The year AI hacked it all",
+      "url": "https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecu…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T20:00:00+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 37,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2026：AI 安全灾难之年",
+        "takeaway": "2026 年 AI 安全事件集中爆发，攻防双方同时成为焦点，值得关注。",
+        "bullets": [
+          "2026 年被称为 AI 安全灾难之年",
+          "从 4 月起 AI 网络安全事件接连出现",
+          "同时有人试图阻止这些攻击",
+          "AI 安全攻防成为年度主线之一"
+        ],
+        "detail": "The Verge 回顾 2026 年，除了流行文化和体育话题，这一年最突出的主线是 AI 安全灾难频发，以及试图阻止这些攻击的人。报道提到，相关事件从 4 月开始出现，AI 网络安全问题贯穿全年。",
+        "generatedAt": "2026-12-31T05:48:57+08:00"
+      }
+    },
+    {
       "id": "19c7806a05b87519",
       "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
       "url": "https://solidot.org/story?sid=86297",
@@ -1217,6 +1619,32 @@
       "pushed": false
     },
     {
+      "id": "8479c4fd97e941cc",
+      "title": "蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？",
+      "url": "https://tmtpost.com/8257217.html",
+      "summary": "具身智能融资降温，蚂蚁灵波为何还能一口气融到60亿元？",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T18:28:31+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "融资",
+        "亿元"
+      ],
+      "confidence": 1,
+      "score": 32,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "527dadd40d9d17fa",
       "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
       "url": "https://arxiv.org/abs/2612.45092",
@@ -1430,6 +1858,107 @@
       ],
       "confidence": 1,
       "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "517c0fb49e5f27ff",
+      "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
+      "url": "https://tmtpost.com/8258506.html",
+      "summary": "NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌创新实验室Google X的创始人、自动驾驶之父Sebastian Thrun；投资于埃隆·马斯克旗下特斯拉和SpaceX的知名风险投资人Steve Jurvetson；以及哥伦比亚大学法学教授、以研究科技监管和全球竞争而闻名的Anu Bradford。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T22:18:18+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "监管",
+        "风险"
+      ],
+      "confidence": 0.14,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "215463542a79a3cd",
+      "title": "拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产",
+      "url": "https://tmtpost.com/8258587.html",
+      "summary": "扩产红利与财务压力并行，2026年前三季度亏损1.49亿元。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T21:22:24+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "亿元"
+      ],
+      "confidence": 1,
+      "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "dc7787f7eb9e73df",
+      "title": "AI 4K视频离大银幕有多远？来自一位电影调色师的点评",
+      "url": "https://tmtpost.com/8258224.html",
+      "summary": "电影人的AI评测。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T18:19:27+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "评测"
+      ],
+      "confidence": 1,
+      "score": 26,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "82a85907399c20bf",
+      "title": "AI投资、电价上涨与极端天气，将如何影响2027年大宗商品？",
+      "url": "https://tmtpost.com/8258222.html",
+      "summary": "2026年即将收官，国际金价仍在低位徘徊。 12月29日，国际现货黄金价格下跌约1.5%，至3540.74美元/盎司。12月30日，国际金价仍在逾一个月低位附近震荡，较今年1月创下的历史高点下跌逾36%，或创2013年以来最大年度跌幅。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T18:18:27+08:00",
+      "fetchedAt": "2026-12-31T05:48:46+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "投资"
+      ],
+      "confidence": 1,
+      "score": 26,
       "related": [],
       "pushed": false
     },
