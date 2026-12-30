@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-30T09:44:45+08:00",
+  "updatedAt": "2026-12-30T10:19:10+08:00",
   "items": [
     {
       "id": "6f243d75f71e6f8a",
@@ -41,6 +41,45 @@
         "generatedAt": "2026-12-29T21:46:22+08:00"
       },
       "pushedAt": "2026-12-30T09:44:45+08:00"
+    },
+    {
+      "id": "ab02893907c56d66",
+      "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+      "url": "https://oschina.net/news/504635",
+      "summary": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态； 挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame； 开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T22:02:53+08:00",
+      "fetchedAt": "2026-12-30T10:19:03+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "Claude",
+        "Gemini"
+      ],
+      "confidence": 0,
+      "score": 60,
+      "related": [],
+      "pushed": true,
+      "interpret": {
+        "headline": "MateOne v0.3.2 发布：统一管理 30 款 AI CLI，内置全套研发面板",
+        "takeaway": "开源 Rust 工作台 MateOne 新版本可统一管理 30 款 AI 命令行工具，并内置替代 IDE、数据库、SSH、API 调试和 K8s 的面板。",
+        "bullets": [
+          "统一纳管 Claude Code、Codex、Gemini、Kimi 等 30 款 AI CLI",
+          "内置面板可替代 IDEA、Navicat、SecureCRT、Postman 和 K8s 工具",
+          "用 Rust 开发，开源发布，版本为 v0.3.2"
+        ],
+        "detail": "MateOne 是一个开源 Rust 工作台，v0.3.2 版本支持统一管理 30 款 AI 命令行工具，省去为每个工具分别配置命令参数、环境变量和登录态的麻烦。它还内置了可替代 IDEA、Navicat、SecureCRT、Postman 和 K8s 管理工具的全套研发面板，目标是减少同时打开多个重型工具的情况。",
+        "generatedAt": "2026-12-30T10:19:08+08:00"
+      },
+      "pushedAt": "2026-12-30T10:19:10+08:00"
     },
     {
       "id": "85c63f7564c7efc9",
