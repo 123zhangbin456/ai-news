@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2026-12-31T19:44:14+08:00",
+  "updatedAt": "2027-01-01T03:07:04+08:00",
   "items": [
     {
       "id": "37ac067dbedc7bb2",
@@ -73,6 +73,43 @@
         ],
         "detail": "InfoQ 中国报道，Claude Code 之父宣称“软件奇点”已到，并讨论 Anthropic 是否能通过让 AI 修改自己的代码实现自我加速。文章对这一“左脚踩右脚”式起飞路径提出质疑，原文细节未在摘要中展开。",
         "generatedAt": "2026-12-31T19:44:06+08:00"
+      }
+    },
+    {
+      "id": "41d836294ae92fbc",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T02:30:00+08:00",
+      "fetchedAt": "2027-01-01T03:06:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "launch"
+      ],
+      "confidence": 0.33,
+      "score": 48,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AI 坟场：那些没做成的 AI 项目与创业公司",
+        "takeaway": "TechCrunch 整理了一份 AI 项目失败清单，从苹果 Siri 到 OpenAI 应用，提醒行业别只看成功案例。",
+        "bullets": [
+          "TechCrunch 维护一份持续更新的 AI 失败项目清单",
+          "苹果 Siri AI 多次延期，OpenAI 的“超级应用”发布混乱",
+          "清单涵盖已关停或未达预期的 AI 项目与创业公司",
+          "对从业者而言，是判断 AI 落地风险的参考"
+        ],
+        "detail": "TechCrunch 正在维护一份 AI 领域的“坟场”清单，记录那些已经关停或未能达到预期的项目与创业公司。文中举例包括苹果多次推迟的 Siri AI，以及 OpenAI 发布过程混乱的“超级应用”。这份清单提醒读者，AI 热潮背后同样存在大量失败案例。",
+        "generatedAt": "2027-01-01T03:07:01+08:00"
       }
     },
     {
@@ -182,6 +219,42 @@
       }
     },
     {
+      "id": "46903891b53a1a32",
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "url": "https://infoq.cn/article/1CCtH8w6FjaAp2PvQeQH",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T06:53:46+08:00",
+      "fetchedAt": "2027-01-01T03:06:52+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "创始人"
+      ],
+      "confidence": 0.33,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude Code 创始人想用 AI 维护祖传代码，现实泼了冷水",
+        "takeaway": "AI 编程工具被寄望于接手遗留系统，但 Claude Code 创始人的尝试显示，祖传代码维护远比想象中难。",
+        "bullets": [
+          "Claude Code 创始人尝试用 AI 解决祖传代码维护难题",
+          "现实结果并不理想，给这一设想泼了冷水",
+          "反映出 AI 处理遗留系统仍面临明显局限"
+        ],
+        "detail": "Claude Code 创始人曾设想用 AI 来接手祖传代码的维护工作，但实际尝试的结果并不乐观。这一案例说明，面对历史包袱重、结构混乱的遗留系统，AI 编程工具的能力仍有明显边界。",
+        "generatedAt": "2027-01-01T03:07:00+08:00"
+      }
+    },
+    {
       "id": "1cfc72107baa34a6",
       "title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
       "url": "https://infoq.cn/video/YMwpz8oZa6auBxYfZC7i",
@@ -218,6 +291,42 @@
       }
     },
     {
+      "id": "bef2c5567b9c61b8",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T24:22:24+08:00",
+      "fetchedAt": "2027-01-01T03:06:52+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Claude 桌面端被曝经隐蔽子域名向第三方追踪器发送明文聊天标题",
+        "takeaway": "Claude 桌面端把明文聊天标题等遥测数据发给第三方追踪器，隐私风险值得关注。",
+        "bullets": [
+          "Claude 桌面端通过隐蔽子域名向第三方追踪器 Sift 发送数据",
+          "泄露内容含明文聊天标题、硬件信息、时间戳和聊天链接",
+          "事件由 Hacker News 曝光，涉及 Anthropic 的 Claude 产品"
+        ],
+        "detail": "据 Tom's Hardware 报道，Claude 桌面端会经由一个隐蔽子域名，把遥测数据发给第三方追踪器 Sift。这些数据包括明文聊天标题、硬件细节、时间戳和聊天链接，用户隐私因此面临风险。",
+        "generatedAt": "2027-01-01T03:07:02+08:00"
+      }
+    },
+    {
       "id": "f03c46f601452f67",
       "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
       "url": "https://infoq.cn/article/pXItMvWoKB6dZ8u3jQeR",
@@ -251,6 +360,43 @@
         ],
         "detail": "InfoQ 中国发布 2026 年 Java 趋势报告，指出 Java 并未过时。报告认为，Java 稳定的 API 反而降低了 AI 生成代码的难度，让 AI 更容易写出可靠的 Java 代码。",
         "generatedAt": "2026-12-31T19:44:11+08:00"
+      }
+    },
+    {
+      "id": "6589d3974743fbbc",
+      "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+      "url": "https://infoq.cn/article/dvlBk8Ef92u5bF5A4eAR",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T06:44:34+08:00",
+      "fetchedAt": "2027-01-01T03:06:52+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "创始人"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Jira 创始人亲测无人软件工厂：烧掉十万美元 Token 却全盘搞砸",
+        "takeaway": "Jira 创始人亲测“无人软件工厂”，十万美元 Token 花光却全盘失败，暴露 AI 编程落地真相。",
+        "bullets": [
+          "Jira 创始人亲自测试无人软件工厂，结果全盘搞砸",
+          "项目烧掉十万美元 Token，成本与产出严重失衡",
+          "文章由 InfoQ 中国发布，属行业观点类讨论",
+          "为 AI 编程落地与 Token 成本控制提供反面案例"
+        ],
+        "detail": "Jira 创始人亲测“无人软件工厂”，结果项目全盘搞砸，前后烧掉十万美元 Token。InfoQ 中国以此为例，讨论 AI 编程落地中的成本与效果落差，提醒团队别只看演示。",
+        "generatedAt": "2027-01-01T03:07:03+08:00"
       }
     }
   ],
