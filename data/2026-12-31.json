@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T11:56:25+08:00",
+  "updatedAt": "2026-12-31T19:44:14+08:00",
   "items": [
     {
       "id": "6b2314fd1d33effd",
@@ -76,6 +76,79 @@
         ],
         "detail": "摩尔线程推出旗舰 GPU S6000，官方称在 DeepSeek 上实现 480 Token/s 的推理速度，并已启动万亿参数科学模型的训练。这被视为国产 GPU 从推理场景向大模型训练场景延伸的一步，实际表现和软件生态适配仍待观察。",
         "generatedAt": "2026-12-31T05:48:52+08:00"
+      }
+    },
+    {
+      "id": "717c8fb0f503dada",
+      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+      "url": "https://solidot.org/story?sid=86303",
+      "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度时，他们向 SpaceX 的领导层提出了…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T15:14:19+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 52,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "SpaceX 被曝用 Anthropic 模型蒸馏训练 Grok",
+        "takeaway": "SpaceX 工程师被指秘密用 Claude 训练 Grok，违反 Anthropic 服务条款，引发高层交涉。",
+        "bullets": [
+          "SpaceX 工程师日常编码高度依赖 Claude 等 AI 工具",
+          "两名员工称曾秘密用 Anthropic 模型训练 Grok",
+          "蒸馏是行业常见做法，但 Anthropic 条款明令禁止",
+          "Anthropic 高层得知后已向 SpaceX 领导层提出交涉"
+        ],
+        "detail": "SpaceX 现任和前任员工透露，工程师在工作中大量使用 Claude 等 AI 工具，其中两人称还曾秘密用 Anthropic 的模型来训练 Grok。用一个模型的输出去训练另一个模型即“蒸馏”，虽在业内常见，却违反 Anthropic 的服务条款。Anthropic 高层得知后已向 SpaceX 领导层提出交涉。",
+        "generatedAt": "2026-12-31T19:44:07+08:00"
+      }
+    },
+    {
+      "id": "206738c42fa54426",
+      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "url": "https://oschina.net/news/504675",
+      "summary": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工。按 ...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T12:08:47+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 1,
+      "score": 51,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "SpaceX 被曝用 Claude 训练 Grok 遭封禁，马斯克称是自己停用",
+        "takeaway": "《纽约时报》称 SpaceX 用 Claude 答案训练 Grok，Anthropic 封禁访问，马斯克否认并称是自己停用。",
+        "bullets": [
+          "《纽约时报》援引十多名 SpaceX 员工称，团队持续对比 Grok 与 Anthropic 模型输出",
+          "有时直接把 Claude 答案导入 Grok，涉及数百名数据标注与训练员工",
+          "Anthropic 发现后封禁相关访问权限，马斯克回应称「是我停用他们」"
+        ],
+        "detail": "《纽约时报》12 月 30 日报道称，SpaceX 工程师和数据标注团队过去一年多把 Grok 输出与 Anthropic 模型答案对比，有时直接导入 Claude 的答案。Anthropic 发现后封禁了相关访问权限，涉及数百名员工。马斯克回应称是 SpaceX 主动停用。",
+        "generatedAt": "2026-12-31T19:44:08+08:00"
       }
     },
     {
@@ -190,6 +263,42 @@
       }
     },
     {
+      "id": "91b5520975af46fe",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://qbitai.com/2026/12/520277.html",
+      "summary": "",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T11:41:23+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "GPT"
+      ],
+      "confidence": 1,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "具身模型新进展：200+任务零样本泛化，效率达GPT-Ada的89倍",
+        "takeaway": "一款具身模型宣称在200多个任务上实现零样本泛化，效率较GPT-Ada提升89倍，值得关注其泛化与效率突破。",
+        "bullets": [
+          "宣称支持200+任务零样本泛化，无需针对新任务微调",
+          "效率较GPT-Ada提升89倍，强调推理或训练成本优势",
+          "来源为量子位，属模型发布类消息，具体模型名未在标题披露"
+        ],
+        "detail": "量子位报道一款具身模型发布，称其能在200多个任务上实现零样本泛化，并在效率上达到GPT-Ada的89倍。标题未给出模型名称与具体评测细节，核心看点是泛化能力与效率的对比。",
+        "generatedAt": "2026-12-31T19:44:08+08:00"
+      }
+    },
+    {
       "id": "4453151eaa464b99",
       "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
       "url": "https://infoq.cn/article/NuCCUO7UDhaJf3vQlovS",
@@ -299,6 +408,40 @@
       }
     },
     {
+      "id": "d925533c6f226b12",
+      "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+      "url": "https://infoq.cn/article/FC5OgZvht6phZr84pN7y",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T22:00:00+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 用结果导向策略审核代码，回滚量减少三分之二",
+        "takeaway": "Anthropic 把代码审核从查风格转向看结果，回滚数量降了三分之二，值得研发团队参考。",
+        "bullets": [
+          "Anthropic 采用基于结果的代码审核策略",
+          "回滚数量减少了三分之二",
+          "审核重点从代码风格转向实际结果"
+        ],
+        "detail": "Anthropic 调整了代码审核方式，不再只盯着代码风格，而是以结果为导向来审核。这一策略让回滚数量减少了三分之二，说明审核标准的变化能直接影响交付质量。",
+        "generatedAt": "2026-12-31T19:44:09+08:00"
+      }
+    },
+    {
       "id": "c6b54fbaf2c4b0a2",
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
@@ -400,6 +543,76 @@
         ],
         "detail": "Rosenblatt分析师Scott Devitt把亚马逊选为互联网与消费科技板块的首选标的，并给出360美元目标价。报道同时提示，亚马逊投资的Anthropic能否盈利，可能成为其未来表现的一个隐患。",
         "generatedAt": "2026-12-31T11:56:25+08:00"
+      }
+    },
+    {
+      "id": "fc73105a980f9a38",
+      "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+      "url": "https://infoq.cn/article/Mp45OWoI4KeVqE0EyLcg",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T22:48:57+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "黑客已用上AI Agent，企业还在跑20年前的代码",
+        "takeaway": "腾讯云专家指出，攻击方已用AI Agent自动化攻击，防守方却仍守着老旧系统，攻防失衡加剧。",
+        "bullets": [
+          "攻击方已用AI Agent自动化攻击，效率大幅提升",
+          "企业仍运行20年前的代码，防守能力明显滞后",
+          "腾讯云专家提醒：AI时代攻防失衡正在加剧"
+        ],
+        "detail": "腾讯云专家在InfoQ中国发文指出，黑客已经开始用AI Agent发起攻击，而不少企业仍在运行20年前的老代码。攻击方自动化、防守方老旧化，这种攻防失衡在AI时代更加突出。",
+        "generatedAt": "2026-12-31T19:44:10+08:00"
+      }
+    },
+    {
+      "id": "206ca8c13fbe33f0",
+      "title": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
+      "url": "https://tmtpost.com/8259185.html",
+      "summary": "揭示技术供给与产业需求之间的差距。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T16:29:49+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 0,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "钛媒体与智源发布具身智能白皮书：技术供给与产业需求存在落差",
+        "takeaway": "白皮书指出具身智能赛道技术进展快，但商业化价值未必同步，供需错配值得关注。",
+        "bullets": [
+          "钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
+          "核心判断：跑得快的未必值钱，技术领先不等于商业价值",
+          "揭示技术供给与产业需求之间的差距，为赛道评估提供参考"
+        ],
+        "detail": "钛媒体研究院与智源研究院联合发布《具身智能商业化落地白皮书 2026》，用三张图重新梳理具身智能赛道格局。报告的核心观点是，技术跑得快的公司未必更值钱，并揭示了技术供给与产业需求之间的落差。",
+        "generatedAt": "2026-12-31T19:44:10+08:00"
       }
     },
     {
@@ -680,6 +893,263 @@
       }
     },
     {
+      "id": "9e0dc98209db7606",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://wired.com/story/expired-tired-wired-2026-news-quiz",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T19:00:00+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "WIRED 2026 科技新闻测验：从机器鸭到爆红浣熊",
+        "takeaway": "WIRED 推出 12 道题的年终测验，回顾 2026 年混乱的科技新闻，测测你关注了多少。",
+        "bullets": [
+          "WIRED 发布 2026 年科技新闻测验，共 12 道题",
+          "题目涵盖机器鸭、爆红浣熊等年度热点",
+          "面向读者自测对这一年科技新闻的掌握程度"
+        ],
+        "detail": "WIRED 推出 2026 年新闻测验，用 12 道题回顾这一年的科技大事。文章称 2026 年是科技领域极其混乱的一年，读者可通过答题检验自己跟进了多少。",
+        "generatedAt": "2026-12-31T19:44:11+08:00"
+      }
+    },
+    {
+      "id": "99c9be6c8bf61ad6",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "source": {
+        "id": "wired-ai",
+        "name": "Wired AI",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T18:30:00+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "护士视角：AI 医疗记录员进诊室，患者该知道什么",
+        "takeaway": "AI 记录员可能出现在下次就诊中，患者需了解其好处、风险与自身权利。",
+        "bullets": [
+          "AI 将记录并转写你的就诊对话",
+          "护士提醒患者关注好处与风险",
+          "患者应了解自己在录音转写中的权利"
+        ],
+        "detail": "一位护士撰文提醒患者：AI 医疗记录员很可能出现在你下次看诊时，负责录音和转写对话。文章介绍了这类工具的好处与风险，并说明患者在此过程中拥有哪些权利。",
+        "generatedAt": "2026-12-31T19:44:11+08:00"
+      }
+    },
+    {
+      "id": "006c3c23707c341f",
+      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+      "url": "https://infoq.cn/article/CycgVyolmKc8Di5oaswI",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T24:30:43+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "龙蜥把 Agent 放进操作系统，想清楚了两件事",
+        "takeaway": "龙蜥提出让 Agent 住进操作系统，这是 AI 与 OS 融合的新方向，值得关注。",
+        "bullets": [
+          "龙蜥提出让 Agent 住进操作系统，而非外挂应用。",
+          "报道称龙蜥想清楚了两件事，但摘要未展开。",
+          "该方向或影响操作系统与 AI 的融合方式。"
+        ],
+        "detail": "龙蜥提出让 Agent 住进操作系统，而不是作为外部应用运行。报道称龙蜥想清楚了两件事，但摘要未给出具体内容。这一思路指向操作系统与 AI 的深度融合。",
+        "generatedAt": "2026-12-31T19:44:12+08:00"
+      }
+    },
+    {
+      "id": "25042eb687d12fc2",
+      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+      "url": "https://infoq.cn/article/z6R4GrPh5TCJPF5XNMdF",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T21:00:00+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "推出"
+      ],
+      "confidence": 0.33,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "groundcover 上线 Investigations，面向值班工程师与 AI 代理",
+        "takeaway": "可观测性厂商 groundcover 推出 Investigations 功能，让值班工程师和 AI 代理共同参与故障排查。",
+        "bullets": [
+          "groundcover 发布 Investigations 功能，定位为故障调查工具",
+          "目标用户是值班工程师，同时支持 AI 代理参与",
+          "可观测性场景中，AI 代理开始承担一线排查角色"
+        ],
+        "detail": "groundcover 推出名为 Investigations 的新功能，面向值班工程师和 AI 代理。它把故障调查作为核心场景，让 AI 代理也能参与其中。原文未披露更多实现细节。",
+        "generatedAt": "2026-12-31T19:44:13+08:00"
+      }
+    },
+    {
+      "id": "d776e23fc16e72ed",
+      "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+      "url": "https://infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T20:00:00+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Java 近期动态：Oracle CSPU、jitNN、JNoSQL、Grails 等更新",
+        "takeaway": "InfoQ 汇总了 Java 生态近期多项更新，涵盖 Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI 和 Eclipse Conatia。",
+        "bullets": [
+          "Oracle CSPU 是本次 Java 新闻中的一项更新",
+          "jitNN、JNoSQL、Grails 等项目均有新动态",
+          "LangChain4j CDI 与 Eclipse Conatia 也在报道范围内"
+        ],
+        "detail": "InfoQ 中国发布 Java 近期新闻汇总，涉及 Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI 和 Eclipse Conatia 等多项内容。原文摘要仅提供“点击查看原文”链接，未给出各项更新的具体细节。",
+        "generatedAt": "2026-12-31T19:44:13+08:00"
+      }
+    },
+    {
+      "id": "810e685fdaa47219",
+      "title": "朗兰兹纲领可能已部分解决",
+      "url": "https://solidot.org/story?sid=86305",
+      "summary": "一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响深远的构想，联系数论、代数几何与约化群表示理论。MIT 数学家 Andrew Sutherland 对证明手稿的验证目前尚未…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T18:16:43+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "github"
+      ],
+      "confidence": 0.5,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "匿名者上传AI证明，称部分解决朗兰兹纲领",
+        "takeaway": "一份AI生成的数学证明被上传至GitHub，声称攻克朗兰兹纲领大部分问题，但尚未完成验证。",
+        "bullets": [
+          "匿名者向GitHub上传AI完成的证明，声称解决朗兰兹纲领大部分问题",
+          "根据语言风格，匿名者被怀疑是Anthropic数学家Levent Alpoge",
+          "MIT数学家Andrew Sutherland的验证尚未完成",
+          "朗兰兹纲领被视为现代数学最大单项项目，被称为数学大统一理论"
+        ],
+        "detail": "一位匿名用户向GitHub上传了一份由AI完成的证明，声称解决了朗兰兹纲领的大部分问题。从语言风格看，此人被怀疑是在Anthropic工作的数学家Levent Alpoge。朗兰兹纲领由罗伯特·朗兰兹于1966年提出，联系数论、代数几何与约化群表示理论，被视为数学的大统一理论。MIT数学家Andrew Sutherla",
+        "generatedAt": "2026-12-31T19:44:14+08:00"
+      }
+    },
+    {
+      "id": "8cc1334381bc4985",
+      "title": "腾讯新年全员信曝光，马化腾说了27次AI",
+      "url": "https://tmtpost.com/8259468.html",
+      "summary": "腾讯新年全员信曝光，马化腾说了27次AI",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T14:24:29+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c5e7f01850692665",
+      "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
+      "url": "https://my.oschina.net/IDP/blog/19873395",
+      "summary": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技术突破将成为核心驱动力，彻底拉开指数型参与者与线性参与者的发展差距。技术的浪潮从不以多数人的认知节奏前行。这篇预判既是对行业趋势的系统梳理，也是一次关于 \"如何身处 AI 时代\" 的提醒 ----...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T14:38:07+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "集群"
+      ],
+      "confidence": 0,
+      "score": 34,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "f06cceddb3163724",
       "title": "宇隆科技A股敲钟，剑指AI时代新型显示增量市场",
       "url": "https://tmtpost.com/8258237.html",
@@ -779,6 +1249,219 @@
       "pushed": false
     },
     {
+      "id": "932dd01cc87004fd",
+      "title": "中国拟立AI法，大厂迎来新考验",
+      "url": "https://tmtpost.com/8259269.html",
+      "summary": "中国拟立AI法，大厂迎来新考验",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T18:27:59+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f7fc0ac752465231",
+      "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
+      "url": "https://tmtpost.com/8259191.html",
+      "summary": "与李瑞聊：从MIT到纬钛机器人的十年",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T18:21:14+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "034d5d3d244588a9",
+      "title": "400台机器人，“洗”出了2027具身智能分水岭",
+      "url": "https://tmtpost.com/8258722.html",
+      "summary": "具身智能开启“干中学”时代",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T18:02:00+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "67646f7f122f191a",
+      "title": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
+      "url": "https://tmtpost.com/8255337.html",
+      "summary": "当电商增长逐渐触及天花板，用亏损换增长的模式逐渐失效，互联网巨头争夺的重点，正在从流量转向交易。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T17:55:45+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "27e470bbff312d86",
+      "title": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
+      "url": "https://tmtpost.com/8259245.html",
+      "summary": "如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T16:13:03+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "算力"
+      ],
+      "confidence": 1,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "d2e8677e8c61d685",
+      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "url": "https://ifanr.com/1706048",
+      "summary": "逃离数字，买回「麻烦」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T19:20:30+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "869e7ce6a9455069",
+      "title": "荷兰拒绝 AI 眼镜",
+      "url": "https://ifanr.com/1706014",
+      "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T19:10:08+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "0d838126d28e83ce",
+      "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+      "url": "https://oschina.net/doc/888",
+      "summary": "PyTorch 和 TensorFlow 都能转置张量，但指定维度的方式有所不同。如果用户要求沿用熟悉的调用方式，又限定必须换到另一个库，编程助手会指出条件冲突，还是写出一个看似合理却无法调用的接口？悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究者在 Impossible Requests 项目中，专门收集容易诱发这类错误的 Py...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T17:03:29+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "研究"
+      ],
+      "confidence": 0,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "8c5db3bec650a1fa",
+      "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
+      "url": "https://oschina.net/doc/887",
+      "summary": "看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture）团队在 VisionCoder 中把这些问题转化为编程任务。模型先观察物体静止时的多角度画面，再查看可动部件受力和释放的过程，随后生成一份可在 MuJoCo 物理引擎中运行的仿真程序。研究者对重建物体与原始...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T16:30:57+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "多模态"
+      ],
+      "confidence": 0.5,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "2621724d6d3f1b1a",
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://jonathanlhuang.com/llms",
@@ -797,6 +1480,77 @@
       "category": "其他",
       "keywords": [],
       "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "cb996e1a3974b94a",
+      "title": "2026年度盘点：AI手机百花齐放，答案还在路上",
+      "url": "https://tmtpost.com/8258620.html",
+      "summary": "AI手机争到最后，模型只是其中一项供应",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T14:51:04+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "f1d26b83011400cf",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "url": "https://ifanr.com/1705670",
+      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T14:27:24+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "de3b15970917f3a1",
+      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+      "url": "https://my.oschina.net/u/5783135/blog/19844775",
+      "summary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T14:37:29+08:00",
+      "fetchedAt": "2026-12-31T19:43:53+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "客户"
+      ],
+      "confidence": 1,
       "score": 29,
       "related": [],
       "pushed": false
