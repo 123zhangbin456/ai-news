@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T10:52:30+08:00",
+  "updatedAt": "2026-12-31T11:25:52+08:00",
   "items": [
     {
       "id": "6b2314fd1d33effd",
@@ -76,6 +76,43 @@
         ],
         "detail": "摩尔线程推出旗舰 GPU S6000，官方称在 DeepSeek 上实现 480 Token/s 的推理速度，并已启动万亿参数科学模型的训练。这被视为国产 GPU 从推理场景向大模型训练场景延伸的一步，实际表现和软件生态适配仍待观察。",
         "generatedAt": "2026-12-31T05:48:52+08:00"
+      }
+    },
+    {
+      "id": "407e0bff0301bce7",
+      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+      "url": "https://infoq.cn/article/Sa38hhtJwuwAYudziL4m",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T19:00:00+08:00",
+      "fetchedAt": "2026-12-31T11:25:45+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布"
+      ],
+      "confidence": 1,
+      "score": 50,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Storybook 11 发布：新增智能体能力与无界面 CLI",
+        "takeaway": "Storybook 11 正式版上线，加入智能体能力、CSF 4 Factory API 和无界面 CLI，前端组件开发与测试流程有望进一步自动化。",
+        "bullets": [
+          "Storybook 11 正式发布，新增智能体能力",
+          "引入 CSF 4 Factory API，组件描述方式更新",
+          "提供无界面 CLI，便于在自动化流程中调用",
+          "面向前端组件开发与测试场景，具体影响待验证"
+        ],
+        "detail": "Storybook 11 正式发布，带来三项主要更新：智能体能力、CSF 4 Factory API 以及无界面 CLI。其中无界面 CLI 让 Storybook 可在没有图形界面的环境中运行，便于接入自动化流程；CSF 4 Factory API 则更新了组件故事的编写方式。",
+        "generatedAt": "2026-12-31T11:25:50+08:00"
       }
     },
     {
@@ -223,6 +260,76 @@
         ],
         "detail": "据 InfoQ 中国报道，谷歌两款 Gemini 4 模型的代码被盗，FBI 已介入调查。目前公开信息有限，被盗范围、责任方及是否已外泄均未披露。此事凸显大模型时代核心代码的安全风险。",
         "generatedAt": "2026-12-31T10:52:30+08:00"
+      }
+    },
+    {
+      "id": "8ffed7f4ae38d008",
+      "title": "Google的Gemini被黑了，AI模型成了黑客的新目标",
+      "url": "https://tmtpost.com/8258999.html",
+      "summary": "过去，AI公司需要防止竞争对手训练出比自己更强的模型；现在，它们还需要防止竞争对手通过入侵、蒸馏等方式，绕过自己的研发投入。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T11:06:36+08:00",
+      "fetchedAt": "2026-12-31T11:25:45+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Gemini"
+      ],
+      "confidence": 1,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "谷歌Gemini遭入侵，AI模型成黑客新目标",
+        "takeaway": "AI竞争从防对手训练更强模型，转向防入侵与蒸馏窃取研发成果。",
+        "bullets": [
+          "谷歌Gemini被黑，模型安全成新焦点",
+          "攻击手段包括入侵与蒸馏，绕过研发投入",
+          "AI公司需同时防对手与黑客，安全成本上升"
+        ],
+        "detail": "过去AI公司主要担心竞争对手训练出更强的模型，如今还要防范对手通过入侵、蒸馏等方式窃取成果，绕过自己的研发投入。谷歌Gemini被黑一事，说明模型本身正成为黑客的新目标。",
+        "generatedAt": "2026-12-31T11:25:50+08:00"
+      }
+    },
+    {
+      "id": "c6b54fbaf2c4b0a2",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 120 # Comments: 24",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T09:14:32+08:00",
+      "fetchedAt": "2026-12-31T11:25:45+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 40,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Anthropic 被指用新组件替换间谍软件 Umber Finch",
+        "takeaway": "Reddit 用户称 Anthropic 用 Glistening Summit 替换了被指为间谍软件的 Umber Finch，引发隐私争议。",
+        "bullets": [
+          "Reddit 用户称 Anthropic 用 Glistening Summit 替换了 Umber Finch",
+          "帖子在 Hacker News 获 120 分、24 条评论，讨论热度不低",
+          "指控涉及隐私与监控，但摘要未给出技术细节或官方回应"
+        ],
+        "detail": "Reddit 的 Anthropic 板块有用户发帖，称 Anthropic 把被指为间谍软件的 Umber Finch 换成了另一个名为 Glistening Summit 的组件。该帖被转到 Hacker News 后获得 120 分和 24 条评论。摘要未说明这两个组件的具体功能，也没有 Anthropic 的回",
+        "generatedAt": "2026-12-31T11:25:51+08:00"
       }
     },
     {
@@ -432,6 +539,43 @@
       }
     },
     {
+      "id": "8229f69f7008c24c",
+      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+      "url": "https://oschina.net/news/504672",
+      "summary": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。亚马逊云科技 CEO Matt Garman 观察到，如今云上公网流量中已有相当一部分由 Agent 产生。过...",
+      "source": {
+        "id": "oschina",
+        "name": "开源中国",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T10:57:41+08:00",
+      "fetchedAt": "2026-12-31T11:25:45+08:00",
+      "category": "算力芯片",
+      "keywords": [
+        "芯片",
+        "算力"
+      ],
+      "confidence": 0.38,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "AWS re:Invent 2026：五层技术栈推动 Agent 走向生产",
+        "takeaway": "亚马逊云科技围绕芯片、数据、推理、平台与应用五层，发布新品与升级，推动 Agent 从演示走向生产。",
+        "bullets": [
+          "第十五届 re:Invent 在拉斯维加斯举办，核心命题是 Agent 落地生产",
+          "发布覆盖芯片算力、数据、推理、Agent 平台与 Agentic 应用五层技术栈",
+          "CEO Matt Garman 称云上公网流量已有相当部分由 Agent 产生"
+        ],
+        "detail": "亚马逊云科技在 12 月初的 re:Invent 大会上，围绕如何把 Agent 从演示带向生产，发布了一系列新品与升级，覆盖芯片算力、数据、推理、Agent 平台和 Agentic 应用五层技术栈。CEO Matt Garman 指出，如今云上公网流量中已有相当一部分由 Agent 产生。",
+        "generatedAt": "2026-12-31T11:25:52+08:00"
+      }
+    },
+    {
       "id": "f06cceddb3163724",
       "title": "宇隆科技A股敲钟，剑指AI时代新型显示增量市场",
       "url": "https://tmtpost.com/8258237.html",
@@ -503,6 +647,29 @@
         "GPU"
       ],
       "confidence": 0.88,
+      "score": 30,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "4d6bfdeb7ca43d79",
+      "title": "2026年，AI顶流们都为了什么道歉？",
+      "url": "https://tmtpost.com/8258833.html",
+      "summary": "近20封道歉信背后，藏着AI圈狂飙之下的另一面。",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2026-12-31T11:05:40+08:00",
+      "fetchedAt": "2026-12-31T11:25:45+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
       "score": 30,
       "related": [],
       "pushed": false
