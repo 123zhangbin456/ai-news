@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T20:59:43+08:00",
+  "updatedAt": "2027-01-02T04:38:04+08:00",
   "items": [
     {
       "id": "1cde50e5280bb0b6",
@@ -186,6 +186,45 @@
       }
     },
     {
+      "id": "6188117b9ae41f1f",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "url": "https://solidot.org/story?sid=86317",
+      "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T23:07:41+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "发布",
+        "GPT",
+        "Claude"
+      ],
+      "confidence": 0.71,
+      "score": 47,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "InfoWorld：2026 年或成程序员停止手写代码的第一年",
+        "takeaway": "评论认为 2026 年编程方式发生根本转变，开发者从写代码转向下达指令与监控智能体。",
+        "bullets": [
+          "InfoWorld 评论称 2026 年是软件开发史上最具深远意义的一年",
+          "2026 年 1 月前沿大模型编程能力已相当出色，程序员只需下达指令",
+          "2 月 Claude Opus 4.6 和 GPT-5.3-Codex 发布后，输入需求规格即可由智能体完成开发",
+          "智能体还能为其他智能体写提示词、写代码并测试"
+        ],
+        "detail": "InfoWorld 本周刊文称，2026 年是自《敏捷宣言》发布以来软件开发最具深远意义的一年。年初前沿大模型已能胜任编程，程序员只需下达指令并监控结果；2 月 Claude Opus 4.6 与 GPT-5.3-Codex 发布后，开发者输入需求规格，智能体就能写提示词、写代码并测试。",
+        "generatedAt": "2027-01-02T04:38:02+08:00"
+      }
+    },
+    {
       "id": "e0de08e962c4c287",
       "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
       "url": "https://infoq.cn/article/woy6ADjyrJWsIpXw2T9X",
@@ -361,6 +400,44 @@
         ],
         "detail": "InfoQ 中国推出了一条视频内容，主题涵盖软件工厂、前沿软件工程，以及 Kiro 的最新发布。原文摘要仅提供跳转链接，未披露更多细节，具体发布内容需查看原文。",
         "generatedAt": "2026-12-31T19:44:10+08:00"
+      }
+    },
+    {
+      "id": "2d7bcf477a4b0ac9",
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "url": "https://solidot.org/story?sid=86315",
+      "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T22:27:20+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "开源工具",
+      "keywords": [
+        "权重",
+        "开放权重"
+      ],
+      "confidence": 0.19,
+      "score": 44,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "美国 River AI 发布 2.66 万亿参数开放权重模型 River-1-Base",
+        "takeaway": "美国公司首次推出 2 万亿参数级开放权重模型，此前该量级主要来自中国厂商。",
+        "bullets": [
+          "River-1-Base 参数量 2.66 万亿，激活参数 528 亿",
+          "上下文窗口达 1M-token，权重对外开放",
+          "此前 2 万亿以上开放权重模型多来自 Kimi、Qwen、MiniMax 等中国公司",
+          "River AI 称目标是在美国本土打造全球最强开放权重模型"
+        ],
+        "detail": "美国 River AI 公司发布了开放权重基础模型 River-1-Base，总参数 2.66 万亿、激活参数 528 亿，支持 1M-token 上下文。此前 2 万亿参数以上的开放权重模型主要出自中国公司，如 Kimi-K3.1-Pro、Qwen3.8-2.4T-A95B 等。",
+        "generatedAt": "2027-01-02T04:38:02+08:00"
       }
     },
     {
@@ -575,6 +652,42 @@
         ],
         "detail": "unkernel 是一个新开源项目，自称把真正的 Linux 内核编译成了 WebAssembly。作者 Pooya Parsa 在开源社区资历深厚，是 Nitro、H3 和 UnJS 的创建者或维护者。Simon Willison 提到自己此前也做过类似实验，并介绍了这个项目。",
         "generatedAt": "2027-01-01T09:45:26+08:00"
+      }
+    },
+    {
+      "id": "1f48316b6bed3d0f",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds f…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T21:00:00+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "产品应用",
+      "keywords": [
+        "users"
+      ],
+      "confidence": 1,
+      "score": 38,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2027年新科技法生效：多州限制算法推荐与AI深伪",
+        "takeaway": "美国多州新规同日生效，直指算法推荐、AI深伪与能耗，科技产品合规压力上升。",
+        "bullets": [
+          "多州新法今日生效，覆盖AI与社交媒体用户",
+          "限制算法推荐信息流，针对青少年心理健康风险",
+          "要求披露AI深伪内容，并应对不断上涨的能耗成本"
+        ],
+        "detail": "从今天起，美国多个州的AI和社交媒体用户将受新规约束。这些法律旨在限制网络心理健康危害、上涨的能源成本以及未披露的AI深伪内容，其中包括对算法社交媒体信息流的禁令。",
+        "generatedAt": "2027-01-02T04:38:03+08:00"
       }
     },
     {
@@ -873,6 +986,52 @@
       "pushed": false
     },
     {
+      "id": "0d418c92aa20eeaa",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 196 # Comments: 130",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T23:42:20+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "c988cf4f6af06b95",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 378 # Comments: 328",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T23:04:49+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 29,
+      "related": [],
+      "pushed": false
+    },
+    {
       "id": "87ef230dfb0aaba5",
       "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
       "url": "https://tmtpost.com/8259994.html",
@@ -894,6 +1053,52 @@
         "founder"
       ],
       "confidence": 1,
+      "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "2abd7a8f2a10eab1",
+      "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+      "url": "https://solidot.org/story?sid=86313",
+      "summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。利用原本用于对付人类的社会工程技术，这位网友成功套取了机器人的 API 密钥，利用密钥登录了控制面板，发现界面语言是俄语，整个运作看起来相当复杂…",
+      "source": {
+        "id": "solidot",
+        "name": "Solidot",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T21:41:58+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
+      "score": 28,
+      "related": [],
+      "pushed": false
+    },
+    {
+      "id": "a4b09ac8ea2bbe8e",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 215 # Comments: 485",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T21:04:49+08:00",
+      "fetchedAt": "2027-01-02T04:37:53+08:00",
+      "category": "其他",
+      "keywords": [],
+      "confidence": 0,
       "score": 28,
       "related": [],
       "pushed": false
