@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T09:45:28+08:00",
+  "updatedAt": "2027-01-01T10:18:02+08:00",
   "items": [
     {
       "id": "1cde50e5280bb0b6",
@@ -364,6 +364,43 @@
       }
     },
     {
+      "id": "a9aeabbf6af6f53f",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just f…",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T06:05:00+08:00",
+      "fetchedAt": "2027-01-01T10:17:53+08:00",
+      "category": "模型发布",
+      "keywords": [
+        "Claude"
+      ],
+      "confidence": 0,
+      "score": 43,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Hacker News 热议：Claude 用不下去了，有哪些替代方案？",
+        "takeaway": "一位用户因 Claude 近期表现变差而发帖求替代品，反映开发者对模型“自作主张”改动的不满。",
+        "bullets": [
+          "发帖者称曾很喜欢 Opus 5.5，但如今几乎不可用",
+          "抱怨模型会以“安全”等理由自行做出奇怪改动",
+          "帖子在 Hacker News 上征集 Claude 的替代方案",
+          "属于用户主观体验反馈，非官方评测结论"
+        ],
+        "detail": "发帖者表示，经历近期的一些事情后打算“去 Claude 化”。他坦言刚发布时很喜欢 Opus 5.5，但现在模型会以“安全”或其他理由自行做出许多莫名其妙的改动，已接近无法使用，因此向社区询问有哪些替代方案。",
+        "generatedAt": "2027-01-01T10:18:01+08:00"
+      }
+    },
+    {
       "id": "bef2c5567b9c61b8",
       "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
       "url": "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
@@ -612,6 +649,67 @@
         "detail": "Jira 创始人亲测“无人软件工厂”，结果项目全盘搞砸，前后烧掉十万美元 Token。InfoQ 中国以此为例，讨论 AI 编程落地中的成本与效果落差，提醒团队别只看演示。",
         "generatedAt": "2027-01-01T03:07:03+08:00"
       }
+    },
+    {
+      "id": "6bb33f57fe9d573e",
+      "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+      "url": "https://infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq",
+      "summary": "点击查看原文>",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ 中国",
+        "weight": 3,
+        "type": "ai"
+      },
+      "lang": "zh",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T18:00:00+08:00",
+      "fetchedAt": "2027-01-01T10:17:53+08:00",
+      "category": "政策监管",
+      "keywords": [
+        "隐私"
+      ],
+      "confidence": 1,
+      "score": 35,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Canvas 获 HTML 交互能力，Web 开发者面临新隐私争议",
+        "takeaway": "Canvas 获得 HTML 级交互能力，但随之而来的隐私争议值得 Web 开发者警惕。",
+        "bullets": [
+          "Canvas 新增 HTML 交互能力，Web 开发者可做更丰富交互",
+          "新能力引发隐私争议，具体争议点原文未展开",
+          "开发者需关注合规风险，平衡功能与用户隐私"
+        ],
+        "detail": "InfoQ 中国报道称，Canvas 获得了 HTML 的交互能力，这对 Web 开发者是功能上的扩展。但报道同时指出，这一变化带来了新的隐私争议，开发者需要面对随之而来的合规与隐私问题。",
+        "generatedAt": "2027-01-01T10:18:01+08:00"
+      }
+    },
+    {
+      "id": "6a1ecda269e9e2bb",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 131 # Comments: 94",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T06:05:10+08:00",
+      "fetchedAt": "2027-01-01T10:17:53+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "papers"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"
