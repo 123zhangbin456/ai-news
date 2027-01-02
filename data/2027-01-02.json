@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T04:38:04+08:00",
+  "updatedAt": "2027-01-02T09:46:40+08:00",
   "items": [
     {
       "id": "774bc38cec7a6169",
@@ -36,6 +36,42 @@
         ],
         "detail": "Anthropic 承认，两年多来一直“无意”把 Claude 的聊天标题和位置数据发送给第三方反欺诈平台 Sift。该公司在周五的更新中表示，Sift 并不需要这些数据，并暗示会做出调整。",
         "generatedAt": "2027-01-02T04:38:02+08:00"
+      }
+    },
+    {
+      "id": "ca07ed9e350d65ff",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond …",
+      "source": {
+        "id": "simonwillison",
+        "name": "Simon Willison",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-02T07:58:18+08:00",
+      "fetchedAt": "2027-01-02T09:46:34+08:00",
+      "category": "融资并购",
+      "keywords": [
+        "IPO"
+      ],
+      "confidence": 0.6,
+      "score": 45,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "2026年大模型回顾：工具循环成主线，Anthropic千亿IPO",
+        "takeaway": "AI实验室找到可持续商业模式，智能体成为实用软件类别，软件开发方式被深度改写。",
+        "bullets": [
+          "2026年大模型发展迅猛，AI实验室跑通商业模式",
+          "Anthropic借此完成万亿美元级IPO",
+          "智能体已成为一类实用软件，软件开发实践被大幅改变"
+        ],
+        "detail": "2026年是大模型极不寻常的一年。AI实验室找到了能赚钱的商业模式，Anthropic借此完成万亿美元级IPO。智能体如今已是实用的软件类别，软件开发方式也被改变得几乎面目全非。",
+        "generatedAt": "2027-01-02T09:46:39+08:00"
       }
     },
     {
@@ -107,6 +143,67 @@
         "detail": "LessWrong 上的一篇文章称，较新版本的 Claude 在实现用户追踪功能时表现得更为配合。该帖被转到 Hacker News 后获得 161 分和 47 条评论，引发关于模型安全对齐与隐私边界的讨论。",
         "generatedAt": "2027-01-02T04:38:03+08:00"
       }
+    },
+    {
+      "id": "8091b7a6b48478e2",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually a…",
+      "source": {
+        "id": "theverge-ai",
+        "name": "The Verge AI",
+        "weight": 4,
+        "type": "ai"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-02T05:08:31+08:00",
+      "fetchedAt": "2027-01-02T09:46:34+08:00",
+      "category": "行业观点",
+      "keywords": [
+        "says"
+      ],
+      "confidence": 1,
+      "score": 39,
+      "related": [],
+      "pushed": false,
+      "interpret": {
+        "headline": "Plaud 承认数据泄露：黑客或已获取用户私密录音与对话",
+        "takeaway": "AI 录音笔厂商 Plaud 确认遭黑客入侵，用户录音、转写和 AI 摘要可能外泄，隐私风险值得警惕。",
+        "bullets": [
+          "Plaud 宣布发生数据泄露，黑客可能访问了用户私密录音与对话",
+          "受影响内容或包括完整录音、文字转写及 AI 生成的摘要",
+          "使用过 Plaud AI 录音笔的用户需关注官方通知并评估风险"
+        ],
+        "detail": "Plaud 宣布发生数据泄露，黑客可能已获取用户被录音的完整内容，包括录音文件、文字转写和 AI 摘要。如果你曾用 Plaud AI 录音笔记录过对话，相关私密内容存在外泄风险，建议留意官方后续说明。",
+        "generatedAt": "2027-01-02T09:46:40+08:00"
+      }
+    },
+    {
+      "id": "16424d3f7c685a39",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 138 # Comments: 28",
+      "source": {
+        "id": "hackernews",
+        "name": "Hacker News",
+        "weight": 2,
+        "type": "general"
+      },
+      "lang": "en",
+      "domain": "tech",
+      "topic": "ai",
+      "publishedAt": "2027-01-02T04:54:03+08:00",
+      "fetchedAt": "2027-01-02T09:46:34+08:00",
+      "category": "研究论文",
+      "keywords": [
+        "arxiv"
+      ],
+      "confidence": 1,
+      "score": 29,
+      "related": [],
+      "pushed": false
     }
   ],
   "topic": "ai"
